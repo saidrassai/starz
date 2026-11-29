@@ -7,7 +7,7 @@ PyMuPDF4LLM
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2310 |
+| **Stars** | 2311 |
 | **Forks** | 261 |
 | **License** | GNU Affero General Public License v3.0 |
 

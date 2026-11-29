@@ -7,8 +7,8 @@ Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 39832 |
-| **Forks** | 960 |
+| **Stars** | 39860 |
+| **Forks** | 964 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

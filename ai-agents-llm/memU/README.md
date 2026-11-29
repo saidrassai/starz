@@ -7,8 +7,8 @@ Personal memory across agents
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14647 |
-| **Forks** | 1107 |
+| **Stars** | 14650 |
+| **Forks** | 1106 |
 | **License** | Other |
 
 ## 🏷️ Topics

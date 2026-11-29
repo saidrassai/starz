@@ -7,8 +7,8 @@ Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Ru
 | Field | Value |
 |-------|-------|
 | **Language** | Zig |
-| **Stars** | 13117 |
-| **Forks** | 387 |
+| **Stars** | 13121 |
+| **Forks** | 386 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

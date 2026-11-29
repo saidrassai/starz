@@ -7,8 +7,8 @@ A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,D
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 157664 |
-| **Forks** | 10305 |
+| **Stars** | 157814 |
+| **Forks** | 10315 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ an open source, extensible AI agent that goes beyond code suggestions - install,
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 57081 |
-| **Forks** | 6686 |
+| **Stars** | 57107 |
+| **Forks** | 6691 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

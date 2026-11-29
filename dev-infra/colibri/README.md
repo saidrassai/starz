@@ -7,8 +7,8 @@ A hierarchical inference engine for frontier MoE models: hot experts on the GPU 
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 53737 |
-| **Forks** | 6504 |
+| **Stars** | 53889 |
+| **Forks** | 6519 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

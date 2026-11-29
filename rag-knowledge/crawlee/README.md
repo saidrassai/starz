@@ -7,8 +7,8 @@ Crawlee—A web scraping and browser automation library for Node.js to build rel
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 26604 |
-| **Forks** | 1788 |
+| **Stars** | 26606 |
+| **Forks** | 1790 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

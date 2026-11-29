@@ -7,7 +7,7 @@ High-quality single file implementation of Deep Reinforcement Learning algorithm
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10736 |
+| **Stars** | 10739 |
 | **Forks** | 1195 |
 | **License** | Other |
 

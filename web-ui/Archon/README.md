@@ -7,8 +7,8 @@ The first open-source harness builder for AI coding. Make AI coding deterministi
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 24019 |
-| **Forks** | 3543 |
+| **Stars** | 24023 |
+| **Forks** | 3540 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

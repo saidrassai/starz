@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 37917 |
-| **Forks** | 7566 |
+| **Stars** | 37930 |
+| **Forks** | 7570 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ An autonomous agent for deep financial research
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 28047 |
-| **Forks** | 3465 |
+| **Stars** | 28046 |
+| **Forks** | 3464 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

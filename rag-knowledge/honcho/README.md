@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8317 |
-| **Forks** | 1011 |
+| **Stars** | 8324 |
+| **Forks** | 1010 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

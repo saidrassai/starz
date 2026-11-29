@@ -7,8 +7,8 @@ Open source repository of plugins primarily intended for knowledge workers to us
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 37191 |
-| **Forks** | 4135 |
+| **Stars** | 37272 |
+| **Forks** | 4146 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

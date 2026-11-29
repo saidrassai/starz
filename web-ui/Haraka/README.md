@@ -7,8 +7,8 @@ A fast, highly extensible, and event driven SMTP server
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 5646 |
-| **Forks** | 720 |
+| **Stars** | 5647 |
+| **Forks** | 719 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

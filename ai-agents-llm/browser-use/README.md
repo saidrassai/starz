@@ -7,8 +7,8 @@ Open-source Python library for AI browser agents, plus Browser Use Cloud: stealt
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 122234 |
-| **Forks** | 13675 |
+| **Stars** | 122292 |
+| **Forks** | 13685 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Knowledge infrastructure to make your agents smarter. Search, scrape and access 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 211679 |
-| **Forks** | 11143 |
+| **Stars** | 212311 |
+| **Forks** | 11228 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

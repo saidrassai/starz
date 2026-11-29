@@ -79,7 +79,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 67 | [databricks-solutions/ai-dev-kit](https://github.com/databricks-solutions/ai-dev-kit) | Python | Databricks Toolkit for Coding Agents provided by Field Engineering |
 | 68 | [datagouv/datagouv-mcp](https://github.com/datagouv/datagouv-mcp) | Python | Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore |
 | 69 | [datalab-to/chandra](https://github.com/datalab-to/chandra) | Python | OCR model that handles complex tables, forms, handwriting with full layout. |
-| 70 | [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | TypeScript | Autonomous experiment loop extension for pi |
+| 70 | [davebcn87/pi-autoresearch](https://github.com/davebcn87/pi-autoresearch) | JavaScript | Autonomous experiment loop extension for pi |
 | 71 | [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | Python | Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, sett |
 | 72 | [daytonaio/daytona](https://github.com/daytonaio/daytona) | — | Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code |
 | 73 | [decolua/9router](https://github.com/decolua/9router) | JavaScript | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Cl |

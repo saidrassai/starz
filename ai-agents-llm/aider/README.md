@@ -7,8 +7,8 @@ aider is AI pair programming in your terminal
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 50289 |
-| **Forks** | 5196 |
+| **Stars** | 50297 |
+| **Forks** | 5198 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

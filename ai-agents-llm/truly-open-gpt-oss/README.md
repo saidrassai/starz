@@ -7,7 +7,7 @@ A truly open version of gpt-oss which shows the entire pre-training from scratch
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 93 |
+| **Stars** | 94 |
 | **Forks** | 40 |
 | **License** | Not specified |
 

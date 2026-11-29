@@ -7,8 +7,8 @@ Run Claude agents in secure cloud sandboxes — via API, CLI, or Slack. One call
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 450 |
-| **Forks** | 42 |
+| **Stars** | 449 |
+| **Forks** | 41 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

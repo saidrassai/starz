@@ -7,8 +7,8 @@ A collection of skills and MCP systems to enable users of CLI, VSCode, Claude to
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1398 |
-| **Forks** | 411 |
+| **Stars** | 1401 |
+| **Forks** | 412 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

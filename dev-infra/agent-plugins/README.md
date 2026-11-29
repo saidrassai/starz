@@ -7,7 +7,7 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | Dart |
-| **Stars** | 3219 |
+| **Stars** | 3221 |
 | **Forks** | 197 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 

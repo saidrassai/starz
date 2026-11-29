@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 14084 |
-| **Forks** | 3032 |
+| **Stars** | 14085 |
+| **Forks** | 3027 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

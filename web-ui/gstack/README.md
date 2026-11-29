@@ -7,8 +7,8 @@ Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO,
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 142815 |
-| **Forks** | 21070 |
+| **Stars** | 142894 |
+| **Forks** | 21079 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

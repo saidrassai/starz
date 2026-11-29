@@ -7,7 +7,7 @@ Easy-to-Use RAG Framework; CCF AIOps International Challenge 2024 Top3 Solution;
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 642 |
+| **Stars** | 643 |
 | **Forks** | 79 |
 | **License** | MIT License |
 

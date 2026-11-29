@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 32550 |
+| **Stars** | 32560 |
 | **Forks** | 2024 |
 | **License** | Apache License 2.0 |
 
