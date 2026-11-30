@@ -1,14 +1,14 @@
 # ⭐ browser-use/browser-use
 
-Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+Browser Use: open source browser agent infrastructure
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 122292 |
-| **Forks** | 13685 |
+| **Stars** | 122350 |
+| **Forks** | 13693 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 395407 |
-| **Forks** | 83022 |
+| **Stars** | 395441 |
+| **Forks** | 83031 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

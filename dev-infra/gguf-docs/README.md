@@ -7,7 +7,7 @@ Docs for GGUF quantization (unofficial)
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 529 |
+| **Stars** | 530 |
 | **Forks** | 38 |
 | **License** | MIT License |
 

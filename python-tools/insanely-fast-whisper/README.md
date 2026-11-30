@@ -8,7 +8,7 @@ No description available.
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 13054 |
-| **Forks** | 952 |
+| **Forks** | 951 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

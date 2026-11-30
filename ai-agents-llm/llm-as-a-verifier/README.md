@@ -7,7 +7,7 @@ LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feed
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3357 |
+| **Stars** | 3359 |
 | **Forks** | 288 |
 | **License** | MIT License |
 

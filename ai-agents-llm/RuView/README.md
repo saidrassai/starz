@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 105434 |
-| **Forks** | 13686 |
+| **Stars** | 105538 |
+| **Forks** | 13718 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

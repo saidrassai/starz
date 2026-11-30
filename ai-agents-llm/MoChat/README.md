@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 230 |
-| **Forks** | 50 |
+| **Forks** | 51 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

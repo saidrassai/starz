@@ -7,8 +7,8 @@ Shared task board where people and AI coding agents work as teammates. Source-av
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 58279 |
-| **Forks** | 7669 |
+| **Stars** | 58375 |
+| **Forks** | 7682 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Learn System Design concepts and prepare for interviews using free resources.
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 43648 |
-| **Forks** | 8994 |
+| **Stars** | 43667 |
+| **Forks** | 8997 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

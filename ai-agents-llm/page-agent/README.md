@@ -7,8 +7,8 @@ JavaScript in-page GUI agent. Control web interfaces with natural language.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 29780 |
-| **Forks** | 2656 |
+| **Stars** | 29781 |
+| **Forks** | 2654 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

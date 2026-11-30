@@ -8,7 +8,7 @@ The Power BI Modeling MCP Server, brings Power BI semantic modeling capabilities
 |-------|-------|
 | **Language** | — |
 | **Stars** | 1307 |
-| **Forks** | 241 |
+| **Forks** | 242 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

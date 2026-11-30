@@ -7,8 +7,8 @@ Specification and documentation for Agent Skills
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 27723 |
-| **Forks** | 2096 |
+| **Stars** | 27757 |
+| **Forks** | 2102 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

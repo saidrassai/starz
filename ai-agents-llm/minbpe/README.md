@@ -7,7 +7,7 @@ Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11096 |
+| **Stars** | 11097 |
 | **Forks** | 1170 |
 | **License** | MIT License |
 

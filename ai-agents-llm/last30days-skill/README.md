@@ -7,8 +7,8 @@ AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 76864 |
-| **Forks** | 6873 |
+| **Stars** | 77466 |
+| **Forks** | 6960 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

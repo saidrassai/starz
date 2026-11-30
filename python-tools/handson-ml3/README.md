@@ -7,8 +7,8 @@ A series of Jupyter notebooks that walk you through the fundamentals of Machine 
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 14600 |
-| **Forks** | 5420 |
+| **Stars** | 14599 |
+| **Forks** | 5423 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Open-Source Frontier Voice AI
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 57614 |
-| **Forks** | 6506 |
+| **Stars** | 57628 |
+| **Forks** | 6508 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

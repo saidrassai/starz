@@ -7,7 +7,7 @@ End-to-end data engineer project
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 25 |
+| **Stars** | 24 |
 | **Forks** | 11 |
 | **License** | Not specified |
 

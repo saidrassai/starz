@@ -1,14 +1,14 @@
 # ⭐ Osmantic/ODS
 
-ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.
+ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7932 |
-| **Forks** | 1125 |
+| **Stars** | 7937 |
+| **Forks** | 1128 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

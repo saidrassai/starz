@@ -7,8 +7,8 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 5434 |
-| **Forks** | 431 |
+| **Stars** | 5491 |
+| **Forks** | 434 |
 | **License** | Other |
 
 ## 🏷️ Topics

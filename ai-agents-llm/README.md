@@ -50,7 +50,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 38 | [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Python | Go ahead and axolotl questions |
 | 39 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, ev |
 | 40 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native)  |
-| 41 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hos |
+| 41 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | Browser Use: open source browser agent infrastructure |
 | 42 | [browserbase/skills](https://github.com/browserbase/skills) | JavaScript | Browserbase's official collection of agent skills to access the web. |
 | 43 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | TypeScript | The SDK to extract data and interact with any site on the web. Get started with Claude Code, Codex,  |
 | 44 | [burtenshaw/training-agents](https://github.com/burtenshaw/training-agents) | Python | A repo on resources for training agents. |
@@ -241,7 +241,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 229 | [NVlabs/Eagle](https://github.com/NVlabs/Eagle) | Python | Eagle: Frontier Vision-Language Models with Data-Centric Strategies |
 | 230 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | An agentic skills framework & software development methodology that works. |
 | 231 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Shell | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
-| 232 | [ollama/ollama](https://github.com/ollama/ollama) | Go | Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| 232 | [ollama/ollama](https://github.com/ollama/ollama) | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models |
 | 233 | [om-ai-lab/VLM-R1](https://github.com/om-ai-lab/VLM-R1) | Python | Solve Visual Understanding with Reinforced VLMs |
 | 234 | [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | Python | Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Curs |
 | 235 | [open-mercato/open-mercato](https://github.com/open-mercato/open-mercato) | TypeScript | The AI-Engineering Foundation Framework for business apps: open-source TypeScript, with multi-tenanc |

@@ -7,8 +7,8 @@ Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system pro
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 73400 |
-| **Forks** | 12010 |
+| **Stars** | 73672 |
+| **Forks** | 12068 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

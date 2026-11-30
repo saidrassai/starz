@@ -7,8 +7,8 @@ DeepSeek Harness: Everything is a Plugin.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 288427 |
-| **Forks** | 36042 |
+| **Stars** | 288771 |
+| **Forks** | 36105 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

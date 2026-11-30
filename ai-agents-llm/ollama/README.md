@@ -1,14 +1,14 @@
 # ⭐ ollama/ollama
 
-Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 188417 |
-| **Forks** | 19259 |
+| **Stars** | 188533 |
+| **Forks** | 19284 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

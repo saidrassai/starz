@@ -7,8 +7,8 @@ Implement a reasoning LLM in PyTorch from scratch, step by step
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 5932 |
-| **Forks** | 968 |
+| **Stars** | 6050 |
+| **Forks** | 985 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

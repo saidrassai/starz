@@ -8,7 +8,7 @@ RuVector provides High Performance, Real-Time decisions and agent memory , Self-
 |-------|-------|
 | **Language** | Rust |
 | **Stars** | 4725 |
-| **Forks** | 631 |
+| **Forks** | 633 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

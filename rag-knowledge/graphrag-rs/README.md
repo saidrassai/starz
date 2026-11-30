@@ -7,8 +7,8 @@ GraphRAG-rs is a high-performance, state-of-the-art Rust implementation of Graph
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 540 |
-| **Forks** | 50 |
+| **Stars** | 542 |
+| **Forks** | 51 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

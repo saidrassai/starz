@@ -7,8 +7,8 @@ AI Agent Assistant & development framework that integrates lots of IM platforms,
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 47690 |
-| **Forks** | 3697 |
+| **Stars** | 47725 |
+| **Forks** | 3702 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
