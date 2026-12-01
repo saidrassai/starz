@@ -7,8 +7,8 @@ A high-throughput and memory-efficient inference and serving engine for LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 97833 |
-| **Forks** | 25468 |
+| **Stars** | 97921 |
+| **Forks** | 25510 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ A CLI for interacting with Google Colab runtimes
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3601 |
-| **Forks** | 440 |
+| **Stars** | 3664 |
+| **Forks** | 444 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

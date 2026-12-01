@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 47450 |
-| **Forks** | 10324 |
+| **Stars** | 47469 |
+| **Forks** | 10326 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 25760 |
-| **Forks** | 9398 |
+| **Stars** | 26982 |
+| **Forks** | 9770 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Agent Reinforcement Trainer: train multi-step agents for real-world tasks using 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10876 |
-| **Forks** | 1010 |
+| **Stars** | 10888 |
+| **Forks** | 1011 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

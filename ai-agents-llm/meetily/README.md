@@ -7,8 +7,8 @@ Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open sou
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 33138 |
-| **Forks** | 3683 |
+| **Stars** | 33162 |
+| **Forks** | 3686 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Making Reddit data accessible to researchers, moderators and everyone else.  Int
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 1950 |
+| **Stars** | 1959 |
 | **Forks** | 105 |
 | **License** | Not specified |
 

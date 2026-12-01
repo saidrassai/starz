@@ -7,7 +7,7 @@ A lightweight inference engine supporting speculative speculative decoding (SSD)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1024 |
+| **Stars** | 1023 |
 | **Forks** | 79 |
 | **License** | MIT License |
 

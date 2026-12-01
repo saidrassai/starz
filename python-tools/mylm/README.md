@@ -7,7 +7,7 @@ Self-personalizing LM
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 77 |
+| **Stars** | 76 |
 | **Forks** | 3 |
 | **License** | Not specified |
 

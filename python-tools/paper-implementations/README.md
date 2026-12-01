@@ -7,7 +7,7 @@ Clean, reusable paper implementations for trending papers on alphaXiv
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 210 |
+| **Stars** | 211 |
 | **Forks** | 22 |
 | **License** | Not specified |
 

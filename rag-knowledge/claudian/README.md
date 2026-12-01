@@ -7,8 +7,8 @@ An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI coll
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 16127 |
-| **Forks** | 1119 |
+| **Stars** | 16139 |
+| **Forks** | 1122 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

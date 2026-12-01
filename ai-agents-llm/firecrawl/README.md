@@ -1,14 +1,14 @@
 # ⭐ firecrawl/firecrawl
 
-Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 212960 |
-| **Forks** | 11312 |
+| **Stars** | 213762 |
+| **Forks** | 11372 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

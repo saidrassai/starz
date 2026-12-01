@@ -8,7 +8,7 @@ My 'SQL for Data Engineering' course on YouTube!
 |-------|-------|
 | **Language** | Shell |
 | **Stars** | 126 |
-| **Forks** | 46 |
+| **Forks** | 45 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

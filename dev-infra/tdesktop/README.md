@@ -7,8 +7,8 @@ Telegram Desktop messaging app
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 33730 |
-| **Forks** | 7756 |
+| **Stars** | 33746 |
+| **Forks** | 7767 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Fractals is a recursive task orchestrator for agent swarm
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 648 |
-| **Forks** | 50 |
+| **Stars** | 646 |
+| **Forks** | 49 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

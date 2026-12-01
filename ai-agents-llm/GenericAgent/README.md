@@ -7,8 +7,8 @@ Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14465 |
-| **Forks** | 1666 |
+| **Stars** | 14474 |
+| **Forks** | 1675 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

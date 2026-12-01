@@ -7,13 +7,13 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 11655 |
-| **Forks** | 880 |
+| **Stars** | 11669 |
+| **Forks** | 881 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-scanner, security-audit, security-tools, vulnerability-scanner
+osv, osv-scanner, osv-schema, scanner, security-audit, security-tools, vulnerability-scanner
 
 ## 🔗 Links
 

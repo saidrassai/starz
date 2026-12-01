@@ -7,8 +7,8 @@ real time face swap and one-click video deepfake with only a single image
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 99020 |
-| **Forks** | 14483 |
+| **Stars** | 99043 |
+| **Forks** | 14485 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

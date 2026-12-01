@@ -7,8 +7,8 @@ Training-free language model modification: Remove censorship, suppress slop, red
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43927 |
-| **Forks** | 6183 |
+| **Stars** | 44160 |
+| **Forks** | 6735 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

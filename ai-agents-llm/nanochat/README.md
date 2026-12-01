@@ -7,8 +7,8 @@ The best ChatGPT that $100 can buy.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 60985 |
-| **Forks** | 8565 |
+| **Stars** | 61007 |
+| **Forks** | 8567 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

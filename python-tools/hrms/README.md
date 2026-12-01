@@ -7,8 +7,8 @@ Open Source HR and Payroll Software
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 9134 |
-| **Forks** | 2915 |
+| **Stars** | 9142 |
+| **Forks** | 2917 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

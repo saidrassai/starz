@@ -105,7 +105,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 93 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | Python | AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching job |
 | 94 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Python | A guide on how to use the Figma MCP server |
 | 95 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | C++ | FinceptTerminal is a modern finance application offering advanced market analytics, investment resea |
-| 96 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers  |
+| 96 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th |
 | 97 | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | Python | SOTA Open Source TTS |
 | 98 | [flagos-ai/awesome-LLM-driven-kernel-generation](https://github.com/flagos-ai/awesome-LLM-driven-kernel-generation) | — | Review automated kernel generation in the era of LLMs |
 | 99 | [Forward-Future/loopy](https://github.com/Forward-Future/loopy) | JavaScript | A library of practical AI-agent loops and an installable skill for finding, adapting, and designing  |

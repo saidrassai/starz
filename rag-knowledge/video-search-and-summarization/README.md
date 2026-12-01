@@ -7,8 +7,8 @@ NVIDIA AI Blueprint for video search and summarization (VSS) is a GPU-accelerate
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2013 |
-| **Forks** | 424 |
+| **Stars** | 2014 |
+| **Forks** | 426 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

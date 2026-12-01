@@ -1,6 +1,6 @@
 # ⭐ STARZ — Topics (reverse index)
 
-> 2355 distinct topics across 846 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
+> 2358 distinct topics across 846 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
 
 ---
 
@@ -36,7 +36,7 @@
 | pytorch | 23 | [huggingface/transformers](https://github.com/huggingface/transformers), [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch), [vllm-project/vllm](https://github.com/vllm-project/vllm), [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations), [roboflow/supervision](https://github.com/roboflow/supervision), … (+17) |
 | ai-agent | 22 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops), [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master), [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code), [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale), [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading), … (+16) |
 | awesome | 22 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome), [vinta/awesome-python](https://github.com/vinta/awesome-python), [ruvnet/RuView](https://github.com/ruvnet/RuView), [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook), [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources), … (+16) |
-| chatgpt | 22 | [f/prompts.chat](https://github.com/f/prompts.chat), [langflow-ai/langflow](https://github.com/langflow-ai/langflow), [langchain-ai/langchain](https://github.com/langchain-ai/langchain), [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands), [lobehub/lobehub](https://github.com/lobehub/lobehub), [pingdotgg/t3code](https://github.com/pingdotgg/t3code), … (+16) |
+| chatgpt | 22 | [f/prompts.chat](https://github.com/f/prompts.chat), [langflow-ai/langflow](https://github.com/langflow-ai/langflow), [langchain-ai/langchain](https://github.com/langchain-ai/langchain), [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands), [pingdotgg/t3code](https://github.com/pingdotgg/t3code), [lobehub/lobehub](https://github.com/lobehub/lobehub), … (+16) |
 | developer-tools | 22 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands), [daytonaio/daytona](https://github.com/daytonaio/daytona), … (+16) |
 | react | 22 | [morluto/rea](https://github.com/morluto/rea), [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [ruvnet/RuView](https://github.com/ruvnet/RuView), [ruvnet/RuView](https://github.com/ruvnet/RuView), [remotion-dev/remotion](https://github.com/remotion-dev/remotion), [twentyhq/twenty](https://github.com/twentyhq/twenty), … (+16) |
 | awesome-list | 20 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x), [sindresorhus/awesome](https://github.com/sindresorhus/awesome), [vinta/awesome-python](https://github.com/vinta/awesome-python), [f/prompts.chat](https://github.com/f/prompts.chat), [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases), … (+14) |
@@ -1802,6 +1802,9 @@
 | osint-reconnaissance | 1 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) |
 | osint-tool | 1 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) |
 | oss | 1 | [is-a-dev/register](https://github.com/is-a-dev/register) |
+| osv | 1 | [google/osv-scanner](https://github.com/google/osv-scanner) |
+| osv-scanner | 1 | [google/osv-scanner](https://github.com/google/osv-scanner) |
+| osv-schema | 1 | [google/osv-scanner](https://github.com/google/osv-scanner) |
 | outreach | 1 | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) |
 | oversubscription | 1 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) |
 | own-your-data | 1 | [openclaw/openclaw](https://github.com/openclaw/openclaw) |

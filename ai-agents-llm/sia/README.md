@@ -7,7 +7,7 @@ SIA is a Self Improving AI framework to autonomously improve the performance of 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2173 |
+| **Stars** | 2174 |
 | **Forks** | 255 |
 | **License** | MIT License |
 

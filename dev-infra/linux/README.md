@@ -7,8 +7,8 @@ Linux kernel source tree
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 257188 |
-| **Forks** | 66791 |
+| **Stars** | 257311 |
+| **Forks** | 66810 |
 | **License** | Other |
 
 ## 🏷️ Topics

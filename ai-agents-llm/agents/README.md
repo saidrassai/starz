@@ -7,8 +7,8 @@ Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43063 |
-| **Forks** | 4570 |
+| **Stars** | 43088 |
+| **Forks** | 4573 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Building LLM-Enabled Multi Agent Applications from Scratch
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1395 |
+| **Stars** | 1396 |
 | **Forks** | 294 |
 | **License** | Apache License 2.0 |
 

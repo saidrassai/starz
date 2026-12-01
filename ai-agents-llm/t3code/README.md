@@ -7,8 +7,8 @@ The best way to control Claude Code, Codex and more from any computer or phone
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 83897 |
-| **Forks** | 14734 |
+| **Stars** | 85049 |
+| **Forks** | 14868 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

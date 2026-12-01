@@ -7,8 +7,8 @@ The open source coding agent.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 230015 |
-| **Forks** | 31355 |
+| **Stars** | 230247 |
+| **Forks** | 31406 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

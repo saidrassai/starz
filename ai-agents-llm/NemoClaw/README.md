@@ -7,8 +7,8 @@ Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 23112 |
-| **Forks** | 3239 |
+| **Stars** | 23117 |
+| **Forks** | 3240 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

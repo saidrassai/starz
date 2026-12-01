@@ -7,8 +7,8 @@ Real-time global intelligence dashboard. AI-powered news aggregation, geopolitic
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 91321 |
-| **Forks** | 14198 |
+| **Stars** | 91361 |
+| **Forks** | 14204 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
