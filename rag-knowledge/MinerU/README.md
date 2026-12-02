@@ -7,8 +7,8 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 84555 |
-| **Forks** | 6983 |
+| **Stars** | 84599 |
+| **Forks** | 6984 |
 | **License** | Other |
 
 ## 🏷️ Topics

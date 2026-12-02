@@ -7,7 +7,7 @@ Fully open reproduction of DeepSeek-R1
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 26493 |
+| **Stars** | 26496 |
 | **Forks** | 2452 |
 | **License** | Apache License 2.0 |
 

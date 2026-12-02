@@ -8,7 +8,7 @@ PyTorch Code for Explorative Modeling: Unlocking a Third Pretraining Axis and En
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 261 |
-| **Forks** | 13 |
+| **Forks** | 12 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

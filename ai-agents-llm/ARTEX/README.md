@@ -1,14 +1,14 @@
 # ⭐ BaaRai/ARTEX
 
-Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 26982 |
-| **Forks** | 9770 |
+| **Stars** | 28546 |
+| **Forks** | 10292 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

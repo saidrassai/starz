@@ -7,8 +7,8 @@ Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Ge
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 188652 |
-| **Forks** | 19306 |
+| **Stars** | 188765 |
+| **Forks** | 19323 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ High-precision Semgrep security rules — 146 taint-tracking and secret detectio
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 175 |
+| **Stars** | 180 |
 | **Forks** | 14 |
 | **License** | MIT License |
 

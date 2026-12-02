@@ -7,7 +7,7 @@ Open-source framework for the research and development of foundation models.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4180 |
+| **Stars** | 4182 |
 | **Forks** | 364 |
 | **License** | Apache License 2.0 |
 

@@ -7,13 +7,13 @@ Evaluate and improve AI agents: run agents on tasks, score every attempt, and us
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1369 |
-| **Forks** | 496 |
+| **Stars** | 1373 |
+| **Forks** | 499 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-agent-evaluation, agents, ai-agents, benchmark, coding-agents, evaluations, gym-environment, gymnasium, llm-evaluation, llms, reinforcement-learning-environment, reinforcementlearning, rl-environments, sandbox
+agent-evaluation, agents, ai-agents, benchmark, coding-agents, evaluations, gym-environment, llm-evaluation, llms, reinforcement-learning-environment, reinforcementlearning, rl-environments, sandbox
 
 ## 🔗 Links
 

@@ -7,8 +7,8 @@ Free and Open Source Enterprise Resource Planning (ERP)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 41757 |
-| **Forks** | 13683 |
+| **Stars** | 41784 |
+| **Forks** | 13690 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

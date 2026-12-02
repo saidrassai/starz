@@ -7,8 +7,8 @@ The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Cr
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 110403 |
-| **Forks** | 12450 |
+| **Stars** | 110599 |
+| **Forks** | 12467 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

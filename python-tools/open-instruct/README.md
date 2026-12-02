@@ -7,7 +7,7 @@ AllenAI's post-training codebase
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3953 |
+| **Stars** | 3954 |
 | **Forks** | 621 |
 | **License** | Apache License 2.0 |
 

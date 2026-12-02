@@ -7,7 +7,7 @@ Perplexica is an AI-powered search engine. It is an Open source alternative to P
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 573 |
+| **Stars** | 574 |
 | **Forks** | 64 |
 | **License** | MIT License |
 

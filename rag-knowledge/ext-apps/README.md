@@ -7,8 +7,8 @@ Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 3177 |
-| **Forks** | 452 |
+| **Stars** | 3181 |
+| **Forks** | 454 |
 | **License** | Other |
 
 ## 🏷️ Topics

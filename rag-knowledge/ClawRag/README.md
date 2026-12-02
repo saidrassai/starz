@@ -7,7 +7,7 @@ RAG system combining Docling document processing with ChromaDB vector storage to
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 153 |
+| **Stars** | 154 |
 | **Forks** | 26 |
 | **License** | Other |
 

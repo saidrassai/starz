@@ -7,8 +7,8 @@ Ongoing research training transformer models at scale
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18594 |
-| **Forks** | 4810 |
+| **Stars** | 18604 |
+| **Forks** | 4818 |
 | **License** | Other |
 
 ## 🏷️ Topics

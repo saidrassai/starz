@@ -7,8 +7,8 @@ from vibe coding to agentic engineering - practice makes claude perfect
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 69551 |
-| **Forks** | 6893 |
+| **Stars** | 69593 |
+| **Forks** | 6900 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

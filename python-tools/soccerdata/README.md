@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2150 |
+| **Stars** | 2151 |
 | **Forks** | 333 |
 | **License** | Other |
 

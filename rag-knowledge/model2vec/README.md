@@ -7,7 +7,7 @@ Fast State-of-the-Art Static Embeddings
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2290 |
+| **Stars** | 2296 |
 | **Forks** | 130 |
 | **License** | MIT License |
 

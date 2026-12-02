@@ -7,8 +7,8 @@ Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 162175 |
-| **Forks** | 25611 |
+| **Stars** | 162246 |
+| **Forks** | 25623 |
 | **License** | Other |
 
 ## 🏷️ Topics

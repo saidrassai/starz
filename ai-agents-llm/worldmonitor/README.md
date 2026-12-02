@@ -1,14 +1,14 @@
 # ⭐ koala73/worldmonitor
 
-Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface
+Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 91361 |
-| **Forks** | 14204 |
+| **Stars** | 91393 |
+| **Forks** | 14210 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

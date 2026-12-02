@@ -7,8 +7,8 @@ The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5943 |
-| **Forks** | 677 |
+| **Stars** | 5944 |
+| **Forks** | 680 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

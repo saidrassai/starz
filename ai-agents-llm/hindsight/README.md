@@ -1,4 +1,4 @@
-# ⭐ vectorize-io/hindsight
+# ⭐ hindsightai/hindsight
 
 Hindsight: Agent Memory That Learns
 
@@ -7,8 +7,8 @@ Hindsight: Agent Memory That Learns
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 64285 |
-| **Forks** | 7427 |
+| **Stars** | 64470 |
+| **Forks** | 7432 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
@@ -17,7 +17,7 @@ agentic-ai, agents, ai-memory, memory
 
 ## 🔗 Links
 
-- 🌐 [View on GitHub](https://github.com/vectorize-io/hindsight)
+- 🌐 [View on GitHub](https://github.com/hindsightai/hindsight)
 
 ---
 *Added via [starz](https://github.com/saidrassai/starz) · [@saidrassai](https://github.com/saidrassai)*

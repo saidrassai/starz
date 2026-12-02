@@ -7,8 +7,8 @@ ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7969 |
-| **Forks** | 1131 |
+| **Stars** | 7983 |
+| **Forks** | 1133 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

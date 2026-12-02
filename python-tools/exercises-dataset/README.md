@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 24237 |
-| **Forks** | 3113 |
+| **Stars** | 24263 |
+| **Forks** | 3120 |
 | **License** | Other |
 
 ## 🏷️ Topics

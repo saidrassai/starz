@@ -7,7 +7,7 @@ Eagle: Frontier Vision-Language Models with Data-Centric Strategies
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3875 |
+| **Stars** | 3877 |
 | **Forks** | 373 |
 | **License** | Apache License 2.0 |
 

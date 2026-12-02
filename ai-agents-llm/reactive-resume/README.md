@@ -7,8 +7,8 @@ A one-of-a-kind resume builder that keeps your privacy in mind. Completely secur
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 46238 |
-| **Forks** | 4987 |
+| **Stars** | 46274 |
+| **Forks** | 4994 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
