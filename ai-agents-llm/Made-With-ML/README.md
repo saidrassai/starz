@@ -7,8 +7,8 @@ Learn how to develop, deploy and iterate on production-grade ML applications.
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 50301 |
-| **Forks** | 7844 |
+| **Stars** | 50326 |
+| **Forks** | 7845 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

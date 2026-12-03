@@ -7,8 +7,8 @@ Evaluate and improve AI agents: run agents on tasks, score every attempt, and us
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1373 |
-| **Forks** | 499 |
+| **Stars** | 1376 |
+| **Forks** | 505 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

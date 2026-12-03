@@ -7,7 +7,7 @@ Databricks Toolkit for Coding Agents provided by Field Engineering
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2000 |
+| **Stars** | 2002 |
 | **Forks** | 442 |
 | **License** | Other |
 

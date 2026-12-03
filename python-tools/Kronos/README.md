@@ -7,8 +7,8 @@ Kronos: A Foundation Model for the Language of Financial Markets
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 48369 |
-| **Forks** | 8012 |
+| **Stars** | 48401 |
+| **Forks** | 8018 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

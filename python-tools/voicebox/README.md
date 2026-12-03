@@ -7,8 +7,8 @@ The open-source AI voice studio. Clone, dictate, create.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 61656 |
-| **Forks** | 7801 |
+| **Stars** | 61704 |
+| **Forks** | 7814 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

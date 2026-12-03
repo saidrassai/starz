@@ -7,8 +7,8 @@ The free coding agent
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 14410 |
-| **Forks** | 1561 |
+| **Stars** | 14424 |
+| **Forks** | 1565 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

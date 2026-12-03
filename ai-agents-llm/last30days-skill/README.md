@@ -1,14 +1,14 @@
 # ⭐ mvanhorn/last30days-skill
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 78928 |
-| **Forks** | 7146 |
+| **Stars** | 79576 |
+| **Forks** | 7269 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

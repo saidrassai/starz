@@ -7,7 +7,7 @@ OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platfo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4700 |
+| **Stars** | 4701 |
 | **Forks** | 520 |
 | **License** | Apache License 2.0 |
 

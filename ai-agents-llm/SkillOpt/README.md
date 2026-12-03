@@ -7,13 +7,13 @@ SkillOpt is a text-space optimizer that trains reusable natural-language skills 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 19491 |
-| **Forks** | 1859 |
+| **Stars** | 19522 |
+| **Forks** | 1861 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agent-skills, self-evolving-agents
+agent-skills, agentopt, ai-agents, llm-agents, prompt-optimization, self-evolving-agents, skill-learning
 
 ## 🔗 Links
 

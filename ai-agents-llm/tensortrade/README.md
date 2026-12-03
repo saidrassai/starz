@@ -7,7 +7,7 @@ An open source reinforcement learning framework for training, evaluating, and de
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7358 |
+| **Stars** | 7360 |
 | **Forks** | 1350 |
 | **License** | Apache License 2.0 |
 

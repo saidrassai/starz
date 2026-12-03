@@ -7,13 +7,13 @@ An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI coll
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 16152 |
-| **Forks** | 1123 |
+| **Stars** | 16163 |
+| **Forks** | 1122 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-claude-code, codex, deepseek-harness, grok, ide, obsidian, obsidian-plugin, opencode, pi, productivity
+antigravity, claude-code, codex, deepseek-harness, grok, ide, obsidian, obsidian-plugin, opencode, pi, productivity
 
 ## 🔗 Links
 

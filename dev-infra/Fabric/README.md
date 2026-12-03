@@ -7,8 +7,8 @@ Fabric is an open-source framework for augmenting humans using AI. It provides a
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 44820 |
-| **Forks** | 4381 |
+| **Stars** | 44835 |
+| **Forks** | 4384 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

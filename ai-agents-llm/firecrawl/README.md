@@ -7,8 +7,8 @@ Firecrawl is the knowledge infrastructure to make your agents smarter. It connec
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 214528 |
-| **Forks** | 11431 |
+| **Stars** | 215407 |
+| **Forks** | 11483 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

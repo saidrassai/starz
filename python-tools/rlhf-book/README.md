@@ -7,8 +7,8 @@ Textbook on reinforcement learning from human feedback
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2560 |
-| **Forks** | 306 |
+| **Stars** | 2563 |
+| **Forks** | 308 |
 | **License** | Other |
 
 ## 🏷️ Topics

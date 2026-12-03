@@ -7,7 +7,7 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 17530 |
+| **Stars** | 17532 |
 | **Forks** | 1485 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ https://arxiv.org/abs/2606.28344. The end of web parsing. The beginning of scala
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11258 |
-| **Forks** | 1021 |
+| **Stars** | 11319 |
+| **Forks** | 1026 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

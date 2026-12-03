@@ -7,8 +7,8 @@ The open agent skills tool - npx skills
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 41641 |
-| **Forks** | 3709 |
+| **Stars** | 42017 |
+| **Forks** | 3742 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

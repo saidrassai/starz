@@ -7,8 +7,8 @@ Reverse engineer anything with agents, from app behavior down to native binaries
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 486082 |
-| **Forks** | 117743 |
+| **Stars** | 487316 |
+| **Forks** | 117951 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Make changes to FMHY
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 13052 |
+| **Stars** | 13064 |
 | **Forks** | 3399 |
 | **License** | Not specified |
 

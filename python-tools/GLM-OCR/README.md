@@ -7,7 +7,7 @@ GLM-OCR: Accurate ×  Fast × Comprehensive
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7618 |
+| **Stars** | 7623 |
 | **Forks** | 681 |
 | **License** | Apache License 2.0 |
 
