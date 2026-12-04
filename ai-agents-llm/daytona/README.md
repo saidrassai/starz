@@ -7,8 +7,8 @@ Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 71215 |
-| **Forks** | 5636 |
+| **Stars** | 71214 |
+| **Forks** | 5635 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

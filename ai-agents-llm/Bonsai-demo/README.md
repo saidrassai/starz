@@ -7,8 +7,8 @@ Bonsai Demo
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 3696 |
-| **Forks** | 430 |
+| **Stars** | 3720 |
+| **Forks** | 436 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

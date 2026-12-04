@@ -7,8 +7,8 @@ Your Personal AI Assistant; easy to install, deploy on your own machine or on th
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 38416 |
-| **Forks** | 3331 |
+| **Stars** | 38464 |
+| **Forks** | 3337 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

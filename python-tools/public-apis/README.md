@@ -7,8 +7,8 @@ A collective list of free APIs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 502655 |
-| **Forks** | 56714 |
+| **Stars** | 502827 |
+| **Forks** | 56781 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

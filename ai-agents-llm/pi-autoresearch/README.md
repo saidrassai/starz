@@ -6,9 +6,9 @@ Autonomous experiment loop extension for pi
 
 | Field | Value |
 |-------|-------|
-| **Language** | TypeScript |
-| **Stars** | 8509 |
-| **Forks** | 478 |
+| **Language** | JavaScript |
+| **Stars** | 8523 |
+| **Forks** | 479 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

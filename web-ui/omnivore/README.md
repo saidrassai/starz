@@ -7,7 +7,7 @@ Omnivore is a complete, open source read-it-later solution for people who like r
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 16446 |
+| **Stars** | 16449 |
 | **Forks** | 1264 |
 | **License** | GNU Affero General Public License v3.0 |
 

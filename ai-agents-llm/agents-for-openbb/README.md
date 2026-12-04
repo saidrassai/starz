@@ -8,7 +8,7 @@ Custom agents for OpenBB Workspace
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 416 |
-| **Forks** | 114 |
+| **Forks** | 113 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

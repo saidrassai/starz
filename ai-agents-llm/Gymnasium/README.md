@@ -7,8 +7,8 @@ A standard API for single-agent reinforcement learning environments, with popula
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12876 |
-| **Forks** | 1560 |
+| **Stars** | 12879 |
+| **Forks** | 1562 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

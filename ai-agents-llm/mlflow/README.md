@@ -7,13 +7,13 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 29056 |
-| **Forks** | 6692 |
+| **Stars** | 29072 |
+| **Forks** | 6696 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-agentops, agents, ai, ai-governance, apache-spark, evaluation, langchain, llm-evaluation, llmops, machine-learning, ml, mlflow, mlops, model-management, observability, open-source, openai, prompt-engineering
+agentops, agents, ai, ai-governance, apache-spark, evaluation, langchain, llm-evaluation, llm-observability, llmops, machine-learning, mlflow, mlops, model-management, observability, open-source, openai, prompt-engineering, self-hosted, tracing
 
 ## 🔗 Links
 

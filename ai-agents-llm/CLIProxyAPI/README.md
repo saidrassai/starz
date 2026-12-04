@@ -7,8 +7,8 @@ Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 59909 |
-| **Forks** | 9190 |
+| **Stars** | 59978 |
+| **Forks** | 9199 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

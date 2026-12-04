@@ -7,8 +7,8 @@ The most powerful and modular diffusion model GUI, api and backend with a graph/
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 149663 |
-| **Forks** | 17903 |
+| **Stars** | 149821 |
+| **Forks** | 17926 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

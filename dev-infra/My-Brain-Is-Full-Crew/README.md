@@ -8,7 +8,7 @@ Built by a PhD whose memory was failing, whose diet was a mess, and whose anxiet
 |-------|-------|
 | **Language** | Shell |
 | **Stars** | 3940 |
-| **Forks** | 368 |
+| **Forks** | 367 |
 | **License** | Other |
 
 ## 🏷️ Topics

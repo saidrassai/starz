@@ -7,7 +7,7 @@ Supporting code for Welch Labs AI Book
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 404 |
+| **Stars** | 405 |
 | **Forks** | 102 |
 | **License** | MIT License |
 

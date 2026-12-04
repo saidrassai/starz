@@ -7,13 +7,13 @@ Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 14882 |
-| **Forks** | 2185 |
+| **Stars** | 14892 |
+| **Forks** | 2189 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
 
-anthropic, anthropic-ai, anthropic-claude, claude, claude-api, claude-code, claude-code-ui, claudecode, gui, mobile-first, react, ui
+anthropic, anthropic-ai, anthropic-claude, claude, claude-api, claude-code, claude-code-ui, claudecode, cloudcli, gui, mobile-first, react, ui
 
 ## 🔗 Links
 

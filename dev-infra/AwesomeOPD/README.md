@@ -8,7 +8,7 @@ Awesome List for On-Policy Distillation
 |-------|-------|
 | **Language** | — |
 | **Stars** | 888 |
-| **Forks** | 27 |
+| **Forks** | 26 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

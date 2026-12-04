@@ -7,8 +7,8 @@ Open Data Platform for analysts, quants and AI agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 76000 |
-| **Forks** | 7944 |
+| **Stars** | 76025 |
+| **Forks** | 7952 |
 | **License** | Other |
 
 ## 🏷️ Topics

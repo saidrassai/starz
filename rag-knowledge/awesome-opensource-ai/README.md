@@ -1,4 +1,4 @@
-# ⭐ alvinreal/awesome-opensource-ai
+# ⭐ tonyzedginidze/awesome-opensource-ai
 
 Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.
 
@@ -7,8 +7,8 @@ Curated list of the best truly open-source AI projects, models, tools, and infra
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5087 |
-| **Forks** | 839 |
+| **Stars** | 5091 |
+| **Forks** | 856 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics
@@ -17,7 +17,7 @@ agents, ai, artificial-intelligence, awesome, awesome-list, generative-ai, llm, 
 
 ## 🔗 Links
 
-- 🌐 [View on GitHub](https://github.com/alvinreal/awesome-opensource-ai)
+- 🌐 [View on GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai)
 
 ---
 *Added via [starz](https://github.com/saidrassai/starz) · [@saidrassai](https://github.com/saidrassai)*

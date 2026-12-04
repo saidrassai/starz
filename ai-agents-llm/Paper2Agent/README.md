@@ -7,8 +7,8 @@ Paper2Agent is a multi-agent AI system that automatically transforms research pa
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4136 |
-| **Forks** | 616 |
+| **Stars** | 4141 |
+| **Forks** | 619 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

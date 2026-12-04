@@ -7,7 +7,7 @@ A markdown native slides tool for academics building with agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 390 |
+| **Stars** | 391 |
 | **Forks** | 25 |
 | **License** | MIT License |
 

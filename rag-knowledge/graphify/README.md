@@ -7,8 +7,8 @@ Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryab
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 156316 |
-| **Forks** | 15034 |
+| **Stars** | 156697 |
+| **Forks** | 15069 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
