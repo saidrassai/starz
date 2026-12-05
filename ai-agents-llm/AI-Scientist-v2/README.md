@@ -7,7 +7,7 @@ The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic T
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7583 |
+| **Stars** | 7587 |
 | **Forks** | 1023 |
 | **License** | Other |
 

@@ -7,8 +7,8 @@ Vane is an AI-powered answering engine.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 38402 |
-| **Forks** | 4331 |
+| **Stars** | 38409 |
+| **Forks** | 4334 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

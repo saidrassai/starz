@@ -7,8 +7,8 @@ A pattern-based approach to learn technical interview questions
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 14409 |
-| **Forks** | 2315 |
+| **Stars** | 14415 |
+| **Forks** | 2314 |
 | **License** | Other |
 
 ## 🏷️ Topics

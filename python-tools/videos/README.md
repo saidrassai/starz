@@ -7,7 +7,7 @@ Code for the manim-generated scenes used in 3blue1brown videos
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11580 |
+| **Stars** | 11584 |
 | **Forks** | 2096 |
 | **License** | Other |
 

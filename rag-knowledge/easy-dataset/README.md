@@ -7,8 +7,8 @@ A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 15161 |
-| **Forks** | 1558 |
+| **Stars** | 15163 |
+| **Forks** | 1560 |
 | **License** | Other |
 
 ## 🏷️ Topics

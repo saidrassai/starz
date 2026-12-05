@@ -7,7 +7,7 @@ A coding agent for open models like Kimi K3.1 and GLM 5.3
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 69021 |
+| **Stars** | 69023 |
 | **Forks** | 5956 |
 | **License** | Apache License 2.0 |
 

@@ -7,7 +7,7 @@ A PHP tool that helps you write eBooks in markdown and convert to PDF.
 | Field | Value |
 |-------|-------|
 | **Language** | PHP |
-| **Stars** | 2006 |
+| **Stars** | 2005 |
 | **Forks** | 159 |
 | **License** | MIT License |
 

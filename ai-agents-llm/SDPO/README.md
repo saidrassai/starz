@@ -7,7 +7,7 @@ Reinforcement Learning via Self-Distillation (SDPO)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1162 |
+| **Stars** | 1163 |
 | **Forks** | 131 |
 | **License** | Apache License 2.0 |
 

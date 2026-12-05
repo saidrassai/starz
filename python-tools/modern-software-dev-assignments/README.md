@@ -8,7 +8,7 @@ Assignments for CS146S: The Modern Software Dev (Stanford University Fall 2026/2
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 5440 |
-| **Forks** | 1145 |
+| **Forks** | 1143 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

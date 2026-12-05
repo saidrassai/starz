@@ -7,8 +7,8 @@ Allow all your Claude Codes to message each other ad-hoc!
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2209 |
-| **Forks** | 305 |
+| **Stars** | 2207 |
+| **Forks** | 304 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

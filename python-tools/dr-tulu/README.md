@@ -7,7 +7,7 @@ Official repository for DR Tulu: Reinforcement Learning with Evolving Rubrics fo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 732 |
+| **Stars** | 735 |
 | **Forks** | 78 |
 | **License** | Apache License 2.0 |
 

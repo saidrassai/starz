@@ -7,8 +7,8 @@ Code search MCP for Claude Code. Make entire codebase the context for any coding
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 12750 |
-| **Forks** | 943 |
+| **Stars** | 12754 |
+| **Forks** | 944 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

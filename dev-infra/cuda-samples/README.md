@@ -7,8 +7,8 @@ Samples for CUDA Developers which demonstrates features in CUDA Toolkit
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 9821 |
-| **Forks** | 2459 |
+| **Stars** | 9823 |
+| **Forks** | 2460 |
 | **License** | Other |
 
 ## 🏷️ Topics

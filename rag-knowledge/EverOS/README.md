@@ -7,8 +7,8 @@ One portable memory layer for every AI agent: local-first, Markdown-native, user
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14045 |
-| **Forks** | 990 |
+| **Stars** | 14052 |
+| **Forks** | 991 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

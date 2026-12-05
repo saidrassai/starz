@@ -7,8 +7,8 @@ FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Juni
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 145010 |
-| **Forks** | 34602 |
+| **Stars** | 145021 |
+| **Forks** | 34598 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

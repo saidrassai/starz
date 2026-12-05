@@ -8,7 +8,7 @@ Convert documents to structured data effortlessly. Unstructured is open-source E
 |-------|-------|
 | **Language** | HTML |
 | **Stars** | 15817 |
-| **Forks** | 1415 |
+| **Forks** | 1418 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Incremental engine for long horizon agents 🌟 Star if you like it!
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 11990 |
+| **Stars** | 11991 |
 | **Forks** | 939 |
 | **License** | Apache License 2.0 |
 

@@ -1,6 +1,6 @@
 # ⭐ STARZ — Topics (reverse index)
 
-> 2364 distinct topics across 847 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
+> 2367 distinct topics across 847 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
 
 ---
 
@@ -1017,6 +1017,7 @@
 | career | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
 | career-ops | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
 | catalog | 1 | [NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment](https://github.com/NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment) |
+| cbiou | 1 | [roboflow/trackers](https://github.com/roboflow/trackers) |
 | cc2api | 1 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) |
 | ccf | 1 | [BUAADreamer/EasyRAG](https://github.com/BUAADreamer/EasyRAG) |
 | censorship | 1 | [p-e-w/heretic](https://github.com/p-e-w/heretic) |
@@ -1637,6 +1638,7 @@
 | math-ocr | 1 | [datalab-to/chandra](https://github.com/datalab-to/chandra) |
 | math-reasoning | 1 | [rasbt/reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) |
 | matrix | 1 | [tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations) |
+| mcbyte | 1 | [roboflow/trackers](https://github.com/roboflow/trackers) |
 | mcp-apps | 1 | [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) |
 | mcp-client | 1 | [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) |
 | mcp-gateway | 1 | [BerriAI/litellm](https://github.com/BerriAI/litellm) |
@@ -1949,6 +1951,7 @@
 | qwenpaw | 1 | [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) |
 | r1-zero | 1 | [om-ai-lab/VLM-R1](https://github.com/om-ai-lab/VLM-R1) |
 | radix-ui | 1 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui) |
+| railway | 1 | [Dokploy/dokploy](https://github.com/Dokploy/dokploy) |
 | ray-serve | 1 | [redai-studio/Relax](https://github.com/redai-studio/Relax) |
 | raylib | 1 | [OpenRLHF/OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) |
 | rdma | 1 | [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) |

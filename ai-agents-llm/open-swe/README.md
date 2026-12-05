@@ -7,8 +7,8 @@ An Open-Source Asynchronous Coding Agent
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11281 |
-| **Forks** | 1331 |
+| **Stars** | 11282 |
+| **Forks** | 1334 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ A repo on resources for training agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 165 |
+| **Stars** | 166 |
 | **Forks** | 32 |
 | **License** | Apache License 2.0 |
 

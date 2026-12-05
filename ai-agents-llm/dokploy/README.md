@@ -7,13 +7,13 @@ Open Source Alternative to Vercel, Netlify and Heroku.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 38880 |
-| **Forks** | 3220 |
+| **Stars** | 38897 |
+| **Forks** | 3225 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-agents, ai, backend, backups, databases, deployment, deployments, devops, docker, frontend, mariadb, mongodb, mysql, nextjs, postgresql, self-hosted, vps
+agents, ai, backend, backups, databases, deployment, deployments, devops, docker, frontend, mariadb, mongodb, mysql, nextjs, postgresql, railway, self-hosted, vps
 
 ## 🔗 Links
 

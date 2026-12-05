@@ -7,8 +7,8 @@ Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQz
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 5828 |
-| **Forks** | 773 |
+| **Stars** | 5825 |
+| **Forks** | 778 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
