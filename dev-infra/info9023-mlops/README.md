@@ -8,7 +8,7 @@ Repo centralising material for the ULiege course INFO9023 "Machine Learning Syst
 |-------|-------|
 | **Language** | — |
 | **Stars** | 198 |
-| **Forks** | 22 |
+| **Forks** | 23 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ A curated collection of practical AI projects implementing OCR systems, RAG, AI 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4147 |
-| **Forks** | 991 |
+| **Stars** | 4180 |
+| **Forks** | 993 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

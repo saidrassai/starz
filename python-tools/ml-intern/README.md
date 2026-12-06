@@ -7,7 +7,7 @@ Archived — ML Intern is no longer maintained. Continue with HuggingChat.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10763 |
+| **Stars** | 10761 |
 | **Forks** | 1183 |
 | **License** | Apache License 2.0 |
 

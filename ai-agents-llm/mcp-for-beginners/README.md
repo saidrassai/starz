@@ -6,9 +6,9 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 
 | Field | Value |
 |-------|-------|
-| **Language** | Jupyter Notebook |
-| **Stars** | 17801 |
-| **Forks** | 5724 |
+| **Language** | Python |
+| **Stars** | 17805 |
+| **Forks** | 5725 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

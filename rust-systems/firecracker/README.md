@@ -7,8 +7,8 @@ Secure and fast microVMs for serverless computing.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 38357 |
-| **Forks** | 2805 |
+| **Stars** | 38365 |
+| **Forks** | 2807 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

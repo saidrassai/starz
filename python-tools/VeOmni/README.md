@@ -8,7 +8,7 @@ VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recip
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 2326 |
-| **Forks** | 334 |
+| **Forks** | 335 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

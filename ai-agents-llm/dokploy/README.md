@@ -7,8 +7,8 @@ Open Source Alternative to Vercel, Netlify and Heroku.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 38897 |
-| **Forks** | 3225 |
+| **Stars** | 38915 |
+| **Forks** | 3234 |
 | **License** | Other |
 
 ## 🏷️ Topics

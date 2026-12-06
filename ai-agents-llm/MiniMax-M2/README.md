@@ -7,7 +7,7 @@ MiniMax-M2, a model built for Max coding & agentic workflows.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 2606 |
+| **Stars** | 2604 |
 | **Forks** | 216 |
 | **License** | Other |
 

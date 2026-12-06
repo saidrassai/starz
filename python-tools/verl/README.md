@@ -8,7 +8,7 @@ verl/HybridFlow: A Flexible and Efficient RL Post-Training Framework
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 767 |
-| **Forks** | 84 |
+| **Forks** | 83 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

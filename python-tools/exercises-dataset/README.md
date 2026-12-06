@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 24324 |
+| **Stars** | 24339 |
 | **Forks** | 3131 |
 | **License** | Other |
 

@@ -7,8 +7,8 @@ Hindsight: Agent Memory That Learns
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 65009 |
-| **Forks** | 7469 |
+| **Stars** | 65132 |
+| **Forks** | 7475 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

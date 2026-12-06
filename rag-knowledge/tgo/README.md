@@ -7,7 +7,7 @@ Open-source AI Agent Customer Service Platform. Build AI agent teams with LLM or
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 676 |
+| **Stars** | 678 |
 | **Forks** | 129 |
 | **License** | Other |
 

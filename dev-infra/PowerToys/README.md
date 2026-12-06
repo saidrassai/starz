@@ -7,8 +7,8 @@ Microsoft PowerToys is a collection of utilities that supercharge productivity a
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 141780 |
-| **Forks** | 8766 |
+| **Stars** | 141816 |
+| **Forks** | 8775 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

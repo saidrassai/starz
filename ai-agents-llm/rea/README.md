@@ -1,14 +1,14 @@
 # ⭐ morluto/rea
 
-Reverse engineer anything with agents, from app behavior down to native binaries.
+Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 489579 |
-| **Forks** | 118307 |
+| **Stars** | 490502 |
+| **Forks** | 118477 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

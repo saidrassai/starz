@@ -7,7 +7,7 @@ The sandbox agent framework.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 8722 |
+| **Stars** | 8727 |
 | **Forks** | 530 |
 | **License** | Apache License 2.0 |
 

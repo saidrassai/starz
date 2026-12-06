@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 493 |
+| **Stars** | 494 |
 | **Forks** | 34 |
 | **License** | MIT License |
 

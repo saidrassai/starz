@@ -7,8 +7,8 @@ A self-hostable bookmark-everything app (links, notes and images) with AI-based 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31039 |
-| **Forks** | 1714 |
+| **Stars** | 31053 |
+| **Forks** | 1712 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

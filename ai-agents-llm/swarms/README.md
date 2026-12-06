@@ -7,7 +7,7 @@ The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarm
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7422 |
+| **Stars** | 7423 |
 | **Forks** | 1091 |
 | **License** | Apache License 2.0 |
 

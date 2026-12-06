@@ -7,8 +7,8 @@ Official, Anthropic-managed directory of high quality Claude Code Plugins.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 49158 |
-| **Forks** | 5203 |
+| **Stars** | 49226 |
+| **Forks** | 5212 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

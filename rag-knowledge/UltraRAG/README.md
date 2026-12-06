@@ -7,8 +7,8 @@ A Low-Code MCP Framework for Building Complex and Innovative RAG Pipelines
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5765 |
-| **Forks** | 463 |
+| **Stars** | 5763 |
+| **Forks** | 465 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

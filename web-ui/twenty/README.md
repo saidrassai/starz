@@ -7,8 +7,8 @@ The open alternative to Salesforce, designed for AI.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 61895 |
-| **Forks** | 10303 |
+| **Stars** | 61920 |
+| **Forks** | 10312 |
 | **License** | Other |
 
 ## 🏷️ Topics

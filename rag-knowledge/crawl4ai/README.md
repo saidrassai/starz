@@ -7,7 +7,7 @@ Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for A
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 88495 |
+| **Stars** | 88540 |
 | **Forks** | 9247 |
 | **License** | Apache License 2.0 |
 

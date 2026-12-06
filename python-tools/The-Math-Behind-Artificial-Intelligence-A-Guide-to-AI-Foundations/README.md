@@ -7,7 +7,7 @@ A book on the mathematical foundations of AI from an engineering perspective.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 192 |
+| **Stars** | 195 |
 | **Forks** | 44 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 80885 |
-| **Forks** | 7576 |
+| **Stars** | 81205 |
+| **Forks** | 7675 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

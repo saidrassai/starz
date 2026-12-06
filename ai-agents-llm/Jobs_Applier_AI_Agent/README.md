@@ -7,8 +7,8 @@ AIHawk: AI job application bot, automated job search, job hunting, auto-apply to
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 32746 |
-| **Forks** | 4780 |
+| **Stars** | 32751 |
+| **Forks** | 4781 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

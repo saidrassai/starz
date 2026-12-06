@@ -7,7 +7,7 @@ Fast and accurate AI powered file content types detection
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 18903 |
+| **Stars** | 18904 |
 | **Forks** | 1191 |
 | **License** | Apache License 2.0 |
 

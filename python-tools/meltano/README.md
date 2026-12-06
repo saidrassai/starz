@@ -7,8 +7,8 @@ Meltano: the declarative code-first data integration engine that powers your wil
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2690 |
-| **Forks** | 286 |
+| **Stars** | 2691 |
+| **Forks** | 287 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

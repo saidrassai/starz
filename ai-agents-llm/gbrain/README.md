@@ -7,8 +7,8 @@ Garry's Opinionated OpenClaw/Hermes Agent Brain
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 33894 |
-| **Forks** | 5079 |
+| **Stars** | 33950 |
+| **Forks** | 5089 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

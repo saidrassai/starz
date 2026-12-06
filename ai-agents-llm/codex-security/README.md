@@ -7,8 +7,8 @@ OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixi
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 14573 |
-| **Forks** | 1170 |
+| **Stars** | 14584 |
+| **Forks** | 1169 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

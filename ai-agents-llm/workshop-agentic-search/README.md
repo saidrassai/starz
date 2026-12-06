@@ -8,7 +8,7 @@ Workshop: Agentic Search for Context Engineering
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 327 |
-| **Forks** | 57 |
+| **Forks** | 58 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
