@@ -7,8 +7,8 @@ Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 16242 |
-| **Forks** | 1855 |
+| **Stars** | 16248 |
+| **Forks** | 1856 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

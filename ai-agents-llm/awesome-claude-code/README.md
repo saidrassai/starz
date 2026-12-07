@@ -7,8 +7,8 @@ A hand-picked collection of the finest of resources for the most awesome of agen
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 59454 |
-| **Forks** | 5052 |
+| **Stars** | 59518 |
+| **Forks** | 5055 |
 | **License** | Other |
 
 ## 🏷️ Topics

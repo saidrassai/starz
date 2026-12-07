@@ -7,8 +7,8 @@ Course to get into Large Language Models (LLMs) with roadmaps and Colab notebook
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 85516 |
-| **Forks** | 9946 |
+| **Stars** | 85567 |
+| **Forks** | 9960 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

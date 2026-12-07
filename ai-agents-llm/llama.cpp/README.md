@@ -7,8 +7,8 @@ LLM inference in C/C++
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 137632 |
-| **Forks** | 26676 |
+| **Stars** | 137940 |
+| **Forks** | 26738 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

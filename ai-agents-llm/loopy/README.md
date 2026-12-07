@@ -7,8 +7,8 @@ A library of practical AI-agent loops and an installable skill for finding, adap
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 3276 |
-| **Forks** | 287 |
+| **Stars** | 3277 |
+| **Forks** | 288 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

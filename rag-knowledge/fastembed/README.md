@@ -8,7 +8,7 @@ Fast, Accurate, Lightweight Python library to make State of the Art Embedding
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 3326 |
-| **Forks** | 330 |
+| **Forks** | 332 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

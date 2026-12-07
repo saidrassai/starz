@@ -7,7 +7,7 @@ Knowledge graph explorer for machine learning
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 160 |
+| **Stars** | 161 |
 | **Forks** | 35 |
 | **License** | MIT License |
 

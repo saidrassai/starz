@@ -7,7 +7,7 @@ A list of tools that are open-source, in-browser, and require no-signups!
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 4657 |
+| **Stars** | 4660 |
 | **Forks** | 272 |
 | **License** | GNU General Public License v3.0 |
 

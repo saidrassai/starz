@@ -7,8 +7,8 @@ There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 82477 |
-| **Forks** | 6235 |
+| **Stars** | 82522 |
+| **Forks** | 6234 |
 | **License** | Other |
 
 ## 🏷️ Topics

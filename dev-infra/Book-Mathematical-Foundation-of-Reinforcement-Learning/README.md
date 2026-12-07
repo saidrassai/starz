@@ -7,8 +7,8 @@ This is the homepage of a new book entitled "Mathematical Foundations of Reinfor
 | Field | Value |
 |-------|-------|
 | **Language** | MATLAB |
-| **Stars** | 18648 |
-| **Forks** | 1748 |
+| **Stars** | 18657 |
+| **Forks** | 1749 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

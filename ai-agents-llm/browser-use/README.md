@@ -7,8 +7,8 @@ Browser Use: open source browser agent infrastructure
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 122830 |
-| **Forks** | 13762 |
+| **Stars** | 122903 |
+| **Forks** | 13769 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

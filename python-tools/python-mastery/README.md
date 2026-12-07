@@ -7,7 +7,7 @@ Advanced Python Mastery (course by @dabeaz)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 13344 |
+| **Stars** | 13345 |
 | **Forks** | 2317 |
 | **License** | Creative Commons Attribution Share Alike 4.0 International |
 

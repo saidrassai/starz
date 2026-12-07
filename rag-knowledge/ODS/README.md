@@ -1,19 +1,19 @@
 # ⭐ Osmantic/ODS
 
-ODS V3: Turn your PC, Mac, or Linux box into a private AI server.
+Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8092 |
-| **Forks** | 1150 |
+| **Stars** | 8111 |
+| **Forks** | 1155 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-ai-agents, amd, comfyui, docker, llama-cpp, llm, local-ai, n8n, nvidia, open-webui, rag, self-hosted, speech-to-text, strix-halo, text-to-speech, workflow-automation
+ai-agents, amd, comfyui, docker, llama-cpp, llm, local-ai, n8n, nvidia, ods, open-webui, osmantic, rag, self-hosted, speech-to-text, strix-halo, text-to-speech, workflow-automation
 
 ## 🔗 Links
 

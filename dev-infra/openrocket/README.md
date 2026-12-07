@@ -7,7 +7,7 @@ Model-rocketry aerodynamics and trajectory simulation software
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 3305 |
+| **Stars** | 3306 |
 | **Forks** | 729 |
 | **License** | Other |
 

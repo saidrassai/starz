@@ -7,8 +7,8 @@ A collection of notebooks/recipes showcasing some fun and effective ways of usin
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 55725 |
-| **Forks** | 6806 |
+| **Stars** | 55771 |
+| **Forks** | 6816 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
