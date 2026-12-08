@@ -7,8 +7,8 @@ An open-source inference engine for AI functions in SQL
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 218 |
-| **Forks** | 25 |
+| **Stars** | 233 |
+| **Forks** | 26 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

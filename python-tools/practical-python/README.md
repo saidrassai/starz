@@ -7,7 +7,7 @@ Practical Python Programming (course by @dabeaz)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10969 |
+| **Stars** | 10970 |
 | **Forks** | 7308 |
 | **License** | Creative Commons Attribution Share Alike 4.0 International |
 

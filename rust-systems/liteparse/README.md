@@ -7,8 +7,8 @@ A fast, helpful, and open-source document parser
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 13626 |
-| **Forks** | 968 |
+| **Stars** | 13635 |
+| **Forks** | 970 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

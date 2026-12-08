@@ -7,7 +7,7 @@ The official repo for “Dolphin: Document Image Parsing via Heterogeneous Ancho
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 9063 |
+| **Stars** | 9064 |
 | **Forks** | 773 |
 | **License** | Other |
 

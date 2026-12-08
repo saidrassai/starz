@@ -8,7 +8,7 @@ Generative UI SDK for React
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 11224 |
-| **Forks** | 579 |
+| **Forks** | 578 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

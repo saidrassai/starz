@@ -8,7 +8,7 @@ Roo Code gives you a whole dev team of AI agents in your code editor.
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 24226 |
-| **Forks** | 3441 |
+| **Forks** | 3442 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

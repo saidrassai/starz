@@ -7,8 +7,8 @@ See, hear, and interact on your local devices.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 27224 |
-| **Forks** | 2140 |
+| **Stars** | 27232 |
+| **Forks** | 2138 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ runs anywhere. uses anything
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 34672 |
-| **Forks** | 9126 |
+| **Stars** | 34682 |
+| **Forks** | 9127 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ PowerShell for every system!
 | Field | Value |
 |-------|-------|
 | **Language** | C# |
-| **Stars** | 56425 |
-| **Forks** | 8589 |
+| **Stars** | 56435 |
+| **Forks** | 8592 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

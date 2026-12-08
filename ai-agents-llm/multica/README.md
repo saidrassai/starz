@@ -1,14 +1,14 @@
 # ⭐ multica-ai/multica
 
-Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 59306 |
-| **Forks** | 7809 |
+| **Stars** | 59450 |
+| **Forks** | 7831 |
 | **License** | Other |
 
 ## 🏷️ Topics

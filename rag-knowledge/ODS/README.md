@@ -7,8 +7,8 @@ Local AI on your own hardware: models, chat, agents, and workflows for Linux, Ap
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8111 |
-| **Forks** | 1155 |
+| **Stars** | 8128 |
+| **Forks** | 1157 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

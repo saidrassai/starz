@@ -7,8 +7,8 @@ Removes 20+ patterns of AI slop from any piece of writing.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14044 |
-| **Forks** | 998 |
+| **Stars** | 14057 |
+| **Forks** | 1000 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ The design vocabulary for your coding agent. Steer with polish and bolder, revie
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 123020 |
-| **Forks** | 7504 |
+| **Stars** | 123569 |
+| **Forks** | 7545 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

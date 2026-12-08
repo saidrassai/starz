@@ -7,8 +7,8 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 81447 |
-| **Forks** | 7577 |
+| **Stars** | 81928 |
+| **Forks** | 7538 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Servo aims to empower developers with a lightweight, high-performance alternativ
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 38783 |
-| **Forks** | 3954 |
+| **Stars** | 38791 |
+| **Forks** | 3955 |
 | **License** | Mozilla Public License 2.0 |
 
 ## 🏷️ Topics

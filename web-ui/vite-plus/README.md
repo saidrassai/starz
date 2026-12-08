@@ -7,7 +7,7 @@ The unified toolchain and entry point for web development.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 6755 |
+| **Stars** | 6758 |
 | **Forks** | 316 |
 | **License** | MIT License |
 

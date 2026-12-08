@@ -7,7 +7,7 @@ Create badass, fluid and smooth transitions between your website’s pages
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 13021 |
+| **Stars** | 13022 |
 | **Forks** | 498 |
 | **License** | MIT License |
 

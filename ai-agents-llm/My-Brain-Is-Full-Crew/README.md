@@ -1,13 +1,13 @@
 # ⭐ gnekt/My-Brain-Is-Full-Crew
 
-Built by a PhD with ADHD who couldn't make any other Obsidian second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
+Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 3942 |
+| **Stars** | 3947 |
 | **Forks** | 367 |
 | **License** | Other |
 

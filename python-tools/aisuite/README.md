@@ -7,8 +7,8 @@ Simple, unified interface to multiple Generative AI providers
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 16448 |
-| **Forks** | 1753 |
+| **Stars** | 16456 |
+| **Forks** | 1755 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

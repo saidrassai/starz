@@ -7,8 +7,8 @@ Open-source AI red teaming toolkit from Microsoft. Test generative AI systems wi
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5292 |
-| **Forks** | 1191 |
+| **Stars** | 5299 |
+| **Forks** | 1199 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ N64 Game-Engine and Editor using libdragon & tiny3d
 |-------|-------|
 | **Language** | C++ |
 | **Stars** | 3312 |
-| **Forks** | 163 |
+| **Forks** | 160 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
