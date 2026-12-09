@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 108438 |
-| **Forks** | 11421 |
+| **Stars** | 108551 |
+| **Forks** | 11432 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 
 ## 🏷️ Topics

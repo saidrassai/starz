@@ -7,7 +7,7 @@ Granite Snack Cookbook -- easily consumable recipes (python notebooks) that show
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 400 |
+| **Stars** | 401 |
 | **Forks** | 125 |
 | **License** | Creative Commons Attribution 4.0 International |
 

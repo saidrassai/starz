@@ -7,8 +7,8 @@ A community-maintained Python framework for creating mathematical animations.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43690 |
-| **Forks** | 3551 |
+| **Stars** | 43742 |
+| **Forks** | 3557 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

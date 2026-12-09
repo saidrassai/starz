@@ -7,7 +7,7 @@ A collection of sample apps and recipes built with the TinyFish web agent. Open-
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2352 |
+| **Stars** | 2357 |
 | **Forks** | 370 |
 | **License** | MIT License |
 

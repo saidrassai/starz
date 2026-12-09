@@ -7,7 +7,7 @@ Give Claude Code a subconscious
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2920 |
+| **Stars** | 2922 |
 | **Forks** | 226 |
 | **License** | MIT License |
 

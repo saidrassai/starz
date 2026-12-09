@@ -1,6 +1,6 @@
 # ⭐ STARZ — Topics (reverse index)
 
-> 2386 distinct topics across 852 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
+> 2388 distinct topics across 853 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
 
 ---
 
@@ -9,7 +9,7 @@
 | llm | 149 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [ollama/ollama](https://github.com/ollama/ollama), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [f/prompts.chat](https://github.com/f/prompts.chat), … (+143) |
 | ai | 137 | [morluto/rea](https://github.com/morluto/rea), [openclaw/openclaw](https://github.com/openclaw/openclaw), [obra/superpowers](https://github.com/obra/superpowers), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [n8n-io/n8n](https://github.com/n8n-io/n8n), [f/prompts.chat](https://github.com/f/prompts.chat), … (+131) |
 | python | 97 | [morluto/rea](https://github.com/morluto/rea), [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer), [vinta/awesome-python](https://github.com/vinta/awesome-python), [huggingface/transformers](https://github.com/huggingface/transformers), [langgenius/dify](https://github.com/langgenius/dify), [langchain-ai/langchain](https://github.com/langchain-ai/langchain), … (+91) |
-| ai-agents | 91 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), … (+85) |
+| ai-agents | 92 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), … (+86) |
 | mcp | 68 | [morluto/rea](https://github.com/morluto/rea), [affaan-m/ECC](https://github.com/affaan-m/ECC), [n8n-io/n8n](https://github.com/n8n-io/n8n), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [langgenius/dify](https://github.com/langgenius/dify), [farion1231/cc-switch](https://github.com/farion1231/cc-switch), … (+62) |
 | claude-code | 64 | [morluto/rea](https://github.com/morluto/rea), [affaan-m/ECC](https://github.com/affaan-m/ECC), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), … (+58) |
 | rag | 56 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), [langchain-ai/langchain](https://github.com/langchain-ai/langchain), [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps), [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [infiniflow/ragflow](https://github.com/infiniflow/ragflow), [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), … (+50) |
@@ -77,7 +77,7 @@
 | coding-agents | 10 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [wshobson/agents](https://github.com/wshobson/agents), [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills), [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [superset-sh/superset](https://github.com/superset-sh/superset), [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering), … (+4) |
 | embeddings | 10 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques), [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec), [neuml/txtai](https://github.com/neuml/txtai), [InsForge/InsForge](https://github.com/InsForge/InsForge), [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding), … (+4) |
 | knowledge-graph | 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), [666ghj/MiroFish](https://github.com/666ghj/MiroFish), [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG), [topoteretes/cognee](https://github.com/topoteretes/cognee), [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), … (+4) |
-| linux | 10 | [morluto/rea](https://github.com/morluto/rea), [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), [warpdotdev/warp](https://github.com/warpdotdev/warp), [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell), [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4), … (+4) |
+| linux | 10 | [morluto/rea](https://github.com/morluto/rea), [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), [warpdotdev/warp](https://github.com/warpdotdev/warp), [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), … (+4) |
 | llama | 10 | [ollama/ollama](https://github.com/ollama/ollama), [vllm-project/vllm](https://github.com/vllm-project/vllm), [unslothai/unsloth](https://github.com/unslothai/unsloth), [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory), [mudler/LocalAI](https://github.com/mudler/LocalAI), [Aider-AI/aider](https://github.com/Aider-AI/aider), … (+4) |
 | local-first | 10 | [nexu-io/open-design](https://github.com/nexu-io/open-design), [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman), [pascalorg/editor](https://github.com/pascalorg/editor), [nexu-io/openmotion](https://github.com/nexu-io/openmotion), [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense), [nexu-io/html-anything](https://github.com/nexu-io/html-anything), … (+4) |
 | playwright | 10 | [browser-use/browser-use](https://github.com/browser-use/browser-use), [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling), [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai), [lightpanda-io/browser](https://github.com/lightpanda-io/browser), [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser), [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent), … (+4) |
@@ -119,7 +119,7 @@
 | copilot | 7 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools), [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit), [decolua/9router](https://github.com/decolua/9router), [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory), [microsoft/UFO](https://github.com/microsoft/UFO), [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent), … (+1) |
 | cybersecurity | 7 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon), [soxoj/maigret](https://github.com/soxoj/maigret), [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot), [SWE-agent/SWE-agent](https://github.com/SWE-agent/SWE-agent), [openai/codex-security](https://github.com/openai/codex-security), … (+1) |
 | data | 7 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling), [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook), [airbytehq/airbyte](https://github.com/airbytehq/airbyte), [OpenDCAI/DataFlow](https://github.com/OpenDCAI/DataFlow), [mlabonne/llm-datasets](https://github.com/mlabonne/llm-datasets), [meltano/meltano](https://github.com/meltano/meltano), … (+1) |
-| dsh | 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [nexu-io/open-design](https://github.com/nexu-io/open-design), [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch), [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering), [nexu-io/openmotion](https://github.com/nexu-io/openmotion), … (+1) |
+| dsh | 7 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [nexu-io/open-design](https://github.com/nexu-io/open-design), [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch), [walkinglabs/learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering), [nexu-io/openmotion](https://github.com/nexu-io/openmotion), … (+1) |
 | finance | 7 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents), [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB), [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal), [stefan-jansen/machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading), [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT), [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL), … (+1) |
 | gemini-cli | 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills), [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills), [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi), [decolua/9router](https://github.com/decolua/9router), [Wei-Shaw/claude-relay-service](https://github.com/Wei-Shaw/claude-relay-service), … (+1) |
 | golang | 7 | [ollama/ollama](https://github.com/ollama/ollama), [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), [aquasecurity/trivy](https://github.com/aquasecurity/trivy), [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria), … (+1) |
@@ -249,6 +249,7 @@
 | ocr-recognition | 4 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf), [run-llama/liteparse](https://github.com/run-llama/liteparse), [vas3k/TaxHacker](https://github.com/vas3k/TaxHacker), [run-llama/liteparse](https://github.com/run-llama/liteparse) |
 | opensource | 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor), [koala73/worldmonitor](https://github.com/koala73/worldmonitor), [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal), [meltano/meltano](https://github.com/meltano/meltano) |
 | optimization | 4 | [ray-project/ray](https://github.com/ray-project/ray), [openrocket/openrocket](https://github.com/openrocket/openrocket), [tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations](https://github.com/tiagomonteiro0715/The-Math-Behind-Artificial-Intelligence-A-Guide-to-AI-Foundations), [Red-Hat-AI-Innovation-Team/training_hub](https://github.com/Red-Hat-AI-Innovation-Team/training_hub) |
+| orchestration | 4 | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [superset-sh/superset](https://github.com/superset-sh/superset), [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core), [vercel/workflow](https://github.com/vercel/workflow) |
 | pdf-converter | 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU), [docling-project/docling](https://github.com/docling-project/docling), [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf), [bytedance/Dolphin](https://github.com/bytedance/Dolphin) |
 | post-training | 4 | [mbzuai-oryx/Awesome-LLM-Post-training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training), [chrisliu298/awesome-on-policy-distillation](https://github.com/chrisliu298/awesome-on-policy-distillation), [redai-studio/Relax](https://github.com/redai-studio/Relax), [AoqunJin/Awesome-VLA-Post-Training](https://github.com/AoqunJin/Awesome-VLA-Post-Training) |
 | pptx | 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU), [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master), [docling-project/docling](https://github.com/docling-project/docling), [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
@@ -366,7 +367,6 @@
 | office | 3 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master), [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi), [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) |
 | onnx | 3 | [google/magika](https://github.com/google/magika), [google/magika](https://github.com/google/magika), [ruvnet/RuVector](https://github.com/ruvnet/RuVector) |
 | openai-compatible | 3 | [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale), [KunAgent/Kun](https://github.com/KunAgent/Kun) |
-| orchestration | 3 | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [superset-sh/superset](https://github.com/superset-sh/superset), [SynkraAI/aiox-core](https://github.com/SynkraAI/aiox-core) |
 | parser | 3 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU), [tree-sitter/tree-sitter](https://github.com/tree-sitter/tree-sitter), [bytedance/Dolphin](https://github.com/bytedance/Dolphin) |
 | peft | 3 | [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory), [huggingface/peft](https://github.com/huggingface/peft), [modelscope/ms-swift](https://github.com/modelscope/ms-swift) |
 | penetration-testing | 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon), [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) |
@@ -407,6 +407,7 @@
 | tutorials | 3 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x), [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques), [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) |
 | twitter | 3 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub), [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) |
 | unsloth | 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth), [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit), [R6410418/Jackrong-llm-finetuning-guide](https://github.com/R6410418/Jackrong-llm-finetuning-guide) |
+| vercel | 3 | [is-a-dev/register](https://github.com/is-a-dev/register), [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api), [vercel/workflow](https://github.com/vercel/workflow) |
 | video-editing | 3 | [nexu-io/openmotion](https://github.com/nexu-io/openmotion), [shinyobjectz/raea](https://github.com/shinyobjectz/raea), [anonfaded/FadCam](https://github.com/anonfaded/FadCam) |
 | vision | 3 | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop), [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern), [StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG) |
 | vision-language-model | 3 | [datalab-to/chandra](https://github.com/datalab-to/chandra), [Neywa-Labs/mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm), [NVIDIA-AI-Blueprints/video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) |
@@ -732,6 +733,7 @@
 | sentence-embeddings | 2 | [neuml/txtai](https://github.com/neuml/txtai), [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) |
 | sentence-transformers | 2 | [OpenBMB/UltraRAG](https://github.com/OpenBMB/UltraRAG), [MinishLab/model2vec](https://github.com/MinishLab/model2vec) |
 | sentiment-analysis | 2 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish), [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) |
+| serverless | 2 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker), [vercel/workflow](https://github.com/vercel/workflow) |
 | session-replay | 2 | [PostHog/posthog](https://github.com/PostHog/posthog), [PostHog/posthog](https://github.com/PostHog/posthog) |
 | sherlock | 2 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [soxoj/maigret](https://github.com/soxoj/maigret) |
 | shipinhao | 2 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn), [yikart/AiToEarn](https://github.com/yikart/AiToEarn) |
@@ -779,7 +781,6 @@
 | unsupervised-learning | 2 | [owainlewis/awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence), [owainlewis/awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) |
 | vector | 2 | [ruvnet/RuVector](https://github.com/ruvnet/RuVector), [abdellatif-temsamani/coord2d](https://github.com/abdellatif-temsamani/coord2d) |
 | vectors | 2 | [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN), [InsForge/InsForge](https://github.com/InsForge/InsForge) |
-| vercel | 2 | [is-a-dev/register](https://github.com/is-a-dev/register), [CJackHwang/ds2api](https://github.com/CJackHwang/ds2api) |
 | vertex-ai | 2 | [BerriAI/litellm](https://github.com/BerriAI/litellm), [GoogleCloudPlatform/generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) |
 | video-generation | 2 | [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video), [nexu-io/openmotion](https://github.com/nexu-io/openmotion) |
 | vite | 2 | [shadcn-ui/ui](https://github.com/shadcn-ui/ui), [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory) |
@@ -797,6 +798,8 @@
 | wifi-security | 2 | [ruvnet/RuView](https://github.com/ruvnet/RuView), [ruvnet/RuView](https://github.com/ruvnet/RuView) |
 | windsurf | 2 | [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools), [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) |
 | word-embeddings | 2 | [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher), [MinishLab/model2vec](https://github.com/MinishLab/model2vec) |
+| workflow-engine | 2 | [coleam00/Archon](https://github.com/coleam00/Archon), [vercel/workflow](https://github.com/vercel/workflow) |
+| workflows | 2 | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp), [vercel/workflow](https://github.com/vercel/workflow) |
 | worktrees | 2 | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [superset-sh/superset](https://github.com/superset-sh/superset) |
 | xps | 2 | [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF), [pymupdf/PyMuPDF](https://github.com/pymupdf/PyMuPDF) |
 | 2api | 1 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) |
@@ -1012,6 +1015,7 @@
 | bounding-box | 1 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) |
 | brain-dump | 1 | [gnekt/My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew) |
 | brainstorming | 1 | [obra/superpowers](https://github.com/obra/superpowers) |
+| browser-infrastructure | 1 | [browser-use/browser-use](https://github.com/browser-use/browser-use) |
 | bsdfetch | 1 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) |
 | bug-bounty | 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) |
 | building-design | 1 | [pascalorg/editor](https://github.com/pascalorg/editor) |
@@ -1266,6 +1270,7 @@
 | dropbox | 1 | [benweet/stackedit](https://github.com/benweet/stackedit) |
 | dubbing | 1 | [NVIDIA-AI-Blueprints/content-localization](https://github.com/NVIDIA-AI-Blueprints/content-localization) |
 | duckduckgo | 1 | [searxng/searxng](https://github.com/searxng/searxng) |
+| durable-execution | 1 | [vercel/workflow](https://github.com/vercel/workflow) |
 | durable-objects | 1 | [cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) |
 | dynamic-analysis | 1 | [morluto/awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) |
 | e-signature | 1 | [docusealco/docuseal](https://github.com/docusealco/docuseal) |
@@ -2074,7 +2079,6 @@
 | semgrep | 1 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) |
 | semgrep-rules | 1 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) |
 | server | 1 | [coollabsio/coolify](https://github.com/coollabsio/coolify) |
-| serverless | 1 | [firecracker-microvm/firecracker](https://github.com/firecracker-microvm/firecracker) |
 | serving | 1 | [ray-project/ray](https://github.com/ray-project/ray) |
 | servo | 1 | [servo/servo](https://github.com/servo/servo) |
 | sglang-bankend | 1 | [OpenDCAI/DataFlow](https://github.com/OpenDCAI/DataFlow) |
@@ -2366,8 +2370,6 @@
 | wordpress | 1 | [benweet/stackedit](https://github.com/benweet/stackedit) |
 | work | 1 | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) |
 | workflow-automation-ai | 1 | [AltimateAI/altimate-code](https://github.com/AltimateAI/altimate-code) |
-| workflow-engine | 1 | [coleam00/Archon](https://github.com/coleam00/Archon) |
-| workflows | 1 | [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) |
 | workout | 1 | [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) |
 | workspace | 1 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) |
 | writing-assistant | 1 | [KunAgent/Kun](https://github.com/KunAgent/Kun) |

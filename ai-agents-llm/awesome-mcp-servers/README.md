@@ -7,8 +7,8 @@ A collection of MCP servers.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 98919 |
-| **Forks** | 21969 |
+| **Stars** | 98959 |
+| **Forks** | 22076 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

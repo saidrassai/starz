@@ -7,8 +7,8 @@ An incremental parsing system for programming tools
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 27777 |
-| **Forks** | 3071 |
+| **Stars** | 27789 |
+| **Forks** | 3070 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

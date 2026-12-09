@@ -7,8 +7,8 @@ A Python library for extracting structured information from unstructured text us
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 39513 |
-| **Forks** | 2785 |
+| **Stars** | 39525 |
+| **Forks** | 2786 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

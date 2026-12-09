@@ -7,8 +7,8 @@ State-of-the-art LLM compression, built for production inference with vLLM
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4011 |
-| **Forks** | 764 |
+| **Stars** | 4013 |
+| **Forks** | 765 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

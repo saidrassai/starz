@@ -7,7 +7,7 @@ A-RAG: Agentic Retrieval-Augmented Generation via Hierarchical Retrieval Interfa
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 369 |
+| **Stars** | 370 |
 | **Forks** | 62 |
 | **License** | Not specified |
 

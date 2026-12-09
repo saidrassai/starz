@@ -7,8 +7,8 @@ Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 109684 |
-| **Forks** | 16949 |
+| **Stars** | 109730 |
+| **Forks** | 16961 |
 | **License** | Other |
 
 ## 🏷️ Topics

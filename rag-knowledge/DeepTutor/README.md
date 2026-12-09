@@ -1,14 +1,14 @@
 # ⭐ HKUDS/DeepTutor
 
-DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 66200 |
-| **Forks** | 7961 |
+| **Stars** | 66453 |
+| **Forks** | 7989 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

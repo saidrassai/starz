@@ -7,8 +7,8 @@ This is a repository for the course "Agentic AI Engineering" by Towards AI.
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 212 |
-| **Forks** | 32 |
+| **Stars** | 213 |
+| **Forks** | 33 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

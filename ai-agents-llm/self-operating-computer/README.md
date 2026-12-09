@@ -7,7 +7,7 @@ A framework to enable a multimodal model to operate a computer.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10323 |
+| **Stars** | 10322 |
 | **Forks** | 1408 |
 | **License** | MIT License |
 

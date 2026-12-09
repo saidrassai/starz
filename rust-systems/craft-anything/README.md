@@ -7,8 +7,8 @@ Craft Anything: understand how any software works, and craft your own.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 50059 |
-| **Forks** | 9896 |
+| **Stars** | 50564 |
+| **Forks** | 9988 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
