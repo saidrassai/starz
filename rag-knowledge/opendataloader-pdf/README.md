@@ -7,7 +7,7 @@ PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 30433 |
+| **Stars** | 30442 |
 | **Forks** | 2898 |
 | **License** | Apache License 2.0 |
 

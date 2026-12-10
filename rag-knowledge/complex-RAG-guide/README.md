@@ -8,7 +8,7 @@ A step by step implementation of a complex RAG pipeline to solve real world situ
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 518 |
-| **Forks** | 142 |
+| **Forks** | 143 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

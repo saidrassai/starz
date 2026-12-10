@@ -7,8 +7,8 @@ Claude Code is an agentic coding tool that lives in your terminal, understands y
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 158537 |
-| **Forks** | 25229 |
+| **Stars** | 158689 |
+| **Forks** | 25253 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ The agent engineering platform.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 150551 |
-| **Forks** | 25255 |
+| **Stars** | 150588 |
+| **Forks** | 25259 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

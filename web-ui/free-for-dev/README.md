@@ -7,8 +7,8 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 145149 |
-| **Forks** | 15740 |
+| **Stars** | 145207 |
+| **Forks** | 15748 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

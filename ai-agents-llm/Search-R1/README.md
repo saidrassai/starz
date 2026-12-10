@@ -7,8 +7,8 @@ Search-R1: An Efficient, Scalable RL Training Framework for Reasoning & Search E
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5612 |
-| **Forks** | 504 |
+| **Stars** | 5616 |
+| **Forks** | 506 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

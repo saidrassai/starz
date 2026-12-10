@@ -7,7 +7,7 @@ match command-line arguments to their help text
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14378 |
+| **Stars** | 14379 |
 | **Forks** | 858 |
 | **License** | GNU General Public License v3.0 |
 

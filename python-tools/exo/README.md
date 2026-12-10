@@ -7,8 +7,8 @@ Run frontier AI locally.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 48740 |
-| **Forks** | 3647 |
+| **Stars** | 48753 |
+| **Forks** | 3648 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

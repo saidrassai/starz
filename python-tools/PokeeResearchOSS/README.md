@@ -7,8 +7,8 @@ Pokee Deep Research Model Open Source Repo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1076 |
-| **Forks** | 407 |
+| **Stars** | 1078 |
+| **Forks** | 408 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

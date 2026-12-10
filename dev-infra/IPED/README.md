@@ -7,8 +7,8 @@ IPED Digital Forensic Tool - open-source software used to process and analyze di
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 3130 |
-| **Forks** | 543 |
+| **Stars** | 3131 |
+| **Forks** | 544 |
 | **License** | Other |
 
 ## 🏷️ Topics

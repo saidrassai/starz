@@ -7,8 +7,8 @@ Production-grade engineering skills for AI coding agents.
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 123571 |
-| **Forks** | 12843 |
+| **Stars** | 123805 |
+| **Forks** | 12872 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

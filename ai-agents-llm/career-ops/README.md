@@ -7,8 +7,8 @@ Open-source AI job search agent and job finder: scan job boards, score each job 
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 87417 |
-| **Forks** | 15956 |
+| **Stars** | 87651 |
+| **Forks** | 15989 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ A vector index built on TurboQuant, written in Rust with Python bindings
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 17566 |
-| **Forks** | 1484 |
+| **Stars** | 17572 |
+| **Forks** | 1486 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

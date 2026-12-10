@@ -7,8 +7,8 @@ Agent framework and applications built upon Qwen>=3.0, featuring Function Callin
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17315 |
-| **Forks** | 1788 |
+| **Stars** | 17325 |
+| **Forks** | 1794 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

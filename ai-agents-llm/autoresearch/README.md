@@ -7,7 +7,7 @@ Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 6918 |
+| **Stars** | 6919 |
 | **Forks** | 494 |
 | **License** | MIT License |
 

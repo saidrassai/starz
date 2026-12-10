@@ -7,7 +7,7 @@ Open-source agentic data engineering harness for dbt, SQL, and cloud warehouses.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 825 |
+| **Stars** | 824 |
 | **Forks** | 128 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ Open-source real-time global intelligence dashboard, REST API, and MCP server �
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 91690 |
-| **Forks** | 14336 |
+| **Stars** | 91853 |
+| **Forks** | 14390 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ Powered by NVIDIA cuOpt: a GPU-accelerated portfolio optimization toolkit for bu
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 517 |
-| **Forks** | 122 |
+| **Forks** | 123 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

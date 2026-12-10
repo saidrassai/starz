@@ -7,7 +7,7 @@ Democratizing Reinforcement Learning for LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5941 |
+| **Stars** | 5942 |
 | **Forks** | 652 |
 | **License** | Apache License 2.0 |
 

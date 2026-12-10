@@ -7,7 +7,7 @@ A GenAI-powered catalog enrichment system that transforms basic product images i
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 49 |
+| **Stars** | 50 |
 | **Forks** | 26 |
 | **License** | Apache License 2.0 |
 

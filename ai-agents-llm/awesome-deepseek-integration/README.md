@@ -7,8 +7,8 @@ Integrate the DeepSeek API into popular software
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 40150 |
-| **Forks** | 4390 |
+| **Stars** | 40158 |
+| **Forks** | 4393 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

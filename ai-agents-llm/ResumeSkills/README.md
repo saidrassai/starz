@@ -7,8 +7,8 @@ A collection of AI agent skills focused on resume optimization, job applications
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 3526 |
-| **Forks** | 291 |
+| **Stars** | 3548 |
+| **Forks** | 294 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

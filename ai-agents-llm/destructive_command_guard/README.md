@@ -7,7 +7,7 @@ A fast Rust safety hook that blocks destructive shell, git, and filesystem comma
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 6421 |
+| **Stars** | 6423 |
 | **Forks** | 276 |
 | **License** | Other |
 

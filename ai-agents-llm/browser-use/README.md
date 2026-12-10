@@ -7,8 +7,8 @@ Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 123071 |
-| **Forks** | 13796 |
+| **Stars** | 123138 |
+| **Forks** | 13797 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Open source personal agent with its own computer. It chases invoices, preps your
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 7208 |
-| **Forks** | 1047 |
+| **Stars** | 7292 |
+| **Forks** | 1062 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

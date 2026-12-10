@@ -7,8 +7,8 @@ Hunt down social media accounts by username across social networks
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 122027 |
-| **Forks** | 13823 |
+| **Stars** | 122162 |
+| **Forks** | 13840 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
