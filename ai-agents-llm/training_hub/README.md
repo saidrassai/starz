@@ -7,7 +7,7 @@ An algorithm-focused interface for common llm training, continual learning, and 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 108 |
+| **Stars** | 109 |
 | **Forks** | 35 |
 | **License** | Apache License 2.0 |
 

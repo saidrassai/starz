@@ -7,8 +7,8 @@ The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 64857 |
-| **Forks** | 13940 |
+| **Stars** | 64920 |
+| **Forks** | 13971 |
 | **License** | Other |
 
 ## 🏷️ Topics

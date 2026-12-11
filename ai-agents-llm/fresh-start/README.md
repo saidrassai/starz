@@ -13,7 +13,7 @@ Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline an
 
 ## 🏷️ Topics
 
-anthropic, claude-code, dmca, documentation, open-source, post-mortem
+anthropic, claude, claude-code, dmca, documentation, fact-check, incident-timeline, npm, post-mortem, source-code-leak, source-maps, supply-chain-security, x402
 
 ## 🔗 Links
 

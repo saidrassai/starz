@@ -7,7 +7,7 @@ Learn harness engineering by building Claude Code from scratch. Free, open-sourc
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1356 |
+| **Stars** | 1359 |
 | **Forks** | 317 |
 | **License** | Apache License 2.0 |
 

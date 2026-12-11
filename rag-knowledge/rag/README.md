@@ -7,8 +7,8 @@ This NVIDIA RAG blueprint serves as a reference solution for a foundational Retr
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 824 |
-| **Forks** | 356 |
+| **Stars** | 822 |
+| **Forks** | 355 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

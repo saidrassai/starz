@@ -1,19 +1,19 @@
 # ⭐ opendataloader-project/opendataloader-pdf
 
-PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+PDF Parser for AI-ready data. Open-source.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 30442 |
-| **Forks** | 2898 |
+| **Stars** | 30445 |
+| **Forks** | 2899 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-a11y, accessibility, ai, bounding-box, document-parsing, eaa, html, json, markdown, ocr, ocr-recognition, pdf, pdf-accessibility, pdf-converter, pdf-extraction, pdf-parser, pdf-ua, rag, tables, tagged-pdf
+ai, bounding-box, document-parsing, html, json, markdown, ocr, pdf, pdf-converter, pdf-extraction, pdf-parser, rag
 
 ## 🔗 Links
 

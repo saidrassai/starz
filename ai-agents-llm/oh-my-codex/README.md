@@ -7,8 +7,8 @@ OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 33923 |
-| **Forks** | 2542 |
+| **Stars** | 33917 |
+| **Forks** | 2543 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

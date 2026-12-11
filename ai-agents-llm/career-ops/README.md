@@ -7,13 +7,13 @@ Open-source AI job search agent and job finder: scan job boards, score each job 
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 87651 |
-| **Forks** | 15989 |
+| **Stars** | 87834 |
+| **Forks** | 16002 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agent-skills, ai-agent, ai-job-search, ats, career, career-ops, claude-code, claude-code-plugin, claude-plugin, cover-letter, cv, gemini-cli-extension, good-first-issue, interview-preparation, job-application, job-hunting, job-search, latex, open-source, resume
+agent-skills, ai-agent, ai-job-search, ats, career, career-ops, claude-code, claude-code-plugin, claude-plugin, cover-letter, cv, gemini-cli-extension, good-first-issue, interview-preparation, job-application, job-hunting, job-search, job-search-tools, open-source, resume
 
 ## 🔗 Links
 

@@ -7,7 +7,7 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 | Field | Value |
 |-------|-------|
 | **Language** | PowerShell |
-| **Stars** | 1667 |
+| **Stars** | 1673 |
 | **Forks** | 373 |
 | **License** | MIT License |
 

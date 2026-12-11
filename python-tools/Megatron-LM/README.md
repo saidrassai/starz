@@ -1,19 +1,19 @@
 # ⭐ NVIDIA/Megatron-LM
 
-Ongoing research training transformer models at scale
+Framework for distributed pre-training and post-training of generative AI models.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18668 |
-| **Forks** | 4852 |
+| **Stars** | 18674 |
+| **Forks** | 4853 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-large-language-models, model-para, transformers
+distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, mutimodal, reinforcement-learning, transformers, vision-language-model
 
 ## 🔗 Links
 

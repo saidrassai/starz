@@ -7,7 +7,7 @@ Agent harness to publish your agent chat history as Huggingface datasets.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2130 |
+| **Stars** | 2129 |
 | **Forks** | 230 |
 | **License** | MIT License |
 

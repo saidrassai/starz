@@ -7,8 +7,8 @@ Trackers gives you clean, modular re-implementations of leading multi-object tra
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4032 |
-| **Forks** | 440 |
+| **Stars** | 4034 |
+| **Forks** | 441 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

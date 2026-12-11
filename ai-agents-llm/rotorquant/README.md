@@ -7,7 +7,7 @@ KV cache compression via block-diagonal rotation. Beats TurboQuant: better PPL (
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1056 |
+| **Stars** | 1057 |
 | **Forks** | 88 |
 | **License** | Not specified |
 

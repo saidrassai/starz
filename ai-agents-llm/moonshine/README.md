@@ -7,7 +7,7 @@ Very low latency speech to text, intent recognition, and text to speech, for bui
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 11697 |
+| **Stars** | 11705 |
 | **Forks** | 678 |
 | **License** | Other |
 

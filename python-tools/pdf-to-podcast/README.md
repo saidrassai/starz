@@ -7,7 +7,7 @@ Transform PDFs into AI podcasts for engaging on-the-go audio content.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 889 |
+| **Stars** | 890 |
 | **Forks** | 241 |
 | **License** | Apache License 2.0 |
 

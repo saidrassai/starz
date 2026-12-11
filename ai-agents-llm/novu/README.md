@@ -7,8 +7,8 @@ The open-source communication infrastructure for agents and products
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 40492 |
-| **Forks** | 4587 |
+| **Stars** | 40493 |
+| **Forks** | 4589 |
 | **License** | Other |
 
 ## 🏷️ Topics

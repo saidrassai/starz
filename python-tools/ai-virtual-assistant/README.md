@@ -7,7 +7,7 @@ Customizable, AI-driven virtual assistant designed to streamline customer servic
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 285 |
+| **Stars** | 284 |
 | **Forks** | 152 |
 | **License** | Apache License 2.0 |
 
