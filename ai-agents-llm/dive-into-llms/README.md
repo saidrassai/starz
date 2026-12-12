@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 62245 |
-| **Forks** | 7500 |
+| **Stars** | 62273 |
+| **Forks** | 7501 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

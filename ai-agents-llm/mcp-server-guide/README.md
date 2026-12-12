@@ -7,8 +7,8 @@ A guide on how to use the Figma MCP server
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2571 |
-| **Forks** | 299 |
+| **Stars** | 2602 |
+| **Forks** | 301 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18587 |
-| **Forks** | 2046 |
+| **Stars** | 18593 |
+| **Forks** | 2047 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

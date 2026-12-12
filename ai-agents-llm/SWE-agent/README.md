@@ -7,8 +7,8 @@ SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 20964 |
-| **Forks** | 2298 |
+| **Stars** | 20968 |
+| **Forks** | 2299 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

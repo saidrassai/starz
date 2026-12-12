@@ -7,8 +7,8 @@ The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpat
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2317 |
-| **Forks** | 253 |
+| **Stars** | 2320 |
+| **Forks** | 257 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

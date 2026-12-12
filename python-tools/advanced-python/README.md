@@ -7,7 +7,7 @@ Advanced Python programming concepts: internals, metaprogramming, concurrency, d
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 16 |
+| **Stars** | 17 |
 | **Forks** | 8 |
 | **License** | Not specified |
 

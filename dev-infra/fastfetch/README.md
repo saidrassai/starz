@@ -7,8 +7,8 @@ A maintained, feature-rich and performance oriented, neofetch like system inform
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 25617 |
-| **Forks** | 973 |
+| **Stars** | 25620 |
+| **Forks** | 974 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ A powerful Telegram bot that provides remote access to Claude Code, enabling dev
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2845 |
-| **Forks** | 429 |
+| **Stars** | 2844 |
+| **Forks** | 430 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

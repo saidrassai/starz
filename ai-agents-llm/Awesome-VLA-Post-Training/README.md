@@ -7,7 +7,7 @@ A collection of vision-language-action model post-training methods.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 267 |
+| **Stars** | 268 |
 | **Forks** | 10 |
 | **License** | MIT License |
 

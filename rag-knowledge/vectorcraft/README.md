@@ -7,8 +7,8 @@ VectorCraft: An open-source vector art tool written from scratch in pure Rust
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 12473 |
-| **Forks** | 5842 |
+| **Stars** | 12483 |
+| **Forks** | 5843 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

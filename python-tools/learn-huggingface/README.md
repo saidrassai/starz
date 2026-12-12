@@ -8,7 +8,7 @@ Repo designed to help learn the Hugging Face ecosystem (transformers, datasets, 
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 276 |
-| **Forks** | 61 |
+| **Forks** | 62 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

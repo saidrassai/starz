@@ -7,8 +7,8 @@ TimesFM (Time Series Foundation Model) is a pretrained time-series foundation mo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 36125 |
-| **Forks** | 3572 |
+| **Stars** | 36185 |
+| **Forks** | 3576 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

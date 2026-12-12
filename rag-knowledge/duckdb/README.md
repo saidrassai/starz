@@ -7,8 +7,8 @@ DuckDB is a high-performance analytical database system
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 43970 |
-| **Forks** | 4293 |
+| **Stars** | 43928 |
+| **Forks** | 4303 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

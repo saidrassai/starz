@@ -7,7 +7,7 @@ A resource repository for machine unlearning in large language models
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 639 |
+| **Stars** | 638 |
 | **Forks** | 37 |
 | **License** | Apache License 2.0 |
 

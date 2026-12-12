@@ -7,8 +7,8 @@ Ship agent-written code you can trust: review, QA, a destructive-command guard a
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 143419 |
-| **Forks** | 21321 |
+| **Stars** | 143629 |
+| **Forks** | 21338 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

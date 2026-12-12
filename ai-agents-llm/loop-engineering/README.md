@@ -7,7 +7,7 @@ Practical patterns, starters & CLI tools for loop engineering with AI coding age
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 11905 |
+| **Stars** | 11910 |
 | **Forks** | 1590 |
 | **License** | MIT License |
 

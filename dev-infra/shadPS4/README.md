@@ -7,8 +7,8 @@ PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 34489 |
-| **Forks** | 2960 |
+| **Stars** | 34488 |
+| **Forks** | 2961 |
 | **License** | GNU General Public License v2.0 |
 
 ## 🏷️ Topics

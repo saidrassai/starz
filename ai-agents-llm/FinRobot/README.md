@@ -7,8 +7,8 @@ FinRobot: An Open-Source AI Agent Platform for Financial Applications using Larg
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8562 |
-| **Forks** | 1448 |
+| **Stars** | 8564 |
+| **Forks** | 1450 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

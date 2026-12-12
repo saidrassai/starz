@@ -7,13 +7,13 @@ PDF Parser for AI-ready data. Open-source.
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 30445 |
-| **Forks** | 2899 |
+| **Stars** | 30446 |
+| **Forks** | 2900 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-ai, bounding-box, document-parsing, html, json, markdown, ocr, pdf, pdf-converter, pdf-extraction, pdf-parser, rag
+ai, bounding-box, document-parsing, html, java, json, llm, markdown, ocr, opendataloader, opendataloader-pdf, pdf, pdf-converter, pdf-extraction, pdf-parser, python, rag
 
 ## 🔗 Links
 

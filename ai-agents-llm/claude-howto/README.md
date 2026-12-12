@@ -7,8 +7,8 @@ A visual, example-driven guide to Claude Code — from basic concepts to advance
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 47980 |
-| **Forks** | 5801 |
+| **Stars** | 47986 |
+| **Forks** | 5803 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

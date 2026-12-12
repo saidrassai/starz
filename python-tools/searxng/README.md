@@ -7,8 +7,8 @@ SearXNG is a free internet metasearch engine which aggregates results from vario
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 40409 |
-| **Forks** | 3690 |
+| **Stars** | 40451 |
+| **Forks** | 3691 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

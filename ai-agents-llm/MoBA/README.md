@@ -7,7 +7,7 @@ MoBA: Mixture of Block Attention for Long-Context LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2199 |
+| **Stars** | 2197 |
 | **Forks** | 162 |
 | **License** | MIT License |
 

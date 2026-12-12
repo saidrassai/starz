@@ -7,13 +7,13 @@ Framework for distributed pre-training and post-training of generative AI models
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18674 |
-| **Forks** | 4853 |
+| **Stars** | 18687 |
+| **Forks** | 4863 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, mutimodal, reinforcement-learning, transformers, vision-language-model
+distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, multimodal, reinforcement-learning, transformers, vision-language-model
 
 ## 🔗 Links
 

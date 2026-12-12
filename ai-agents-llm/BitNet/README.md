@@ -7,8 +7,8 @@ Official inference framework for 1-bit LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 42799 |
-| **Forks** | 4060 |
+| **Stars** | 42819 |
+| **Forks** | 4062 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

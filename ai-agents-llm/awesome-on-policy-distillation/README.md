@@ -8,7 +8,7 @@ A curated collection of papers, technical reports, frameworks, and tools for on-
 |-------|-------|
 | **Language** | — |
 | **Stars** | 934 |
-| **Forks** | 44 |
+| **Forks** | 43 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

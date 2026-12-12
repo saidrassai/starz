@@ -7,8 +7,8 @@ Automate the process of making money online.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 32701 |
-| **Forks** | 3488 |
+| **Stars** | 32704 |
+| **Forks** | 3489 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
