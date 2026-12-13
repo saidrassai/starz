@@ -7,8 +7,8 @@ Making large AI models cheaper, faster and more accessible
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 41425 |
-| **Forks** | 4482 |
+| **Stars** | 41427 |
+| **Forks** | 4485 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

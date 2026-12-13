@@ -7,8 +7,8 @@ Mooncake is the serving platform for Kimi, a leading LLM service provided by Moo
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 7259 |
-| **Forks** | 1628 |
+| **Stars** | 7265 |
+| **Forks** | 1635 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ No description available.
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 10503 |
-| **Forks** | 2304 |
+| **Forks** | 2302 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

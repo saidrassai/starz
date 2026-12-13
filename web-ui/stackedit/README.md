@@ -7,8 +7,8 @@ In-browser Markdown editor
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 23119 |
-| **Forks** | 2817 |
+| **Stars** | 23120 |
+| **Forks** | 2816 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

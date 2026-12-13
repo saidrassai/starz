@@ -7,8 +7,8 @@ Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agenti
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2674 |
-| **Forks** | 554 |
+| **Stars** | 2678 |
+| **Forks** | 555 |
 | **License** | Other |
 
 ## 🏷️ Topics

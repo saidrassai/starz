@@ -7,8 +7,8 @@ Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D a
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 6273 |
-| **Forks** | 492 |
+| **Stars** | 6296 |
+| **Forks** | 497 |
 | **License** | Other |
 
 ## 🏷️ Topics

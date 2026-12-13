@@ -7,8 +7,8 @@ Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM ro
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 7149 |
-| **Forks** | 509 |
+| **Stars** | 7148 |
+| **Forks** | 510 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Demystify AI agents by building them yourself. Local LLMs, no black boxes, real 
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 4935 |
-| **Forks** | 715 |
+| **Stars** | 4936 |
+| **Forks** | 714 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

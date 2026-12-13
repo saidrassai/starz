@@ -8,7 +8,7 @@ LMCache: Supercharge Your LLM with the Fastest KV Cache Layer
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 12625 |
-| **Forks** | 2278 |
+| **Forks** | 2282 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

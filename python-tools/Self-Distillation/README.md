@@ -8,7 +8,7 @@ No description available.
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 745 |
-| **Forks** | 85 |
+| **Forks** | 84 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

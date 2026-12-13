@@ -7,8 +7,8 @@ slime is an LLM training framework for RL Scaling.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8934 |
-| **Forks** | 1401 |
+| **Stars** | 8936 |
+| **Forks** | 1402 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

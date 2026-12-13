@@ -7,8 +7,8 @@ Interactive roadmaps, guides and other educational content to help developers gr
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 373703 |
-| **Forks** | 45504 |
+| **Stars** | 373755 |
+| **Forks** | 45506 |
 | **License** | Other |
 
 ## 🏷️ Topics

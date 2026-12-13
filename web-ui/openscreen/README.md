@@ -7,8 +7,8 @@ Create stunning demos for free. Open-source, no subscriptions, no watermarks, an
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 40039 |
-| **Forks** | 3273 |
+| **Stars** | 40035 |
+| **Forks** | 3274 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
