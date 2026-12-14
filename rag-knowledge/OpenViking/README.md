@@ -7,8 +7,8 @@ Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43589 |
-| **Forks** | 3679 |
+| **Stars** | 43618 |
+| **Forks** | 3682 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

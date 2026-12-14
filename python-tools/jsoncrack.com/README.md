@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 44720 |
-| **Forks** | 3587 |
+| **Forks** | 3583 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

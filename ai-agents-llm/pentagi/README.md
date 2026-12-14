@@ -7,8 +7,8 @@ Fully autonomous AI Agents system capable of performing complex penetration test
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 36122 |
-| **Forks** | 5941 |
+| **Stars** | 36157 |
+| **Forks** | 5942 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

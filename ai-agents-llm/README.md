@@ -36,7 +36,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 24 | [AltimateAI/altimate-code](https://github.com/AltimateAI/altimate-code) | TypeScript | Open-source agentic data engineering harness for dbt, SQL, and cloud warehouses. 100+ tools, 10 ware |
 | 25 | [amirmushichge/cinematic-scroll-prompt-kit](https://github.com/amirmushichge/cinematic-scroll-prompt-kit) | — | Reusable AI prompt and project brief system for cinematic scroll-driven 2.5D websites. |
 | 26 | [andrewyng/context-hub-skill](https://github.com/andrewyng/context-hub-skill) | — | Agent skill to use Context Hub (chub)  |
-| 27 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | TypeScript | The open source coding agent. |
+| 27 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Rust | The open source coding agent. |
 | 28 | [anthropics/claude-code](https://github.com/anthropics/claude-code) | TypeScript | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and he |
 | 29 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Python | Official, Anthropic-managed directory of high quality Claude Code Plugins. |
 | 30 | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Jupyter Notebook | Anthropic's Interactive Prompt Engineering Tutorial |
@@ -312,7 +312,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 300 | [ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym) | Python | BrowserGym, a Gym environment for web task automation |
 | 301 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | Python | SGLang is a high-performance serving framework for large language models and multimodal models. |
 | 302 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Python | Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1 |
-| 303 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | Rust | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an |
+| 303 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an |
 | 304 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c |
 | 305 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | TypeScript | Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI |
 | 306 | [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL) | Python | SkyRL: A Modular Full-stack RL Library for LLMs |

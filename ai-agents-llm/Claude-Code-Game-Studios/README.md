@@ -7,8 +7,8 @@ Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skill
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 43041 |
-| **Forks** | 5676 |
+| **Stars** | 43129 |
+| **Forks** | 5688 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

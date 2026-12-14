@@ -6,9 +6,9 @@ The open source coding agent.
 
 | Field | Value |
 |-------|-------|
-| **Language** | TypeScript |
-| **Stars** | 232666 |
-| **Forks** | 31902 |
+| **Language** | Rust |
+| **Stars** | 232854 |
+| **Forks** | 31941 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

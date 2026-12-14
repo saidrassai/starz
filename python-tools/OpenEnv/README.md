@@ -8,7 +8,7 @@ An interface library for RL post training with environments.
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 2962 |
-| **Forks** | 552 |
+| **Forks** | 555 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 
 ## 🏷️ Topics

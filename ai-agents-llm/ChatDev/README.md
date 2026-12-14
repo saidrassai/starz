@@ -7,8 +7,8 @@ ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34961 |
-| **Forks** | 4369 |
+| **Stars** | 34960 |
+| **Forks** | 4368 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

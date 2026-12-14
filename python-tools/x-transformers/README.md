@@ -7,7 +7,7 @@ A concise but complete full-attention transformer with a set of promising experi
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5969 |
+| **Stars** | 5970 |
 | **Forks** | 536 |
 | **License** | MIT License |
 

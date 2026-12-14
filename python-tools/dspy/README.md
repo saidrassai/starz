@@ -7,8 +7,8 @@ DSPy: The framework for programming—not prompting—language models
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 39500 |
-| **Forks** | 3613 |
+| **Stars** | 39511 |
+| **Forks** | 3616 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

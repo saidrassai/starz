@@ -7,7 +7,7 @@ A straightforward method for training your LLM, from downloading data to generat
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 13426 |
+| **Stars** | 13433 |
 | **Forks** | 1858 |
 | **License** | MIT License |
 

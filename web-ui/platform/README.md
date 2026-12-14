@@ -7,8 +7,8 @@ Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Sl
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 28323 |
-| **Forks** | 2207 |
+| **Stars** | 28329 |
+| **Forks** | 2206 |
 | **License** | Eclipse Public License 2.0 |
 
 ## 🏷️ Topics

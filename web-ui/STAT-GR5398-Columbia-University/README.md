@@ -8,7 +8,7 @@ STAT GR5398: MA Mentored Research
 |-------|-------|
 | **Language** | HTML |
 | **Stars** | 27 |
-| **Forks** | 20 |
+| **Forks** | 21 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

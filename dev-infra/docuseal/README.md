@@ -7,8 +7,8 @@ Open source DocuSign alternative. Create, fill, and sign digital documents ✍�
 | Field | Value |
 |-------|-------|
 | **Language** | Ruby |
-| **Stars** | 19325 |
-| **Forks** | 2016 |
+| **Stars** | 19331 |
+| **Forks** | 2018 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Free Motion Capture for Everyone 💀✨
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 11020 |
-| **Forks** | 1072 |
+| **Stars** | 11026 |
+| **Forks** | 1071 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ PyTorch native post-training library
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5833 |
+| **Stars** | 5834 |
 | **Forks** | 779 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 

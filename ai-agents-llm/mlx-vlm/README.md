@@ -7,8 +7,8 @@ MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VL
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 6007 |
-| **Forks** | 963 |
+| **Stars** | 6011 |
+| **Forks** | 964 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
