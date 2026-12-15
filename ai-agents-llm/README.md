@@ -66,7 +66,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 54 | [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | Python | Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-le |
 | 55 | [cloudflare/vibesdk](https://github.com/cloudflare/vibesdk) | TypeScript | An open-source vibe coding platform that helps you build your own vibe-coding platform, built entire |
 | 56 | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | TypeScript | Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems  |
-| 57 | [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | TypeScript | The free coding agent |
+| 57 | [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | TypeScript | Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — |
 | 58 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Rust | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & p |
 | 59 | [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | Python | A curated list of practical Codex skills for automating workflows across the Codex CLI and API. |
 | 60 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio) | TypeScript | Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed wor |
@@ -194,7 +194,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 182 | [memovai/mimiclaw](https://github.com/memovai/mimiclaw) | C | MimiClaw: Personal Agent on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VP |
 | 183 | [memvid/design-memory](https://github.com/memvid/design-memory) | TypeScript | Extract and reproduce design systems from any website using deterministic analysis and LLM interpret |
 | 184 | [microsoft/BitNet](https://github.com/microsoft/BitNet) | C++ | Official inference framework for 1-bit LLMs |
-| 185 | [microsoft/hve-core](https://github.com/microsoft/hve-core) | PowerShell | A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and ski |
+| 185 | [microsoft/hve-core](https://github.com/microsoft/hve-core) | Python | A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and ski |
 | 186 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python | Python tool for converting files and office documents to Markdown. |
 | 187 | [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) | Python | This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real |
 | 188 | [microsoft/powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp) | — | The Power BI Modeling MCP Server, brings Power BI semantic modeling capabilities to your AI agents. |
@@ -275,7 +275,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 263 | [PentesterFlow/OffensiveSET](https://github.com/PentesterFlow/OffensiveSET) | TypeScript | Offensive Security Dataset Generator — MCP server for generating high-quality pentesting conversatio |
 | 264 | [PeterGriffinJin/Search-R1](https://github.com/PeterGriffinJin/Search-R1) | Python | Search-R1: An Efficient, Scalable RL Training Framework for Reasoning & Search Engine Calling interl |
 | 265 | [peteromallet/dataclaw](https://github.com/peteromallet/dataclaw) | Python | Agent harness to publish your agent chat history as Huggingface datasets.  |
-| 266 | [pguso/ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) | JavaScript | Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of fun |
+| 266 | [pguso/ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) | TypeScript | Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of fun |
 | 267 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | The best way to control Claude Code, Codex and more from any computer or phone |
 | 268 | [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | Go | Open source AI coding agent. Designed for large projects and real world tasks. |
 | 269 | [PostHog/posthog](https://github.com/PostHog/posthog) | Python | :hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – |

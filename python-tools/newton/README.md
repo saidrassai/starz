@@ -7,8 +7,8 @@ An open-source, GPU-accelerated physics simulation engine built upon NVIDIA Warp
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 6124 |
-| **Forks** | 842 |
+| **Stars** | 6142 |
+| **Forks** | 845 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

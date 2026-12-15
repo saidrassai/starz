@@ -7,7 +7,7 @@ FinRL®:  Financial Reinforcement Learning. 🔥
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 17302 |
+| **Stars** | 17307 |
 | **Forks** | 3683 |
 | **License** | MIT License |
 

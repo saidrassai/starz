@@ -1,13 +1,13 @@
 # ⭐ freemocap/freemocap
 
-Free Motion Capture for Everyone 💀✨
+💀✨ Free Motion Capture for Everyone 
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 11026 |
+| **Stars** | 11029 |
 | **Forks** | 1071 |
 | **License** | GNU Affero General Public License v3.0 |
 

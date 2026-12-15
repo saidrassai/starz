@@ -7,8 +7,8 @@ The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, a
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 60312 |
-| **Forks** | 7910 |
+| **Stars** | 60452 |
+| **Forks** | 7937 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harne
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 79494 |
-| **Forks** | 12332 |
+| **Stars** | 80006 |
+| **Forks** | 12458 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Master programming by recreating your favorite technologies from scratch.
 | Field | Value |
 |-------|-------|
 | **Language** | Markdown |
-| **Stars** | 569074 |
-| **Forks** | 53104 |
+| **Stars** | 569219 |
+| **Forks** | 53117 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

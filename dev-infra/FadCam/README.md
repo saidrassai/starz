@@ -7,8 +7,8 @@ Open-source, ad-free Android multimedia recorder with background video recording
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 2968 |
-| **Forks** | 263 |
+| **Stars** | 2972 |
+| **Forks** | 264 |
 | **License** | GNU General Public License v3.0 |
 
 ## 🏷️ Topics

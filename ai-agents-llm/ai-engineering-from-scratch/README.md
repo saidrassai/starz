@@ -7,8 +7,8 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 83181 |
-| **Forks** | 14983 |
+| **Stars** | 83253 |
+| **Forks** | 15004 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

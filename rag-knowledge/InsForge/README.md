@@ -7,7 +7,7 @@ The all-in-one, open-source backend platform for agentic coding. InsForge gives 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 13385 |
+| **Stars** | 13391 |
 | **Forks** | 1262 |
 | **License** | Apache License 2.0 |
 

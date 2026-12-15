@@ -7,8 +7,8 @@ Build and run agents you can see, understand and trust.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 37510 |
-| **Forks** | 4047 |
+| **Stars** | 37558 |
+| **Forks** | 4054 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

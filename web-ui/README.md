@@ -30,7 +30,7 @@ Next.js, React, TypeScript, browser automation, CSS/UI frameworks.
 | 18 | [Dimillian/CodexMonitor](https://github.com/Dimillian/CodexMonitor) | TypeScript | An app to monitor the (Codex) situation |
 | 19 | [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | TypeScript | 🧡 Everything is RSSible |
 | 20 | [fmhy/edit](https://github.com/fmhy/edit) | JavaScript | Make changes to FMHY |
-| 21 | [freemocap/freemocap](https://github.com/freemocap/freemocap) | TypeScript | Free Motion Capture for Everyone 💀✨ |
+| 21 | [freemocap/freemocap](https://github.com/freemocap/freemocap) | TypeScript | 💀✨ Free Motion Capture for Everyone  |
 | 22 | [fspecii/ace-step-ui](https://github.com/fspecii/ace-step-ui) | JavaScript | 🎵 The Ultimate Open Source Suno Alternative - Professional UI for ACE-Step 1.5 AI Music Generation.  |
 | 23 | [GoogleCloudPlatform/knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog) | TypeScript | Google Cloud Knowledge Catalog Tools and Samples |
 | 24 | [hamzafarooq/advanced-rag-from-scratch](https://github.com/hamzafarooq/advanced-rag-from-scratch) | HTML | — |

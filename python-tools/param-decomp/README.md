@@ -7,7 +7,7 @@ Parameter Decomposition
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 159 |
+| **Stars** | 160 |
 | **Forks** | 59 |
 | **License** | MIT License |
 

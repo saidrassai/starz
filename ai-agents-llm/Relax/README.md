@@ -7,7 +7,7 @@ An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Sc
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 696 |
+| **Stars** | 697 |
 | **Forks** | 222 |
 | **License** | Apache License 2.0 |
 

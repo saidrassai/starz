@@ -7,8 +7,8 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 14008 |
-| **Forks** | 1197 |
+| **Stars** | 14010 |
+| **Forks** | 1198 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

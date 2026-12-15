@@ -7,8 +7,8 @@ Multiplayer agent harness for teams
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 16619 |
-| **Forks** | 2063 |
+| **Stars** | 16628 |
+| **Forks** | 2061 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

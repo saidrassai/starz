@@ -8,7 +8,7 @@ Reference implementation of the Agentic Commerce Protocol (ACP) and Universal Co
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 92 |
-| **Forks** | 45 |
+| **Forks** | 46 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

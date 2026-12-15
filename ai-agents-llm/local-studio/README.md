@@ -7,8 +7,8 @@ Control panel for VLLM, Sglang, llama.cpp, exllamav3
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 1874 |
-| **Forks** | 170 |
+| **Stars** | 1875 |
+| **Forks** | 167 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
