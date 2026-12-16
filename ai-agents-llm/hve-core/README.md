@@ -7,8 +7,8 @@ A refined collection of Hypervelocity Engineering components (instructions, prom
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1680 |
-| **Forks** | 375 |
+| **Stars** | 1684 |
+| **Forks** | 374 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

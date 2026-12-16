@@ -7,8 +7,8 @@ M3U Playlist for free TV channels
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 22653 |
-| **Forks** | 3262 |
+| **Stars** | 22661 |
+| **Forks** | 3266 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

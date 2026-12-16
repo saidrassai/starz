@@ -7,8 +7,8 @@ Warp is an agentic development environment, born out of the terminal.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 66323 |
-| **Forks** | 5834 |
+| **Stars** | 66334 |
+| **Forks** | 5833 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

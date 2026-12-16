@@ -7,8 +7,8 @@ This open-source curriculum introduces the fundamentals of Model Context Protoco
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17867 |
-| **Forks** | 5726 |
+| **Stars** | 17875 |
+| **Forks** | 5723 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

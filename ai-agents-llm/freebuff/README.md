@@ -7,8 +7,8 @@ Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-st
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 14708 |
-| **Forks** | 1610 |
+| **Stars** | 14733 |
+| **Forks** | 1613 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

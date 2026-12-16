@@ -7,8 +7,8 @@ GitHub Agentic Workflows
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 5835 |
-| **Forks** | 670 |
+| **Stars** | 5841 |
+| **Forks** | 672 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

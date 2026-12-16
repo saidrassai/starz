@@ -7,8 +7,8 @@ This repo contains the Hugging Face Deep Reinforcement Learning Course.
 | Field | Value |
 |-------|-------|
 | **Language** | MDX |
-| **Stars** | 5118 |
-| **Forks** | 825 |
+| **Stars** | 5119 |
+| **Forks** | 824 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

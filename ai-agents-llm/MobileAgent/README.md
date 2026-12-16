@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 9443 |
-| **Forks** | 945 |
+| **Forks** | 946 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

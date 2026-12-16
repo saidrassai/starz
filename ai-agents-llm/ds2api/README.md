@@ -7,7 +7,7 @@ DeepSeek-Compatible Middleware Interface: A technical exploration project in Go,
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 4681 |
+| **Stars** | 4679 |
 | **Forks** | 1612 |
 | **License** | GNU Affero General Public License v3.0 |
 

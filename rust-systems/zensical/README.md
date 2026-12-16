@@ -7,7 +7,7 @@ A modern static site generator by the Material for MkDocs team
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 6418 |
+| **Stars** | 6429 |
 | **Forks** | 156 |
 | **License** | MIT License |
 

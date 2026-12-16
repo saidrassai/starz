@@ -7,7 +7,7 @@ Retrieval Augmented Generation (RAG) chatbot powered by Weaviate
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7683 |
+| **Stars** | 7682 |
 | **Forks** | 846 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 

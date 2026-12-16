@@ -7,7 +7,7 @@ Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 16201 |
+| **Stars** | 16210 |
 | **Forks** | 1207 |
 | **License** | Other |
 

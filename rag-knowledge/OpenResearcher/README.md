@@ -7,8 +7,8 @@ OpenResearcher: A Fully Open Pipeline for Long-Horizon Deep Research Trajectory 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1304 |
-| **Forks** | 129 |
+| **Stars** | 1303 |
+| **Forks** | 128 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

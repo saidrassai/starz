@@ -7,7 +7,7 @@ Fast, Sharp & Reliable Agentic Intelligence
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 2087 |
+| **Stars** | 2086 |
 | **Forks** | 89 |
 | **License** | Apache License 2.0 |
 

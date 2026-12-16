@@ -7,8 +7,8 @@ ALL IN ONE Hacking Tool For Hackers
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 82690 |
-| **Forks** | 9335 |
+| **Stars** | 82717 |
+| **Forks** | 9336 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

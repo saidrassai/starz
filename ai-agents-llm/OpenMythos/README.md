@@ -7,7 +7,7 @@ A theoretical reconstruction of the Claude Mythos architecture, built from first
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14927 |
+| **Stars** | 14928 |
 | **Forks** | 3260 |
 | **License** | MIT License |
 

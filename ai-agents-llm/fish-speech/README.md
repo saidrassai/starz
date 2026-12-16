@@ -7,8 +7,8 @@ SOTA Open Source TTS
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34165 |
-| **Forks** | 2991 |
+| **Stars** | 34177 |
+| **Forks** | 2993 |
 | **License** | Other |
 
 ## 🏷️ Topics

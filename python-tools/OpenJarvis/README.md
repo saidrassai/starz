@@ -7,8 +7,8 @@ Personal AI, On Personal Devices
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 21852 |
-| **Forks** | 5400 |
+| **Stars** | 22043 |
+| **Forks** | 5449 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

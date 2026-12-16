@@ -7,8 +7,8 @@ Stremio - Freedom to Stream
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 15948 |
-| **Forks** | 1912 |
+| **Stars** | 15963 |
+| **Forks** | 1913 |
 | **License** | GNU General Public License v2.0 |
 
 ## 🏷️ Topics

@@ -1,14 +1,14 @@
 # ⭐ openai/codex
 
-Lightweight coding agent that runs in your terminal
+Coding agent that runs in your terminal
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 138491 |
-| **Forks** | 21927 |
+| **Stars** | 138664 |
+| **Forks** | 21949 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

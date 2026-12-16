@@ -7,8 +7,8 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 105395 |
-| **Forks** | 10390 |
+| **Stars** | 105434 |
+| **Forks** | 10391 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

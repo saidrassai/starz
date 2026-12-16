@@ -7,8 +7,8 @@ Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, brow
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 26233 |
-| **Forks** | 3281 |
+| **Stars** | 26239 |
+| **Forks** | 3282 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

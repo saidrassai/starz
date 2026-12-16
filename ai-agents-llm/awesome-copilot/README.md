@@ -7,8 +7,8 @@ Community-contributed instructions, agents, skills, and configurations to help y
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 42125 |
-| **Forks** | 5581 |
+| **Stars** | 42160 |
+| **Forks** | 5589 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

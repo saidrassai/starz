@@ -7,8 +7,8 @@ Autonomous experiment loop extension for pi
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 8559 |
-| **Forks** | 485 |
+| **Stars** | 8558 |
+| **Forks** | 486 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
