@@ -1,6 +1,6 @@
 # ⭐ STARZ — Topics (reverse index)
 
-> 2391 distinct topics across 853 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
+> 2390 distinct topics across 854 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
 
 ---
 
@@ -10,7 +10,7 @@
 | ai | 137 | [morluto/rea](https://github.com/morluto/rea), [openclaw/openclaw](https://github.com/openclaw/openclaw), [obra/superpowers](https://github.com/obra/superpowers), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [n8n-io/n8n](https://github.com/n8n-io/n8n), [f/prompts.chat](https://github.com/f/prompts.chat), … (+131) |
 | python | 98 | [morluto/rea](https://github.com/morluto/rea), [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer), [vinta/awesome-python](https://github.com/vinta/awesome-python), [huggingface/transformers](https://github.com/huggingface/transformers), [langgenius/dify](https://github.com/langgenius/dify), [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI), … (+92) |
 | ai-agents | 92 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness), [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), … (+86) |
-| mcp | 69 | [morluto/rea](https://github.com/morluto/rea), [affaan-m/ECC](https://github.com/affaan-m/ECC), [n8n-io/n8n](https://github.com/n8n-io/n8n), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [langgenius/dify](https://github.com/langgenius/dify), [farion1231/cc-switch](https://github.com/farion1231/cc-switch), … (+63) |
+| mcp | 70 | [morluto/rea](https://github.com/morluto/rea), [affaan-m/ECC](https://github.com/affaan-m/ECC), [n8n-io/n8n](https://github.com/n8n-io/n8n), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [langgenius/dify](https://github.com/langgenius/dify), [farion1231/cc-switch](https://github.com/farion1231/cc-switch), … (+64) |
 | claude-code | 64 | [morluto/rea](https://github.com/morluto/rea), [affaan-m/ECC](https://github.com/affaan-m/ECC), [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [farion1231/cc-switch](https://github.com/farion1231/cc-switch), [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), … (+58) |
 | rag | 56 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), [langchain-ai/langchain](https://github.com/langchain-ai/langchain), [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps), [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [infiniflow/ragflow](https://github.com/infiniflow/ragflow), [PaddlePaddle/PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), … (+50) |
 | agent | 49 | [langgenius/dify](https://github.com/langgenius/dify), [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents), [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands), [koala73/worldmonitor](https://github.com/koala73/worldmonitor), [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents), [lobehub/lobehub](https://github.com/lobehub/lobehub), … (+43) |
@@ -67,7 +67,7 @@
 | terminal | 13 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill), [warpdotdev/warp](https://github.com/warpdotdev/warp), [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale), [Hmbown/CodeWhale](https://github.com/Hmbown/CodeWhale), [Hmbown/DeepSeek-TUI](https://github.com/Hmbown/DeepSeek-TUI), [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code), … (+7) |
 | multi-agent | 12 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow), [ruvnet/ruflo](https://github.com/ruvnet/ruflo), [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [wshobson/agents](https://github.com/wshobson/agents), [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale), [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading), … (+6) |
 | nodejs | 12 | [morluto/rea](https://github.com/morluto/rea), [bytedance/deer-flow](https://github.com/bytedance/deer-flow), [coollabsio/coolify](https://github.com/coollabsio/coolify), [openinterpreter/open-interpreter](https://github.com/openinterpreter/open-interpreter), [novuhq/novu](https://github.com/novuhq/novu), [apify/crawlee](https://github.com/apify/crawlee), … (+6) |
-| agentic-workflow | 11 | [langgenius/dify](https://github.com/langgenius/dify), [bytedance/deer-flow](https://github.com/bytedance/deer-flow), [ruvnet/ruflo](https://github.com/ruvnet/ruflo), [daytonaio/daytona](https://github.com/daytonaio/daytona), [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice), [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm), … (+5) |
+| agentic-workflow | 11 | [langgenius/dify](https://github.com/langgenius/dify), [bytedance/deer-flow](https://github.com/bytedance/deer-flow), [ruvnet/ruflo](https://github.com/ruvnet/ruflo), [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice), [daytonaio/daytona](https://github.com/daytonaio/daytona), [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm), … (+5) |
 | chatbot | 11 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks), [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot), [agentscope-ai/QwenPaw](https://github.com/agentscope-ai/QwenPaw), [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope), [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi), … (+5) |
 | claude-skills | 11 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills), [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills), [wshobson/agents](https://github.com/wshobson/agents), [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills), [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py), … (+5) |
 | fine-tuning | 11 | [unslothai/unsloth](https://github.com/unslothai/unsloth), [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory), [huggingface/peft](https://github.com/huggingface/peft), [ConardLi/easy-dataset](https://github.com/ConardLi/easy-dataset), [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl), [adithya-s-k/AI-Engineering.academy](https://github.com/adithya-s-k/AI-Engineering.academy), … (+5) |
@@ -506,7 +506,6 @@
 | cursor-agent | 2 | [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [superset-sh/superset](https://github.com/superset-sh/superset) |
 | cursor-rules | 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail), [wshobson/agents](https://github.com/wshobson/agents) |
 | cursor-skills | 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills), [sickn33/antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) |
-| cv | 2 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops), [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) |
 | data-parallelism | 2 | [deepspeedai/DeepSpeed](https://github.com/deepspeedai/DeepSpeed), [hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI) |
 | data-profiling | 2 | [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata), [fivetran/great_expectations](https://github.com/fivetran/great_expectations) |
 | data-structures | 2 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university), [seanprashad/leetcode-patterns](https://github.com/seanprashad/leetcode-patterns) |
@@ -598,6 +597,7 @@
 | interview-practice | 2 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer), [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) |
 | interview-prep | 2 | [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university), [seanprashad/leetcode-patterns](https://github.com/seanprashad/leetcode-patterns) |
 | iot | 2 | [ruvnet/RuView](https://github.com/ruvnet/RuView), [ruvnet/RuView](https://github.com/ruvnet/RuView) |
+| job-board | 2 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops), [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) |
 | karpathy | 2 | [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch), [atomicstrata/llm-wiki-compiler](https://github.com/atomicstrata/llm-wiki-compiler) |
 | keras | 2 | [d2l-ai/d2l-en](https://github.com/d2l-ai/d2l-en), [wandb/wandb](https://github.com/wandb/wandb) |
 | keras-classification-models | 2 | [google/magika](https://github.com/google/magika), [google/magika](https://github.com/google/magika) |
@@ -1030,7 +1030,6 @@
 | camerax | 1 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) |
 | cao | 1 | [lobehub/lobehub](https://github.com/lobehub/lobehub) |
 | captcha-bypass | 1 | [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) |
-| career | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
 | career-ops | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
 | catalog | 1 | [NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment](https://github.com/NVIDIA-AI-Blueprints/Retail-Catalog-Enrichment) |
 | cbiou | 1 | [roboflow/trackers](https://github.com/roboflow/trackers) |
@@ -1165,6 +1164,7 @@
 | customer | 1 | [twentyhq/twenty](https://github.com/twentyhq/twenty) |
 | customer-service | 1 | [tgoai/tgo](https://github.com/tgoai/tgo) |
 | customer-support | 1 | [tgoai/tgo](https://github.com/tgoai/tgo) |
+| cv | 1 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) |
 | cwe | 1 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) |
 | cypher | 1 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) |
 | dancetrack | 1 | [roboflow/trackers](https://github.com/roboflow/trackers) |
@@ -1546,7 +1546,6 @@
 | jev | 1 | [modelscope/ms-swift](https://github.com/modelscope/ms-swift) |
 | jira-alternative | 1 | [hcengineering/platform](https://github.com/hcengineering/platform) |
 | job-application | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
-| job-board | 1 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) |
 | job-hunting | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |
 | job-scraper | 1 | [speedyapply/JobSpy](https://github.com/speedyapply/JobSpy) |
 | job-search-tools | 1 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) |

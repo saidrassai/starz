@@ -8,7 +8,7 @@ BrowserGym, a Gym environment for web task automation
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 1464 |
-| **Forks** | 226 |
+| **Forks** | 227 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Grab your own sweet-looking '.is-a.dev' subdomain.
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 12153 |
-| **Forks** | 38600 |
+| **Stars** | 12161 |
+| **Forks** | 38720 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

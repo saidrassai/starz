@@ -7,8 +7,8 @@ A comprehensive collection of Agent Skills for context engineering, multi-agent 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18531 |
-| **Forks** | 1536 |
+| **Stars** | 18534 |
+| **Forks** | 1534 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

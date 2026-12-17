@@ -1,14 +1,14 @@
 # ⭐ AstrBotDevs/AstrBot
 
-AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
+AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 48464 |
-| **Forks** | 3825 |
+| **Stars** | 48496 |
+| **Forks** | 3830 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ Swap one RAG pipeline stage, hold the rest fixed, and measure whether the gain s
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 39 |
-| **Forks** | 16 |
+| **Forks** | 17 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

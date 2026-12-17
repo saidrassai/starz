@@ -7,8 +7,8 @@ An open-source AI coding agent that lives in your terminal.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31398 |
-| **Forks** | 3645 |
+| **Stars** | 31419 |
+| **Forks** | 3644 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Skills Catalog for Codex
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 30225 |
-| **Forks** | 2247 |
+| **Stars** | 30371 |
+| **Forks** | 2173 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

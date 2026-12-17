@@ -7,8 +7,8 @@ Open Source AI Platform - AI Chat with advanced features that works with every L
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 33807 |
-| **Forks** | 4826 |
+| **Stars** | 33836 |
+| **Forks** | 4824 |
 | **License** | Other |
 
 ## 🏷️ Topics

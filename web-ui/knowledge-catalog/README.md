@@ -7,8 +7,8 @@ Google Cloud Knowledge Catalog Tools and Samples
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 9809 |
-| **Forks** | 822 |
+| **Stars** | 9811 |
+| **Forks** | 823 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

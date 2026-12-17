@@ -7,8 +7,8 @@ Train transformer language models with reinforcement learning.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 20023 |
-| **Forks** | 3208 |
+| **Stars** | 20027 |
+| **Forks** | 3213 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

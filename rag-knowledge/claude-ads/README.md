@@ -7,7 +7,7 @@ Claude-first paid-media operations skill for Claude Code across 12 ad platforms 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11803 |
+| **Stars** | 11832 |
 | **Forks** | 1696 |
 | **License** | MIT License |
 

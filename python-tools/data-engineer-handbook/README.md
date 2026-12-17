@@ -7,8 +7,8 @@ This is a repo with links to everything you'd ever want to learn about data engi
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 45495 |
-| **Forks** | 9479 |
+| **Stars** | 45506 |
+| **Forks** | 9481 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ Agent skills that build animated isometric illustrations for the web, each one s
 |-------|-------|
 | **Language** | JavaScript |
 | **Stars** | 73 |
-| **Forks** | 6 |
+| **Forks** | 7 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

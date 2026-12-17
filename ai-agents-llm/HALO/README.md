@@ -7,7 +7,7 @@ Hierarchal Agent Loop Optimizer
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 1239 |
+| **Stars** | 1240 |
 | **Forks** | 101 |
 | **License** | Not specified |
 

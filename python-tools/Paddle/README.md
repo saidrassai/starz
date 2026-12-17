@@ -8,7 +8,7 @@ PArallel Distributed Deep LEarning: Machine Learning Framework from Industrial P
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 24155 |
-| **Forks** | 6019 |
+| **Forks** | 6020 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 1780 |
+| **Stars** | 1781 |
 | **Forks** | 278 |
 | **License** | Apache License 2.0 |
 

@@ -12,10 +12,10 @@
 |---|----------|-------|
 | 1 | 🤖 AI AGENTS & LLM | 363 |
 | 2 | 🧠 RAG & KNOWLEDGE BASE | 107 |
-| 3 | 🐍 PYTHON TOOLS & DATA | 189 |
+| 3 | 🐍 PYTHON TOOLS & DATA | 188 |
 | 4 | 🌐 WEB & UI | 53 |
 | 5 | ⚙️  DEV INFRA & TOOLING | 48 |
-| 6 | 🔧 RUST & SYSTEMS | 12 |
+| 6 | 🔧 RUST & SYSTEMS | 13 |
 | 7 | 📊 DATA & ANALYTICS | 4 |
 | 8 | ☁️  CLOUD & DEPLOY | 1 |
 

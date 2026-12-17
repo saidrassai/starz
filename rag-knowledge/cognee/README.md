@@ -7,8 +7,8 @@ Cognee is the open-source agent memory SDK. Give your AI agents persistent long-
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34020 |
-| **Forks** | 3612 |
+| **Stars** | 34045 |
+| **Forks** | 3621 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

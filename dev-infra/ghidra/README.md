@@ -7,8 +7,8 @@ Ghidra is a software reverse engineering (SRE) framework
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 103138 |
-| **Forks** | 11833 |
+| **Stars** | 103218 |
+| **Forks** | 11852 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

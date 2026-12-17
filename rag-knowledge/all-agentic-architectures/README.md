@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 4790 |
+| **Stars** | 4791 |
 | **Forks** | 805 |
 | **License** | MIT License |
 

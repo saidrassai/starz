@@ -7,7 +7,7 @@ A curated collection of papers, technical reports, frameworks, and tools for on-
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 937 |
+| **Stars** | 938 |
 | **Forks** | 44 |
 | **License** | Creative Commons Zero v1.0 Universal |
 

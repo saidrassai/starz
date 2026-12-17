@@ -1,14 +1,14 @@
 # ⭐ unslothai/unsloth
 
-Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 84214 |
-| **Forks** | 7943 |
+| **Stars** | 84376 |
+| **Forks** | 7962 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
