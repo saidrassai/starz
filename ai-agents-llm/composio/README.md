@@ -7,8 +7,8 @@ Composio powers 1000+ toolkits, tool search, context management, authentication,
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31622 |
-| **Forks** | 5044 |
+| **Stars** | 31633 |
+| **Forks** | 5045 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

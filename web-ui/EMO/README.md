@@ -7,7 +7,7 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 51 |
+| **Stars** | 52 |
 | **Forks** | 13 |
 | **License** | Apache License 2.0 |
 

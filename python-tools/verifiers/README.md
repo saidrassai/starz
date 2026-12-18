@@ -7,8 +7,8 @@ Our library for RL environments + evals
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4878 |
-| **Forks** | 762 |
+| **Stars** | 4879 |
+| **Forks** | 764 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

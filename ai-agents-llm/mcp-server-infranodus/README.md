@@ -8,7 +8,7 @@ The official InfraNodus MCP server
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 105 |
-| **Forks** | 28 |
+| **Forks** | 27 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

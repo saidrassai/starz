@@ -7,8 +7,8 @@ FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4036 |
-| **Forks** | 1157 |
+| **Stars** | 4039 |
+| **Forks** | 1158 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

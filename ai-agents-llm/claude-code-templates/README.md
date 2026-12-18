@@ -7,8 +7,8 @@ Open-source registry and CLI for Claude Code components: agents, commands, skill
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 35062 |
-| **Forks** | 4394 |
+| **Stars** | 35097 |
+| **Forks** | 4407 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

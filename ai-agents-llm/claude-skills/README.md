@@ -1,14 +1,14 @@
 # ⭐ Jeffallan/claude-skills
 
-72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
+71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12727 |
-| **Forks** | 1272 |
+| **Stars** | 12736 |
+| **Forks** | 1273 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

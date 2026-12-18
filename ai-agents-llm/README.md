@@ -158,7 +158,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 146 | [itsdecodingai/building-a-coding-agent-from-scratch-course](https://github.com/itsdecodingai/building-a-coding-agent-from-scratch-course) | Python | Learn harness engineering by building Claude Code from scratch. Free, open-source course: 8 articles |
 | 147 | [jarrodwatts/claude-hud](https://github.com/jarrodwatts/claude-hud) | JavaScript | A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and  |
 | 148 | [jcenters/distill](https://github.com/jcenters/distill) | Python | Convert any webpage to clean Markdown for AI agents. Bypasses Cloudflare, strips boilerplate. Option |
-| 149 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Python | 72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair program |
+| 149 | [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | Python | 71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair program |
 | 150 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | TypeScript | — |
 | 151 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
 | 152 | [jingyaogong/minimind-o](https://github.com/jingyaogong/minimind-o) | Python | 🎙️ A 0.1B Omni model trained from scratch, capable of listening, speaking, and seeing! |

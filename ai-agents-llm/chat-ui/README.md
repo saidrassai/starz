@@ -7,8 +7,8 @@ The open source codebase powering HuggingChat
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 11079 |
-| **Forks** | 1739 |
+| **Stars** | 11078 |
+| **Forks** | 1740 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

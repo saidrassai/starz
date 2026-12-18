@@ -7,7 +7,7 @@ MiniCPM5: SOTA on-device LLMs, small yet powerful.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12148 |
+| **Stars** | 12158 |
 | **Forks** | 847 |
 | **License** | Apache License 2.0 |
 

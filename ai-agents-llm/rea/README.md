@@ -7,8 +7,8 @@ Reverse engineer anything, Reimagine everything. RE anything from app behavior d
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 501790 |
-| **Forks** | 120241 |
+| **Stars** | 502913 |
+| **Forks** | 120402 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

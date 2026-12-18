@@ -7,7 +7,7 @@ LLM Analytics
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 719 |
+| **Stars** | 720 |
 | **Forks** | 34 |
 | **License** | MIT License |
 

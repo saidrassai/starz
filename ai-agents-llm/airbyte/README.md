@@ -7,8 +7,8 @@ Open-source data movement for ELT pipelines and AI agents — from APIs, databas
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 22534 |
-| **Forks** | 5533 |
+| **Stars** | 22536 |
+| **Forks** | 5534 |
 | **License** | Other |
 
 ## 🏷️ Topics

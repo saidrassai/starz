@@ -7,8 +7,8 @@ Curated reverse-engineering tools and learning resources for binaries, apps, fir
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2599 |
-| **Forks** | 567 |
+| **Stars** | 2606 |
+| **Forks** | 569 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

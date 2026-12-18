@@ -8,7 +8,7 @@ ClawSweeper scans all issues and PRs and suggest what we can close, and why. It 
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 2008 |
-| **Forks** | 322 |
+| **Forks** | 325 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

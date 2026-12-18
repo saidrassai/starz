@@ -7,8 +7,8 @@ Framework for evaluating and improving agents
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8135 |
-| **Forks** | 2455 |
+| **Stars** | 8175 |
+| **Forks** | 2464 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
