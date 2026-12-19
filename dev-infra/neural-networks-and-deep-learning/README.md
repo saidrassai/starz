@@ -7,8 +7,8 @@ Code samples for my book "Neural Networks and Deep Learning"
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 18110 |
-| **Forks** | 7150 |
+| **Stars** | 18108 |
+| **Forks** | 7148 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

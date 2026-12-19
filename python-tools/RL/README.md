@@ -8,7 +8,7 @@ Scalable toolkit for efficient model reinforcement
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 2205 |
-| **Forks** | 695 |
+| **Forks** | 696 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

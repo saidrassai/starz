@@ -8,7 +8,7 @@ Bonsai Demo
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 3818 |
-| **Forks** | 450 |
+| **Forks** | 451 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

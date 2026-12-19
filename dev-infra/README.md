@@ -20,23 +20,23 @@ CLI tools, GitHub Actions, Docker, Kubernetes, shell scripts, developer infrastr
 | 8 | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | Go | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for  |
 | 9 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | Cuda | DeepEP: an efficient expert-parallel communication library |
 | 10 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | Ruby | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
-| 11 | [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) | C | Open source SDK to build Muse gadgets |
-| 12 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | C | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
-| 13 | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) | Dart | — |
-| 14 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | The world’s fastest framework for building websites. |
-| 15 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | — | A community collection of OpenClaw use cases for making life easier. |
-| 16 | [Hi-Folks/ibis-next](https://github.com/Hi-Folks/ibis-next) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF, EPUB and HTML |
-| 17 | [hiyouga/LLMs-From-Pretrain-To-Agents](https://github.com/hiyouga/LLMs-From-Pretrain-To-Agents) | TeX | — |
-| 18 | [huggingface/deep-rl-class](https://github.com/huggingface/deep-rl-class) | MDX | This repo contains the Hugging Face Deep Reinforcement Learning Course. |
-| 19 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | Go | Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software |
-| 20 | [ieshreya/sql-50-leetcode](https://github.com/ieshreya/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
-| 21 | [iuliaturc/gguf-docs](https://github.com/iuliaturc/gguf-docs) | — | Docs for GGUF quantization (unofficial) |
-| 22 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | C | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm |
-| 23 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Zig | Lightpanda: the headless browser designed for AI and automation |
-| 24 | [lil-lab/lm-class](https://github.com/lil-lab/lm-class) | NewLisp | Materials for a language modeling class, broadly construed  |
-| 25 | [localai-org/apex-quant](https://github.com/localai-org/apex-quant) | Shell |  Adaptive Precision for EXpert Models: MoE-aware mixed-precision quantization |
-| 26 | [maderix/ANE](https://github.com/maderix/ANE) | Objective-C | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
-| 27 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | MATLAB | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
+| 11 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | C | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
+| 12 | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) | Dart | — |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | The world’s fastest framework for building websites. |
+| 14 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | — | A community collection of OpenClaw use cases for making life easier. |
+| 15 | [Hi-Folks/ibis-next](https://github.com/Hi-Folks/ibis-next) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF, EPUB and HTML |
+| 16 | [hiyouga/LLMs-From-Pretrain-To-Agents](https://github.com/hiyouga/LLMs-From-Pretrain-To-Agents) | TeX | — |
+| 17 | [huggingface/deep-rl-class](https://github.com/huggingface/deep-rl-class) | MDX | This repo contains the Hugging Face Deep Reinforcement Learning Course. |
+| 18 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | Go | Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software |
+| 19 | [ieshreya/sql-50-leetcode](https://github.com/ieshreya/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
+| 20 | [iuliaturc/gguf-docs](https://github.com/iuliaturc/gguf-docs) | — | Docs for GGUF quantization (unofficial) |
+| 21 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | C | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm |
+| 22 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Zig | Lightpanda: the headless browser designed for AI and automation |
+| 23 | [lil-lab/lm-class](https://github.com/lil-lab/lm-class) | NewLisp | Materials for a language modeling class, broadly construed  |
+| 24 | [localai-org/apex-quant](https://github.com/localai-org/apex-quant) | Shell |  Adaptive Precision for EXpert Models: MoE-aware mixed-precision quantization |
+| 25 | [maderix/ANE](https://github.com/maderix/ANE) | Objective-C | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
+| 26 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | MATLAB | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
+| 27 | [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | C | Open source SDK to build Muse gadgets |
 | 28 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on  |
 | 29 | [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework) | — | 🤖 Places where you can learn robotics (and stuff like that) online 🤖 |
 | 30 | [mnielsen/neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) | — | Code samples for my book "Neural Networks and Deep Learning" |

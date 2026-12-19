@@ -7,8 +7,8 @@ Beautiful, Modern & Opinionated Linux
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 48702 |
-| **Forks** | 6711 |
+| **Stars** | 48733 |
+| **Forks** | 6726 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 1223 |
+| **Stars** | 1228 |
 | **Forks** | 154 |
 | **License** | MIT License |
 

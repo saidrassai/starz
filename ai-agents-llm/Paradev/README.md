@@ -7,8 +7,8 @@ Paradev is an open-source Codex App and Conductor alternative. Orchestrate an ar
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 17524 |
-| **Forks** | 1584 |
+| **Stars** | 17543 |
+| **Forks** | 1590 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

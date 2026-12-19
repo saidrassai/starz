@@ -7,8 +7,8 @@ Persistent Context Across Sessions for Every Agent –  Captures everything your
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 123251 |
-| **Forks** | 10820 |
+| **Stars** | 123351 |
+| **Forks** | 10834 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Fair-code workflow automation platform with native AI capabilities. Combine visu
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 214482 |
-| **Forks** | 61887 |
+| **Stars** | 214603 |
+| **Forks** | 61896 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Get your documents ready for gen AI
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 72119 |
-| **Forks** | 5641 |
+| **Stars** | 72155 |
+| **Forks** | 5654 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

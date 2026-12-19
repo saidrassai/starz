@@ -7,8 +7,8 @@ A curated list of practical Codex skills for automating workflows across the Cod
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17611 |
-| **Forks** | 1865 |
+| **Stars** | 17617 |
+| **Forks** | 1869 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

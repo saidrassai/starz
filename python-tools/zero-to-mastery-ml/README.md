@@ -7,8 +7,8 @@ All course materials for the Zero to Mastery Machine Learning and Data Science c
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 7744 |
-| **Forks** | 4250 |
+| **Stars** | 7748 |
+| **Forks** | 4249 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

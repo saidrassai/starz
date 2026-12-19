@@ -7,8 +7,8 @@ Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creat
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 30223 |
-| **Forks** | 4342 |
+| **Stars** | 30221 |
+| **Forks** | 4337 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

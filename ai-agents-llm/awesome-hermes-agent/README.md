@@ -7,7 +7,7 @@ Independent directory of useful skills, plugins, memory providers, tools, surfac
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 6166 |
+| **Stars** | 6171 |
 | **Forks** | 463 |
 | **License** | Creative Commons Attribution 4.0 International |
 

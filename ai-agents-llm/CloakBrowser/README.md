@@ -7,8 +7,8 @@ Stealth Chromium that passes every bot detection test. Drop-in Playwright replac
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 35959 |
-| **Forks** | 3072 |
+| **Stars** | 36127 |
+| **Forks** | 3088 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

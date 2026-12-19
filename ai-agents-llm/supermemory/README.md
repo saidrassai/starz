@@ -7,8 +7,8 @@ Memory and context engine + app that is extremely fast, scalable, and can be run
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 32228 |
-| **Forks** | 2829 |
+| **Stars** | 32238 |
+| **Forks** | 2832 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

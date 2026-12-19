@@ -1,14 +1,14 @@
 # ⭐ QwenLM/qwen-code
 
-An open-source AI coding agent that lives in your terminal.
+Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31445 |
-| **Forks** | 3652 |
+| **Stars** | 31470 |
+| **Forks** | 3660 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

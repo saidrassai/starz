@@ -7,8 +7,8 @@ DeepSpeed is a deep learning optimization library that makes distributed trainin
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43449 |
-| **Forks** | 5130 |
+| **Stars** | 43458 |
+| **Forks** | 5131 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

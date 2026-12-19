@@ -7,8 +7,8 @@ Curated coding interview preparation materials for busy software engineers
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 144016 |
-| **Forks** | 16921 |
+| **Stars** | 144020 |
+| **Forks** | 16922 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

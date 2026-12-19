@@ -7,8 +7,8 @@ The AI-Engineering Foundation Framework for business apps: open-source TypeScrip
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2035 |
-| **Forks** | 531 |
+| **Stars** | 2036 |
+| **Forks** | 533 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

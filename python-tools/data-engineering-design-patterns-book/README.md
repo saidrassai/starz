@@ -8,7 +8,7 @@ Code snippets for Data Engineering Design Patterns book
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 448 |
-| **Forks** | 118 |
+| **Forks** | 119 |
 | **License** | Not specified |
 
 ## 🏷️ Topics
