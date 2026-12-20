@@ -159,7 +159,7 @@ Python ecosystem, data processing, ML/AI libraries, Jupyter notebooks.
 | 147 | [rlresearch/dr-tulu](https://github.com/rlresearch/dr-tulu) | Python | Official repository for DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research |
 | 148 | [roboflow/supervision](https://github.com/roboflow/supervision) | Python | We write your reusable computer vision tools. 💜 |
 | 149 | [roboflow/trackers](https://github.com/roboflow/trackers) | Python | Trackers gives you clean, modular re-implementations of leading multi-object tracking algorithms rel |
-| 150 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | Python | High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, Ja |
+| 150 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | PHP | High-precision Semgrep security rules — 146 taint-tracking and secret detection rules for Python, Ja |
 | 151 | [saidrassai/enthub](https://github.com/saidrassai/enthub) | Python | — |
 | 152 | [saidrassai/INBOX](https://github.com/saidrassai/INBOX) | Python | — |
 | 153 | [saidrassai/Roadmap-Resources-Engineer-in-Data-Science-Big-Data-AI](https://github.com/saidrassai/Roadmap-Resources-Engineer-in-Data-Science-Big-Data-AI) | Python | Goal: This open-source repository serves as a comprehensive guide for (Moroccan) students and beginn |

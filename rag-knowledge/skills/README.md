@@ -7,8 +7,8 @@ Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4515 |
-| **Forks** | 633 |
+| **Stars** | 4540 |
+| **Forks** | 642 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

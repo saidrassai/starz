@@ -7,8 +7,8 @@ List of Computer Science courses with video lectures.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 85207 |
-| **Forks** | 11671 |
+| **Stars** | 85213 |
+| **Forks** | 11674 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 82284 |
-| **Forks** | 6530 |
+| **Stars** | 82337 |
+| **Forks** | 6538 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

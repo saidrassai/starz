@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 880 |
-| **Forks** | 92 |
+| **Stars** | 882 |
+| **Forks** | 93 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

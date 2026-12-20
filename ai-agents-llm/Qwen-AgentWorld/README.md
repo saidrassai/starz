@@ -7,8 +7,8 @@ Qwen-AgentWorld: Language World Models for General Agents
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1060 |
-| **Forks** | 107 |
+| **Stars** | 1061 |
+| **Forks** | 108 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

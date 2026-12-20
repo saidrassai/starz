@@ -7,7 +7,7 @@ Bash is all you need -  A nano claude code–like 「agent harness」, built fro
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 81813 |
+| **Stars** | 81832 |
 | **Forks** | 12997 |
 | **License** | MIT License |
 

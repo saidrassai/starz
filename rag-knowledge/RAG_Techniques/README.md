@@ -7,8 +7,8 @@ This repository showcases various advanced techniques for Retrieval-Augmented Ge
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 30779 |
-| **Forks** | 3749 |
+| **Stars** | 30780 |
+| **Forks** | 3750 |
 | **License** | Other |
 
 ## 🏷️ Topics

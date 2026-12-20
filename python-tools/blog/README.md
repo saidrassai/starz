@@ -7,8 +7,8 @@ Public repo for HF blog posts
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 3605 |
-| **Forks** | 1079 |
+| **Stars** | 3609 |
+| **Forks** | 1080 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ AgentENV (AENV) is a distributed platform for running agent environments at scal
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 3846 |
+| **Stars** | 3850 |
 | **Forks** | 395 |
 | **License** | MIT License |
 

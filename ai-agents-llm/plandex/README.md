@@ -7,7 +7,7 @@ Open source AI coding agent. Designed for large projects and real world tasks.
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 15946 |
+| **Stars** | 15940 |
 | **Forks** | 1191 |
 | **License** | MIT License |
 

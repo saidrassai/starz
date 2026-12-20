@@ -7,8 +7,8 @@ The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for 
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 16110 |
-| **Forks** | 2581 |
+| **Stars** | 16120 |
+| **Forks** | 2585 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

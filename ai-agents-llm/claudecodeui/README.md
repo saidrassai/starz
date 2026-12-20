@@ -7,8 +7,8 @@ Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 15061 |
-| **Forks** | 2241 |
+| **Stars** | 15074 |
+| **Forks** | 2240 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

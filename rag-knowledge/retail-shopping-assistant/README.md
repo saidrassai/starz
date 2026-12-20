@@ -7,7 +7,7 @@ The Retail Shopping Assistant is an AI-powered blueprint that provides a compreh
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 114 |
+| **Stars** | 115 |
 | **Forks** | 53 |
 | **License** | Apache License 2.0 |
 

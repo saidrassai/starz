@@ -7,8 +7,8 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 23941 |
-| **Forks** | 3389 |
+| **Stars** | 23985 |
+| **Forks** | 3394 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

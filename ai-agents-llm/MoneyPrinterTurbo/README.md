@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 149705 |
-| **Forks** | 24191 |
+| **Stars** | 149847 |
+| **Forks** | 24212 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

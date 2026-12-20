@@ -7,7 +7,7 @@ Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoni
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1592 |
+| **Stars** | 1593 |
 | **Forks** | 113 |
 | **License** | MIT License |
 

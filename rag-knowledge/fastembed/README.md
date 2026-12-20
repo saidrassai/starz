@@ -7,8 +7,8 @@ Fast, Accurate, Lightweight Python library to make State of the Art Embedding
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3391 |
-| **Forks** | 348 |
+| **Stars** | 3392 |
+| **Forks** | 350 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

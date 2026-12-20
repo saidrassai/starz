@@ -7,7 +7,7 @@ Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline an
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 6215 |
+| **Stars** | 6217 |
 | **Forks** | 22 |
 | **License** | Other |
 

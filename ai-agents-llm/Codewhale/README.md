@@ -7,8 +7,8 @@ Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-a
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 41277 |
-| **Forks** | 3593 |
+| **Stars** | 41284 |
+| **Forks** | 3599 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

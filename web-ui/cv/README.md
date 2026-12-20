@@ -7,7 +7,7 @@ Print-friendly, minimalist CV page
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 9679 |
+| **Stars** | 9680 |
 | **Forks** | 1058 |
 | **License** | MIT License |
 

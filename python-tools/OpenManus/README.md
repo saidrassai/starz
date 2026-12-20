@@ -7,8 +7,8 @@ No fortress, purely open ground.  OpenManus is Coming.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 59116 |
-| **Forks** | 10239 |
+| **Stars** | 59117 |
+| **Forks** | 10241 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

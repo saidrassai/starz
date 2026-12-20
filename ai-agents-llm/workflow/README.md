@@ -7,8 +7,8 @@ Workflow SDK: Build durable, reliable, and observable apps and AI Agents in Type
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2580 |
-| **Forks** | 428 |
+| **Stars** | 2581 |
+| **Forks** | 429 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

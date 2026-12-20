@@ -7,8 +7,8 @@ A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB o
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 13359 |
-| **Forks** | 2072 |
+| **Stars** | 13406 |
+| **Forks** | 2080 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

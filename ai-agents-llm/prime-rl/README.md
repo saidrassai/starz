@@ -7,8 +7,8 @@ Agentic RL Training at Scale
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2325 |
-| **Forks** | 545 |
+| **Stars** | 2328 |
+| **Forks** | 544 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
