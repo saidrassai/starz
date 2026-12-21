@@ -7,8 +7,8 @@ DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.i
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 68269 |
-| **Forks** | 8274 |
+| **Stars** | 68413 |
+| **Forks** | 8289 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | JavaScript |
 | **Stars** | 5366 |
-| **Forks** | 826 |
+| **Forks** | 824 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

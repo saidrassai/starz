@@ -7,8 +7,8 @@ The world’s fastest framework for building websites.
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 90781 |
-| **Forks** | 8534 |
+| **Stars** | 90789 |
+| **Forks** | 8537 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

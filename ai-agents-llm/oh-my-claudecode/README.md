@@ -7,9 +7,9 @@ Teams-first Multi-agent orchestration for Claude Code
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 41399 |
-| **Forks** | 3684 |
-| **License** | MIT License |
+| **Stars** | 41407 |
+| **Forks** | 3683 |
+| **License** | Other |
 
 ## 🏷️ Topics
 

@@ -8,7 +8,7 @@ Synkra AIOS: AI-Orchestrated System for Full Stack Development - Core Framework 
 |-------|-------|
 | **Language** | JavaScript |
 | **Stars** | 3159 |
-| **Forks** | 957 |
+| **Forks** | 956 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ An AI Hedge Fund Team
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 65185 |
-| **Forks** | 11439 |
+| **Stars** | 65197 |
+| **Forks** | 11441 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

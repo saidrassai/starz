@@ -7,8 +7,8 @@ Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, An
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 33565 |
-| **Forks** | 6537 |
+| **Stars** | 33582 |
+| **Forks** | 6546 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

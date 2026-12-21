@@ -8,7 +8,7 @@ Parses cron schedules to iterate over datetime objects.
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 568 |
-| **Forks** | 153 |
+| **Forks** | 154 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

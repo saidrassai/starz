@@ -7,8 +7,8 @@ An agentic skills framework & software development methodology that works.
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 340897 |
-| **Forks** | 30335 |
+| **Stars** | 341325 |
+| **Forks** | 30365 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

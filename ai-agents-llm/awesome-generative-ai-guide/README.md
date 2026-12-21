@@ -7,8 +7,8 @@ A one stop repository for generative AI research updates, interview resources, n
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 30677 |
-| **Forks** | 6139 |
+| **Stars** | 30688 |
+| **Forks** | 6141 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

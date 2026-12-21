@@ -7,8 +7,8 @@ AI turns documents or topics into real, native PowerPoint decks—with native sh
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 85658 |
-| **Forks** | 6591 |
+| **Stars** | 85821 |
+| **Forks** | 6609 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

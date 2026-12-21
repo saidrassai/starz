@@ -7,7 +7,7 @@ Solve Visual Understanding with Reinforced VLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 6043 |
+| **Stars** | 6042 |
 | **Forks** | 385 |
 | **License** | Apache License 2.0 |
 

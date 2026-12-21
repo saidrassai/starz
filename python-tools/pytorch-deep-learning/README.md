@@ -7,8 +7,8 @@ Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 19582 |
-| **Forks** | 5256 |
+| **Stars** | 19588 |
+| **Forks** | 5260 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

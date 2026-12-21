@@ -8,7 +8,7 @@ Your agent in your terminal, equipped with local tools: writes code, uses the te
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 4512 |
-| **Forks** | 521 |
+| **Forks** | 523 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

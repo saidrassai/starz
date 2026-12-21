@@ -7,7 +7,7 @@ Build autonomous AI agents in Python.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7978 |
+| **Stars** | 7977 |
 | **Forks** | 747 |
 | **License** | MIT License |
 

@@ -7,7 +7,7 @@ Universal LLM Deployment Engine with ML Compilation
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 23542 |
+| **Stars** | 23543 |
 | **Forks** | 2199 |
 | **License** | Apache License 2.0 |
 

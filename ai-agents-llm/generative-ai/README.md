@@ -7,8 +7,8 @@ Sample code and notebooks for Generative AI on Google Cloud, with Gemini platfor
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 18149 |
-| **Forks** | 4560 |
+| **Stars** | 18152 |
+| **Forks** | 4561 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ A specialized Claude Code workspace for creating long-form, SEO-optimized blog c
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7691 |
+| **Stars** | 7694 |
 | **Forks** | 996 |
 | **License** | MIT License |
 

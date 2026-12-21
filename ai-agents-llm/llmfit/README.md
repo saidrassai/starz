@@ -7,8 +7,8 @@ Hundreds of models & providers. One command to find what runs on your hardware.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 41668 |
-| **Forks** | 2741 |
+| **Stars** | 41736 |
+| **Forks** | 2749 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

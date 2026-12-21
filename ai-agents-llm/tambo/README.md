@@ -7,8 +7,8 @@ Generative UI SDK for React
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 11230 |
-| **Forks** | 574 |
+| **Stars** | 11231 |
+| **Forks** | 573 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

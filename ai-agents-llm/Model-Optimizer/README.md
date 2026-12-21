@@ -7,8 +7,8 @@ A unified library of SOTA model optimization techniques like quantization, disti
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5837 |
-| **Forks** | 888 |
+| **Stars** | 5844 |
+| **Forks** | 889 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

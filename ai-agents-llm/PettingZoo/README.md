@@ -8,7 +8,7 @@ A standard API for multi-agent reinforcement learning environments, with popular
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 3571 |
-| **Forks** | 575 |
+| **Forks** | 574 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

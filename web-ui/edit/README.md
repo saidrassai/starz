@@ -7,8 +7,8 @@ Make changes to FMHY
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 13356 |
-| **Forks** | 3477 |
+| **Stars** | 13371 |
+| **Forks** | 3482 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

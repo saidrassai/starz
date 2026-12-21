@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | — |
 | **Stars** | 1446 |
-| **Forks** | 323 |
+| **Forks** | 324 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Learn how to design large-scale systems. Prep for the system design interview.  
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 380820 |
-| **Forks** | 59546 |
+| **Stars** | 380898 |
+| **Forks** | 59564 |
 | **License** | Other |
 
 ## 🏷️ Topics

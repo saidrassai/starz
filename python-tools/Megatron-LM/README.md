@@ -7,8 +7,8 @@ Framework for distributed pre-training and post-training of generative AI models
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18818 |
-| **Forks** | 4893 |
+| **Stars** | 18831 |
+| **Forks** | 4895 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Awesome Reasoning LLM Tutorial/Survey/Guide
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2601 |
+| **Stars** | 2602 |
 | **Forks** | 183 |
 | **License** | Not specified |
 
