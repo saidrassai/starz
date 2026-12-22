@@ -7,7 +7,7 @@ An open-source AI assistant framework with skills and agent architecture
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2040 |
+| **Stars** | 2041 |
 | **Forks** | 288 |
 | **License** | GNU Affero General Public License v3.0 |
 

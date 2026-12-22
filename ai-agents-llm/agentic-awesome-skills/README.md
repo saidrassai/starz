@@ -1,14 +1,14 @@
 # ⭐ sickn33/agentic-awesome-skills
 
-3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 52761 |
-| **Forks** | 7646 |
+| **Stars** | 53424 |
+| **Forks** | 7697 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

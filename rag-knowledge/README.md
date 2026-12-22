@@ -2,7 +2,7 @@
 
 Retrieval-Augmented Generation, vector search, knowledge graphs and context engineering.
 
-**Total: 107 repos**
+**Total: 108 repos**
 
 ---
 
@@ -33,7 +33,7 @@ Retrieval-Augmented Generation, vector search, knowledge graphs and context engi
 | 21 | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | — | List of Computer Science courses with video lectures. |
 | 22 | [dolev31/lasagna](https://github.com/dolev31/lasagna) | Python | Swap one RAG pipeline stage, hold the rest fixed, and measure whether the gain survives composition. |
 | 23 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | C++ | DuckDB is a high-performance analytical database system |
-| 24 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Python | One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evo |
+| 24 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Python | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 3 |
 | 25 | [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) | Jupyter Notebook | 35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAge |
 | 26 | [FareedKhan-dev/complex-RAG-guide](https://github.com/FareedKhan-dev/complex-RAG-guide) | Jupyter Notebook | A step by step implementation of a complex RAG pipeline to solve real world situations |
 | 27 | [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) | Python | Retrieval and Retrieval-augmented LLMs |
@@ -109,14 +109,15 @@ Retrieval-Augmented Generation, vector search, knowledge graphs and context engi
 | 97 | [tonyzedginidze/awesome-opensource-ai](https://github.com/tonyzedginidze/awesome-opensource-ai) | Python | Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily upd |
 | 98 | [topoteretes/cognee](https://github.com/topoteretes/cognee) | Python | Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free |
 | 99 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Python | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API k |
-| 100 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | HTML | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for tran |
-| 101 | [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) | Python | Build autonomous AI agents in Python. |
-| 102 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Python | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG |
-| 103 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
-| 104 | [weaviate/Verba](https://github.com/weaviate/Verba) | Python | Retrieval Augmented Generation (RAG) chatbot powered by Weaviate |
-| 105 | [yifanfeng97/Hyper-Extract](https://github.com/yifanfeng97/Hyper-Extract) | Python | Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs |
-| 106 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | TypeScript | An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vau |
-| 107 | [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | TypeScript | Code search MCP for Claude Code. Make entire codebase the context for any coding agent. |
+| 100 | [unslothai/notebooks](https://github.com/unslothai/notebooks) | Jupyter Notebook | 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models. |
+| 101 | [Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured) | HTML | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for tran |
+| 102 | [Upsonic/Upsonic](https://github.com/Upsonic/Upsonic) | Python | Build autonomous AI agents in Python. |
+| 103 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | Python | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG |
+| 104 | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
+| 105 | [weaviate/Verba](https://github.com/weaviate/Verba) | Python | Retrieval Augmented Generation (RAG) chatbot powered by Weaviate |
+| 106 | [yifanfeng97/Hyper-Extract](https://github.com/yifanfeng97/Hyper-Extract) | Python | Hypergraph is more powerful. Transform unstructured text into structured knowledge with LLMs. Graphs |
+| 107 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | TypeScript | An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vau |
+| 108 | [zilliztech/claude-context](https://github.com/zilliztech/claude-context) | TypeScript | Code search MCP for Claude Code. Make entire codebase the context for any coding agent. |
 
 ---
 *Auto-generated by [starz](https://github.com/saidrassai/starz)*

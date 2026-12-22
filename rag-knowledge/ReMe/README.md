@@ -7,8 +7,8 @@ ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3942 |
-| **Forks** | 376 |
+| **Stars** | 3944 |
+| **Forks** | 377 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

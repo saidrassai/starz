@@ -7,8 +7,8 @@ TradingAgents: Towards Agentic Finance Research
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 126892 |
-| **Forks** | 24213 |
+| **Stars** | 126988 |
+| **Forks** | 24223 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

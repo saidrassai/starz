@@ -7,7 +7,7 @@ Layout-aware document engine for AI and a feature-rich Python toolkit for extrac
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11361 |
+| **Stars** | 11366 |
 | **Forks** | 875 |
 | **License** | GNU Affero General Public License v3.0 |
 

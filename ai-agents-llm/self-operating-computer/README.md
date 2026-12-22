@@ -1,19 +1,19 @@
 # ⭐ OthersideAI/self-operating-computer
 
-A framework to enable a multimodal model to operate a computer.
+An open-source computer-use AI agent framework. Multimodal language models autonomously control a desktop through screenshots, mouse clicks and keyboard inputs. Released November 2023.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10326 |
+| **Stars** | 10325 |
 | **Forks** | 1410 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-automation, openai, pyautogui
+agentic-ai, ai-agent, ai-agents, automation, autonomous-agents, computer-use, computer-use-agent, desktop-automation, gui-agent, multimodal, openai, pyautogui, vision-language-model
 
 ## 🔗 Links
 

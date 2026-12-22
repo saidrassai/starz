@@ -7,13 +7,13 @@ Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 43891 |
-| **Forks** | 3734 |
+| **Stars** | 43938 |
+| **Forks** | 3745 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
 
-agent-context, agent-memory, agent-plugins, agentic-rag, context-database, dsh-plugin, knowledge-base, memory, memory-management, self-evolving, vector-database
+agent-context, agent-memory, agent-plugins, agentic-rag, context-database, dsh-plugin, knowledge-base, magpie-plugin, memory, memory-management, self-evolving, vector-database
 
 ## 🔗 Links
 

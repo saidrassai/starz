@@ -8,7 +8,7 @@ Docs for GGUF quantization (unofficial)
 |-------|-------|
 | **Language** | — |
 | **Stars** | 534 |
-| **Forks** | 39 |
+| **Forks** | 40 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

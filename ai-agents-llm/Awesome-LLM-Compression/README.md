@@ -7,7 +7,7 @@ Awesome LLM compression research papers and tools.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 1906 |
+| **Stars** | 1905 |
 | **Forks** | 154 |
 | **License** | MIT License |
 

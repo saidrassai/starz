@@ -7,7 +7,7 @@ Comparing different GPUs on various common ML and AI tasks.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 46 |
+| **Stars** | 47 |
 | **Forks** | 3 |
 | **License** | Not specified |
 

@@ -8,7 +8,7 @@ Hierarchal Agent Loop Optimizer
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 1241 |
-| **Forks** | 100 |
+| **Forks** | 99 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

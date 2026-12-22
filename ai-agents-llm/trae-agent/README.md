@@ -7,7 +7,7 @@ Trae Agent is an LLM-based agent for general purpose software engineering tasks.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12256 |
+| **Stars** | 12259 |
 | **Forks** | 1372 |
 | **License** | MIT License |
 

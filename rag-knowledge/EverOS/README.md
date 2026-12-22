@@ -1,19 +1,19 @@
 # ⭐ EverMind-AI/EverOS
 
-One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.
+Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14120 |
-| **Forks** | 1004 |
+| **Stars** | 14126 |
+| **Forks** | 1006 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-agent-memory, agentic-ai, ai, chats, clawdbot, clawdbot-skill, deepseek-harness, dsh, dsh-plugin, llm, long-term-memory, mcp, memory, memory-management, python3, rag, skills
+agent-memory, agentic-ai, ai-agents, claude-code, codex, context-engineering, cursor, deepseek-harness, dsh, dsh-plugin, llm, local-first, long-term-memory, markdown, mcp, memory, memory-management, openclaw, rag, skills
 
 ## 🔗 Links
 

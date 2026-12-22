@@ -7,7 +7,7 @@ This repository contains related work, benchmarks and datasets for the paper "La
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 394 |
+| **Stars** | 395 |
 | **Forks** | 65 |
 | **License** | Not specified |
 

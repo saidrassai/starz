@@ -7,8 +7,8 @@ The official InfraNodus MCP server
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 105 |
-| **Forks** | 27 |
+| **Stars** | 107 |
+| **Forks** | 28 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

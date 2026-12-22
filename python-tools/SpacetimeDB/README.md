@@ -7,8 +7,8 @@ Development at the speed of light
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 25619 |
-| **Forks** | 1138 |
+| **Stars** | 25621 |
+| **Forks** | 1137 |
 | **License** | Other |
 
 ## 🏷️ Topics
