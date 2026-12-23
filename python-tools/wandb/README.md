@@ -7,8 +7,8 @@ The AI developer platform. Use Weights & Biases to train and fine-tune models, a
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11368 |
-| **Forks** | 935 |
+| **Stars** | 11393 |
+| **Forks** | 947 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

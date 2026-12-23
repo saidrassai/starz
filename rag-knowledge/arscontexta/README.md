@@ -8,7 +8,7 @@ Claude Code plugin that generates individualized knowledge systems from conversa
 |-------|-------|
 | **Language** | Shell |
 | **Stars** | 3536 |
-| **Forks** | 231 |
+| **Forks** | 232 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

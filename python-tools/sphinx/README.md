@@ -7,8 +7,8 @@ The Sphinx documentation generator
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 8129 |
-| **Forks** | 2717 |
+| **Stars** | 8131 |
+| **Forks** | 2720 |
 | **License** | Other |
 
 ## 🏷️ Topics

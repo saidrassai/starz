@@ -7,8 +7,8 @@ Makes your AI agent think like the laziest senior dev in the room. The best code
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 217790 |
-| **Forks** | 12849 |
+| **Stars** | 218332 |
+| **Forks** | 12900 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

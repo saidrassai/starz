@@ -8,7 +8,7 @@ Agent skill to use Context Hub (chub)
 |-------|-------|
 | **Language** | — |
 | **Stars** | 51 |
-| **Forks** | 6 |
+| **Forks** | 7 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

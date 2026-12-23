@@ -7,13 +7,13 @@ Learn AI Engineering! Learn it. Build it. Ship it for others.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 83848 |
-| **Forks** | 15151 |
+| **Stars** | 83915 |
+| **Forks** | 15170 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agents, ai, ai-agents, ai-engineering, computer-vision, course, deep-learning, dsh, from-scratch, generative-ai, llm, machine-learning, mcp, python, rea, reinforcement-learning, rust, transformers, tutorial, typescript
+agent-swarm, agents, ai, ai-agents, ai-engineering, computer-vision, course, deep-learning, dsh, from-scratch, genai, llm, machine-learning, mcp, python, rea, reinforcement-learning, rust, tutorial, typescript
 
 ## 🔗 Links
 

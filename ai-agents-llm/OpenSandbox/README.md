@@ -7,8 +7,8 @@ Secure, Fast, and Extensible Sandbox runtime for AI agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 18553 |
-| **Forks** | 1870 |
+| **Stars** | 18574 |
+| **Forks** | 1875 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

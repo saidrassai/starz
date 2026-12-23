@@ -33,7 +33,7 @@ Retrieval-Augmented Generation, vector search, knowledge graphs and context engi
 | 21 | [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses) | — | List of Computer Science courses with video lectures. |
 | 22 | [dolev31/lasagna](https://github.com/dolev31/lasagna) | Python | Swap one RAG pipeline stage, hold the rest fixed, and measure whether the gain survives composition. |
 | 23 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | C++ | DuckDB is a high-performance analytical database system |
-| 24 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Python | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 3 |
+| 24 | [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS) | Python | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and D |
 | 25 | [FareedKhan-dev/all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) | Jupyter Notebook | 35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAge |
 | 26 | [FareedKhan-dev/complex-RAG-guide](https://github.com/FareedKhan-dev/complex-RAG-guide) | Jupyter Notebook | A step by step implementation of a complex RAG pipeline to solve real world situations |
 | 27 | [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding) | Python | Retrieval and Retrieval-augmented LLMs |

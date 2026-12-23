@@ -7,8 +7,8 @@ Examples, end-2-end tutorials and apps built using Liquid AI Foundational Models
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 2827 |
-| **Forks** | 439 |
+| **Stars** | 2829 |
+| **Forks** | 440 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

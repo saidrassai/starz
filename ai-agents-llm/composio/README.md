@@ -1,19 +1,19 @@
 # ⭐ ComposioHQ/composio
 
-Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
+The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31703 |
-| **Forks** | 5056 |
+| **Stars** | 31721 |
+| **Forks** | 5057 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agentic-ai, agents, ai, ai-agents, aiagents, developer-tools, function-calling, gpt-4, javascript, js, llm, llmops, mcp, python, remote-mcp-server, sse, typescript
+agentic-ai, agents, ai, ai-agents, ai-governance, ai-tools, aiagents, developer-tools, javascript, js, llm, llmops, mcp, python, remote-mcp-server, tool-calling, typescript
 
 ## 🔗 Links
 

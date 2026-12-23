@@ -8,7 +8,7 @@ Fast State-of-the-Art Static Embeddings
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 2327 |
-| **Forks** | 135 |
+| **Forks** | 136 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

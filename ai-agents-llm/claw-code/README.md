@@ -7,8 +7,8 @@ An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — d
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 194202 |
-| **Forks** | 106528 |
+| **Stars** | 194174 |
+| **Forks** | 106496 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@ Vector (and Scalar) Quantization, in Pytorch
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4036 |
+| **Stars** | 4037 |
 | **Forks** | 346 |
 | **License** | MIT License |
 

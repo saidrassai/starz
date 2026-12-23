@@ -7,8 +7,8 @@ An open-source computer-use AI agent framework. Multimodal language models auton
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10325 |
-| **Forks** | 1410 |
+| **Stars** | 10326 |
+| **Forks** | 1411 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

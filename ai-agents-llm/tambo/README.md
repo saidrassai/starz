@@ -1,6 +1,6 @@
 # ⭐ tambo-ai/tambo
 
-Generative UI SDK for React
+[Archived] Generative UI SDK for React
 
 ## 📌 Quick Info
 

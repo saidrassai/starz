@@ -7,7 +7,7 @@ Official Repo for Open-Reasoner-Zero
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2103 |
+| **Stars** | 2102 |
 | **Forks** | 120 |
 | **License** | MIT License |
 

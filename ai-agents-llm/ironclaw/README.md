@@ -7,7 +7,7 @@ IronClaw is an Agent OS focused on privacy, security and extensibility
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 12728 |
+| **Stars** | 12729 |
 | **Forks** | 1479 |
 | **License** | Apache License 2.0 |
 

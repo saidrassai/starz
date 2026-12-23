@@ -7,8 +7,8 @@ Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 47885 |
-| **Forks** | 10444 |
+| **Stars** | 47960 |
+| **Forks** | 10466 |
 | **License** | GNU Lesser General Public License v3.0 |
 
 ## 🏷️ Topics

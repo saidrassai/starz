@@ -7,7 +7,7 @@ Vulnerability scanner written in Go which uses the data provided by https://osv.
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 11851 |
+| **Stars** | 11858 |
 | **Forks** | 915 |
 | **License** | Apache License 2.0 |
 

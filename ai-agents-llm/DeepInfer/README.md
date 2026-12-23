@@ -7,8 +7,8 @@ DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 28188 |
-| **Forks** | 3536 |
+| **Stars** | 28204 |
+| **Forks** | 3546 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

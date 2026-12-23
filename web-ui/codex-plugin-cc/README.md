@@ -7,8 +7,8 @@ Use Codex from Claude Code to review code or delegate tasks.
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 36094 |
-| **Forks** | 2512 |
+| **Stars** | 36119 |
+| **Forks** | 2511 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

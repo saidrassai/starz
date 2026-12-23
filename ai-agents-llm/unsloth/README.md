@@ -7,8 +7,8 @@ Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, Deep
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 84897 |
-| **Forks** | 7956 |
+| **Stars** | 84962 |
+| **Forks** | 7962 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

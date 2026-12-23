@@ -7,7 +7,7 @@ Research into how agentic AI coding assistants work. Reconstructed prompt patter
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 2582 |
+| **Stars** | 2581 |
 | **Forks** | 1032 |
 | **License** | Not specified |
 

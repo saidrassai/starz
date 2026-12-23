@@ -7,8 +7,8 @@ Self-hosted AI agent for GitHub and Forgejo issue triage, bug fixes, pull reques
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14 |
-| **Forks** | 1 |
+| **Stars** | 18 |
+| **Forks** | 2 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

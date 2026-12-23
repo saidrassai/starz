@@ -7,8 +7,8 @@ A Claude Code plugin that shows what's happening - context usage, active tools, 
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 29428 |
-| **Forks** | 1362 |
+| **Stars** | 29432 |
+| **Forks** | 1361 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

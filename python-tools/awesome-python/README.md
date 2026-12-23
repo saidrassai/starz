@@ -7,8 +7,8 @@ The definitive list that answers "I want to do X in Python, which tool should I 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 341576 |
-| **Forks** | 29272 |
+| **Stars** | 341822 |
+| **Forks** | 29289 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Keep your coding agent up to date with the latest web best practices
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 31355 |
-| **Forks** | 1404 |
+| **Stars** | 31412 |
+| **Forks** | 1407 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

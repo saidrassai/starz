@@ -7,8 +7,8 @@ PDF Parser for AI-ready data. Open-source.
 | Field | Value |
 |-------|-------|
 | **Language** | Java |
-| **Stars** | 30744 |
-| **Forks** | 2934 |
+| **Stars** | 30752 |
+| **Forks** | 2933 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

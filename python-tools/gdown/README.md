@@ -7,8 +7,8 @@ Google Drive public file downloader when curl/wget fails.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5537 |
-| **Forks** | 432 |
+| **Stars** | 5535 |
+| **Forks** | 435 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Local code intelligence for developers and AI agents. Connect code, docs and inf
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 50242 |
-| **Forks** | 4177 |
+| **Stars** | 50280 |
+| **Forks** | 4181 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

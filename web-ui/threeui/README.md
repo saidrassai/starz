@@ -7,8 +7,8 @@ Open-source ThreeUI Community catalog with live interactive components and compl
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 7867 |
-| **Forks** | 732 |
+| **Stars** | 7876 |
+| **Forks** | 733 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 5440 |
+| **Stars** | 5444 |
 | **Forks** | 798 |
 | **License** | The Unlicense |
 
