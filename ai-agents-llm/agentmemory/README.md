@@ -7,13 +7,13 @@
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31060 |
-| **Forks** | 2783 |
+| **Stars** | 31067 |
+| **Forks** | 2787 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-agentmemory, agents, ai, claude, claudecode, codex, copilot, cursor, dsh-plugin, genai, harness, hermes, memory, omp, openclaw, opencode, orca-plugin, pi
+agentmemory, agents, ai, claude, claudecode, codex, copilot, cursor, dsh-plugin, genai, harness, hermes, memory, omp, openclaw, opencode, orca-plugin, pi, rex-plugin
 
 ## 🔗 Links
 

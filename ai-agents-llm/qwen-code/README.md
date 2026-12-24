@@ -7,7 +7,7 @@ Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31535 |
+| **Stars** | 31546 |
 | **Forks** | 3656 |
 | **License** | Apache License 2.0 |
 

@@ -7,8 +7,8 @@ Modeling, training, eval, and inference code for OLMo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 6787 |
-| **Forks** | 825 |
+| **Stars** | 6790 |
+| **Forks** | 826 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

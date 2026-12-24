@@ -7,8 +7,8 @@ The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 29680 |
-| **Forks** | 5184 |
+| **Stars** | 29696 |
+| **Forks** | 5185 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

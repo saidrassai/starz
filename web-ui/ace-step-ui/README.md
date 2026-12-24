@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 5375 |
+| **Stars** | 5380 |
 | **Forks** | 822 |
 | **License** | Not specified |
 

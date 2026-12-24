@@ -7,8 +7,8 @@ Scalable toolkit for efficient model reinforcement
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2209 |
-| **Forks** | 703 |
+| **Stars** | 2210 |
+| **Forks** | 708 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ Fully open reproduction of DeepSeek-R1
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 26502 |
-| **Forks** | 2448 |
+| **Forks** | 2446 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

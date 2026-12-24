@@ -7,7 +7,7 @@ Symphony turns project work into isolated, autonomous implementation runs, allow
 | Field | Value |
 |-------|-------|
 | **Language** | Elixir |
-| **Stars** | 28585 |
+| **Stars** | 28604 |
 | **Forks** | 2936 |
 | **License** | Apache License 2.0 |
 

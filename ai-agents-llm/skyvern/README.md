@@ -7,8 +7,8 @@ Automate browser based workflows with AI
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 23740 |
-| **Forks** | 2287 |
+| **Stars** | 23745 |
+| **Forks** | 2289 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

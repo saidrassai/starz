@@ -10,9 +10,9 @@
 
 | # | Category | Count |
 |---|----------|-------|
-| 1 | 🤖 AI AGENTS & LLM | 369 |
+| 1 | 🤖 AI AGENTS & LLM | 370 |
 | 2 | 🧠 RAG & KNOWLEDGE BASE | 108 |
-| 3 | 🐍 PYTHON TOOLS & DATA | 188 |
+| 3 | 🐍 PYTHON TOOLS & DATA | 187 |
 | 4 | 🌐 WEB & UI | 53 |
 | 5 | ⚙️  DEV INFRA & TOOLING | 48 |
 | 6 | 🔧 RUST & SYSTEMS | 13 |

@@ -1,14 +1,14 @@
 # ⭐ stencil-hq/roboomp
 
-Self-hosted AI agent for GitHub and Forgejo issue triage, bug fixes, pull request review, and releases.
+⌥ GitHub bot with the maintainer wired in. Built by Stencil Labs.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 18 |
-| **Forks** | 2 |
+| **Stars** | 20 |
+| **Forks** | 3 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

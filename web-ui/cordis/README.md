@@ -7,8 +7,8 @@ Meta-Framework of Spatiotemporal Composability
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 10312 |
-| **Forks** | 669 |
+| **Stars** | 10319 |
+| **Forks** | 672 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

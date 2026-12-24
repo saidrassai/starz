@@ -7,8 +7,8 @@ Air-gapped, private AI for confidential documents. Open-source NotebookLM altern
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17556 |
-| **Forks** | 1745 |
+| **Stars** | 17564 |
+| **Forks** | 1746 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

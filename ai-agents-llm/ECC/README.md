@@ -7,8 +7,8 @@ The agent harness performance optimization system. Skills, instincts, memory, se
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 326869 |
-| **Forks** | 47707 |
+| **Stars** | 327481 |
+| **Forks** | 47778 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

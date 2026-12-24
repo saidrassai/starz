@@ -7,8 +7,8 @@ AIDE: an LLM agent for machine learning engineering - the research Weco grew out
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1668 |
-| **Forks** | 242 |
+| **Stars** | 1670 |
+| **Forks** | 241 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

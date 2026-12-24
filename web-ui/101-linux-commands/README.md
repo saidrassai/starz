@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | HTML |
 | **Stars** | 1235 |
-| **Forks** | 155 |
+| **Forks** | 156 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

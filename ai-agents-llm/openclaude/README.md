@@ -1,14 +1,14 @@
 # ⭐ Twigpine/openclaude
 
-runs anywhere. uses anything
+Open terminal for any LLM
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 34871 |
-| **Forks** | 9133 |
+| **Stars** | 34882 |
+| **Forks** | 9131 |
 | **License** | Other |
 
 ## 🏷️ Topics

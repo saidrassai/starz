@@ -7,7 +7,7 @@ Android real-time display control software
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 33389 |
+| **Stars** | 33399 |
 | **Forks** | 3951 |
 | **License** | Apache License 2.0 |
 

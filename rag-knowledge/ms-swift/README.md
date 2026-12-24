@@ -1,19 +1,19 @@
 # ⭐ modelscope/ms-swift
 
-Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).
+ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang — from a single GPU to multi-node clusters.(AAAI 2025).
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 16354 |
-| **Forks** | 1897 |
+| **Stars** | 16360 |
+| **Forks** | 1899 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-deepseek, embedding, glm, grpo, jev, kimi, liger, llm, lora, megatron, moe, multimodal, peft, qwen, qwen3, qwen3-omni, qwen3-vl, reranker, sft
+auto-research, deepseek, embedding, glm, grpo, jev, llm, lora, megatron, moe, multimodal, muse-glimmer, opd, peft, qwen, reranker, sft, tinker
 
 ## 🔗 Links
 

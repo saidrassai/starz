@@ -7,8 +7,8 @@ Design physical products with AI
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 29256 |
-| **Forks** | 2810 |
+| **Stars** | 29293 |
+| **Forks** | 2812 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

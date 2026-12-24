@@ -1,14 +1,14 @@
 # ⭐ codewhale-hq/Codewhale
 
-Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 41312 |
-| **Forks** | 3605 |
+| **Stars** | 41314 |
+| **Forks** | 3609 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

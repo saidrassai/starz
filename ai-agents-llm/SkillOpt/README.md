@@ -7,7 +7,7 @@ SkillOpt is a text-space optimizer that trains reusable natural-language skills 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 20242 |
+| **Stars** | 20267 |
 | **Forks** | 1913 |
 | **License** | MIT License |
 

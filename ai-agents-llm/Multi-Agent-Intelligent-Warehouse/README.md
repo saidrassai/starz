@@ -7,7 +7,7 @@ An open blueprint for intelligent warehouse operations, combining agentic AI, go
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 145 |
+| **Stars** | 147 |
 | **Forks** | 62 |
 | **License** | Apache License 2.0 |
 

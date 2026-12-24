@@ -7,8 +7,8 @@ Turn any PDF or image document into structured data for your AI. A powerful, lig
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 94847 |
-| **Forks** | 11846 |
+| **Stars** | 94891 |
+| **Forks** | 11848 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ HRM-Text is a 1B text generation model based on the HRM architecture, strengthen
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2474 |
-| **Forks** | 227 |
+| **Stars** | 2478 |
+| **Forks** | 228 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

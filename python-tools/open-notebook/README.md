@@ -7,8 +7,8 @@ An Open Source implementation of Notebook LM with more flexibility and features
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 43111 |
-| **Forks** | 4971 |
+| **Stars** | 43161 |
+| **Forks** | 4980 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

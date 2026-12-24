@@ -7,7 +7,7 @@ OCR model that handles complex tables, forms, handwriting with full layout.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12900 |
+| **Stars** | 12902 |
 | **Forks** | 1276 |
 | **License** | Apache License 2.0 |
 

@@ -7,8 +7,8 @@ SkyRL: A Modular Full-stack RL Library for LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2635 |
-| **Forks** | 539 |
+| **Stars** | 2636 |
+| **Forks** | 542 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

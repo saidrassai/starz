@@ -7,8 +7,8 @@ Python interactive dashboards for learning data science
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 2585 |
-| **Forks** | 468 |
+| **Stars** | 2584 |
+| **Forks** | 467 |
 | **License** | Creative Commons Attribution Share Alike 4.0 International |
 
 ## 🏷️ Topics

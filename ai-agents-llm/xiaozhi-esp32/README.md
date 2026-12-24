@@ -7,8 +7,8 @@ An MCP-based chatbot | 一个基于MCP的聊天机器人
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 34949 |
-| **Forks** | 8574 |
+| **Stars** | 34986 |
+| **Forks** | 8589 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

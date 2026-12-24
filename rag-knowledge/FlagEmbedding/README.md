@@ -7,8 +7,8 @@ Retrieval and Retrieval-augmented LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12436 |
-| **Forks** | 976 |
+| **Stars** | 12437 |
+| **Forks** | 977 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

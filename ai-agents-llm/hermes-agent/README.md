@@ -7,7 +7,7 @@ The agent that grows with you
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 11 |
+| **Stars** | 12 |
 | **Forks** | 4 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ OpenWiki is a CLI that writes and maintains agent documentation for your codebas
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 18442 |
-| **Forks** | 1359 |
+| **Stars** | 18455 |
+| **Forks** | 1360 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
