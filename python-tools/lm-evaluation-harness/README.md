@@ -7,8 +7,8 @@ A framework for few-shot evaluation of language models.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14733 |
-| **Forks** | 3989 |
+| **Stars** | 14744 |
+| **Forks** | 4003 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

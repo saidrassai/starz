@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 1636 |
-| **Forks** | 379 |
+| **Forks** | 380 |
 | **License** | Other |
 
 ## 🏷️ Topics

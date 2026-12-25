@@ -7,13 +7,13 @@ The #1 agentic social search engine. AI agent skill that researches any topic ac
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 87094 |
-| **Forks** | 7755 |
+| **Stars** | 87358 |
+| **Forks** | 7769 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agent-skills, ai-agents, artificial-intelligence, automation, claude-code, claude-code-plugin, claude-code-skills, claude-skills, codex, cursor, instagram, llms, mcp-server, openclaw, osint, python3, reddit, tiktok, twitter, youtube
+agent-skills, ai-agent, artificial-intelligence, automation, claude-code-plugin, claude-code-skills, claude-skills, codex, cursor, dsh-plugin, instagram, llms, mcp-server, openclaw, osint, python3, reddit, tiktok, twitter, youtube
 
 ## 🔗 Links
 

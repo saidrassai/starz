@@ -7,8 +7,8 @@ ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 16360 |
-| **Forks** | 1899 |
+| **Stars** | 16366 |
+| **Forks** | 1900 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

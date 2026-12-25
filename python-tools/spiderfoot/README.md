@@ -7,8 +7,8 @@ SpiderFoot automates OSINT for threat intelligence and mapping your attack surfa
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 25754 |
-| **Forks** | 4298 |
+| **Stars** | 25779 |
+| **Forks** | 4304 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

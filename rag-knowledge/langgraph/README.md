@@ -7,8 +7,8 @@ Build resilient agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 46713 |
-| **Forks** | 8155 |
+| **Stars** | 46753 |
+| **Forks** | 8157 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

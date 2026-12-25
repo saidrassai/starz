@@ -7,7 +7,7 @@ TabFM (Tabular Foundation Model) is a pretrained tabular foundation model develo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2887 |
+| **Stars** | 2888 |
 | **Forks** | 294 |
 | **License** | Apache License 2.0 |
 

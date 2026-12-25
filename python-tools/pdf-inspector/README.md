@@ -7,8 +7,8 @@ Fast Rust library for PDF inspection, classification, and text extraction. Intel
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 20466 |
-| **Forks** | 1431 |
+| **Stars** | 20481 |
+| **Forks** | 1436 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

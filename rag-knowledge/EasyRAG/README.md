@@ -1,4 +1,4 @@
-# ⭐ BUAADreamer/EasyRAG
+# ⭐ SpeedAI-Lab/EasyRAG
 
 Easy-to-Use RAG Framework; CCF AIOps International Challenge 2024 Top3 Solution; CCF AIOps 国际挑战赛 2024 季军方案
 
@@ -7,7 +7,7 @@ Easy-to-Use RAG Framework; CCF AIOps International Challenge 2024 Top3 Solution;
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 644 |
+| **Stars** | 645 |
 | **Forks** | 79 |
 | **License** | MIT License |
 
@@ -17,7 +17,7 @@ aiops, bge, bm25, ccf, glm4, gte, hyde, llm, minicpm, network-operations, qa, ra
 
 ## 🔗 Links
 
-- 🌐 [View on GitHub](https://github.com/BUAADreamer/EasyRAG)
+- 🌐 [View on GitHub](https://github.com/SpeedAI-Lab/EasyRAG)
 
 ---
 *Added via [starz](https://github.com/saidrassai/starz) · [@saidrassai](https://github.com/saidrassai)*

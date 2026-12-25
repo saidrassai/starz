@@ -7,7 +7,7 @@ The fastest, cheapest, most efficient open-source agent harness. Run more than 5
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 43302 |
+| **Stars** | 43314 |
 | **Forks** | 4251 |
 | **License** | GNU General Public License v3.0 |
 

@@ -7,8 +7,8 @@ The simplest, fastest repository for training/finetuning medium-sized GPTs.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 65870 |
-| **Forks** | 11304 |
+| **Stars** | 65889 |
+| **Forks** | 11307 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

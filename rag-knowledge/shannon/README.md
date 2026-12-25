@@ -7,8 +7,8 @@ Shannon is an AI pentester for web applications and APIs. It analyzes your sourc
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 55154 |
-| **Forks** | 6493 |
+| **Stars** | 55201 |
+| **Forks** | 6502 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

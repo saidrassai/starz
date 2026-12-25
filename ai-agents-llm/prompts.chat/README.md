@@ -7,8 +7,8 @@ f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the co
 | Field | Value |
 |-------|-------|
 | **Language** | MDX |
-| **Stars** | 180707 |
-| **Forks** | 22905 |
+| **Stars** | 181104 |
+| **Forks** | 22928 |
 | **License** | Other |
 
 ## 🏷️ Topics

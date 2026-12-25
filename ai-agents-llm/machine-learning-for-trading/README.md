@@ -7,8 +7,8 @@ Code for Machine Learning for Trading, 3rd edition — from data sourcing to liv
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 22689 |
-| **Forks** | 5912 |
+| **Stars** | 22709 |
+| **Forks** | 5913 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

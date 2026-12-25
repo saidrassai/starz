@@ -7,7 +7,7 @@ An implementation of PPO in Pytorch
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 134 |
+| **Stars** | 133 |
 | **Forks** | 12 |
 | **License** | MIT License |
 

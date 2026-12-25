@@ -1,19 +1,19 @@
 # ⭐ wshobson/agents
 
-Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 44072 |
-| **Forks** | 4656 |
+| **Stars** | 44093 |
+| **Forks** | 4657 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agent-skills, agentic-ai, ai-agents, anthropic, antigravity, claude, claude-code, claude-code-marketplace, claude-code-plugin, claude-skills, codex, coding-agents, cursor, cursor-rules, github-copilot, mcp, multi-agent, opencode, pi-coding-agent, subagents
+agent-skills, agentic-ai, ai-agents, ai-tools, antigravity, claude, claude-code, claude-code-plugin, claude-code-skills, claude-skills, code-review, codex, codex-skills, coding-agents, cursor, developer-tools, github-copilot, multi-agent, opencode, subagents
 
 ## 🔗 Links
 

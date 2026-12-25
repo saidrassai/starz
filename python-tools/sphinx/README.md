@@ -8,7 +8,7 @@ The Sphinx documentation generator
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 8133 |
-| **Forks** | 2726 |
+| **Forks** | 2729 |
 | **License** | Other |
 
 ## 🏷️ Topics

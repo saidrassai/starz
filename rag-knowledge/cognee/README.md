@@ -1,14 +1,14 @@
 # ⭐ topoteretes/cognee
 
-Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
+Cognee: AI Memory for Agents
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34153 |
-| **Forks** | 3642 |
+| **Stars** | 34164 |
+| **Forks** | 3645 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
