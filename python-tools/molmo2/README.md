@@ -7,7 +7,7 @@ Code for the Molmo2 Vision-Language Model
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 779 |
+| **Stars** | 780 |
 | **Forks** | 54 |
 | **License** | Apache License 2.0 |
 

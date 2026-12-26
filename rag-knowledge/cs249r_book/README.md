@@ -7,8 +7,8 @@ Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vol
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 30609 |
-| **Forks** | 3704 |
+| **Stars** | 30613 |
+| **Forks** | 3703 |
 | **License** | Other |
 
 ## 🏷️ Topics

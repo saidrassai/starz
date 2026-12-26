@@ -7,8 +7,8 @@ Go ahead and axolotl questions
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12823 |
-| **Forks** | 1509 |
+| **Stars** | 12826 |
+| **Forks** | 1510 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

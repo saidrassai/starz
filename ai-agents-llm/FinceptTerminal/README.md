@@ -7,8 +7,8 @@ FinceptTerminal is a modern finance application offering advanced market analyti
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 35072 |
-| **Forks** | 5007 |
+| **Stars** | 35089 |
+| **Forks** | 5009 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

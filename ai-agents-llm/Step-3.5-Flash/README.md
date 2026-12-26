@@ -8,7 +8,7 @@ Fast, Sharp & Reliable Agentic Intelligence
 |-------|-------|
 | **Language** | C++ |
 | **Stars** | 2085 |
-| **Forks** | 89 |
+| **Forks** | 90 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

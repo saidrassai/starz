@@ -7,8 +7,8 @@ AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding age
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 7316 |
-| **Forks** | 1281 |
+| **Stars** | 7435 |
+| **Forks** | 1297 |
 | **License** | MIT No Attribution |
 
 ## 🏷️ Topics

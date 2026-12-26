@@ -7,13 +7,13 @@ Build Agentic workflows, RAG pipelines, with rich AI model and tool support on o
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 163671 |
-| **Forks** | 25969 |
+| **Stars** | 163714 |
+| **Forks** | 25984 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-agent, agentic-ai, agentic-framework, agentic-workflow, ai, automation, claude, deepseek, genai, gpt, llm, low-code, mcp, nextjs, no-code, openai, python, skills, workflow
+agent, agentic-ai, agentic-framework, agentic-workflow, ai, automation, claude, deepseek, genai, gpt, llm, low-code, mcp, no-code, openai, python, skills, workflow
 
 ## 🔗 Links
 

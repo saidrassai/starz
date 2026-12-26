@@ -7,8 +7,8 @@ An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10239 |
-| **Forks** | 1096 |
+| **Stars** | 10244 |
+| **Forks** | 1097 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

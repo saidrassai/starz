@@ -7,8 +7,8 @@ Truly independent web browser
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 72752 |
-| **Forks** | 3512 |
+| **Stars** | 72796 |
+| **Forks** | 3515 |
 | **License** | BSD 2-Clause "Simplified" License |
 
 ## 🏷️ Topics

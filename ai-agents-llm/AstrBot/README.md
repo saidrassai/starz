@@ -1,14 +1,14 @@
 # ⭐ AstrBotDevs/AstrBot
 
-在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
+在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 48795 |
-| **Forks** | 3873 |
+| **Stars** | 48829 |
+| **Forks** | 3881 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

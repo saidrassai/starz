@@ -1,14 +1,14 @@
 # ⭐ browser-use/browser-use
 
-Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+Stealth browser infrastructure for AI agents.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 124284 |
-| **Forks** | 13952 |
+| **Stars** | 124358 |
+| **Forks** | 13965 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

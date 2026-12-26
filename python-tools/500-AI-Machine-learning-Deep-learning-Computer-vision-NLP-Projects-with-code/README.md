@@ -7,7 +7,7 @@
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 38190 |
+| **Stars** | 38194 |
 | **Forks** | 7567 |
 | **License** | Not specified |
 

@@ -7,8 +7,8 @@ An open-source long-horizon SuperAgent harness that researches, codes, and creat
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 86764 |
-| **Forks** | 12377 |
+| **Stars** | 86789 |
+| **Forks** | 12386 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

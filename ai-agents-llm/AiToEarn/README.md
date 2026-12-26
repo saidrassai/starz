@@ -7,8 +7,8 @@ Let's use AI to Earn!
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31056 |
-| **Forks** | 5333 |
+| **Stars** | 31115 |
+| **Forks** | 5347 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

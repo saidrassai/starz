@@ -7,7 +7,7 @@ Superfast AI decision making and intelligent processing of multi-modal data.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4101 |
+| **Stars** | 4107 |
 | **Forks** | 413 |
 | **License** | MIT License |
 

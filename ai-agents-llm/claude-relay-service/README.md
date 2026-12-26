@@ -7,7 +7,7 @@ CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI�
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 12889 |
+| **Stars** | 12891 |
 | **Forks** | 1890 |
 | **License** | MIT License |
 

@@ -7,7 +7,7 @@ Review automated kernel generation in the era of LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 336 |
+| **Stars** | 337 |
 | **Forks** | 27 |
 | **License** | Apache License 2.0 |
 

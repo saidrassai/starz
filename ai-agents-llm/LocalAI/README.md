@@ -7,8 +7,8 @@ LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 51124 |
-| **Forks** | 4738 |
+| **Stars** | 51147 |
+| **Forks** | 4742 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

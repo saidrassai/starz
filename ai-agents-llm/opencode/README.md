@@ -7,8 +7,8 @@ The open source coding agent.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 236004 |
-| **Forks** | 32603 |
+| **Stars** | 236337 |
+| **Forks** | 32692 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

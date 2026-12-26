@@ -7,8 +7,8 @@ Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode a
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 35016 |
-| **Forks** | 3681 |
+| **Stars** | 35028 |
+| **Forks** | 3680 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

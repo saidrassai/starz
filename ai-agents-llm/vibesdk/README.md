@@ -7,8 +7,8 @@ An open-source vibe coding platform that helps you build your own vibe-coding pl
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 5517 |
-| **Forks** | 1279 |
+| **Stars** | 5519 |
+| **Forks** | 1280 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

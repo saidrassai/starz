@@ -7,8 +7,8 @@ Cognee: AI Memory for Agents
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34164 |
-| **Forks** | 3645 |
+| **Stars** | 34179 |
+| **Forks** | 3650 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

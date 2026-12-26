@@ -7,8 +7,8 @@ A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Kar
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 243033 |
-| **Forks** | 24189 |
+| **Stars** | 243185 |
+| **Forks** | 24209 |
 | **License** | Not specified |
 
 ## 🏷️ Topics
