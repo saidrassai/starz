@@ -7,8 +7,8 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 28725 |
-| **Forks** | 3105 |
+| **Stars** | 28746 |
+| **Forks** | 3109 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

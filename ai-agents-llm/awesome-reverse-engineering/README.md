@@ -7,13 +7,13 @@ Curated reverse-engineering tools and learning resources for binaries, apps, fir
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2700 |
-| **Forks** | 579 |
+| **Stars** | 2707 |
+| **Forks** | 580 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics
 
-agent-skills, ai-agents, awesome, awesome-list, binary-analysis, ctf, cybersecurity, debugging, decompiler, disassembler, dynamic-analysis, frida, ghidra, malware-analysis, mcp, rea, reverse-engineering, security, security-tools, static-analysis
+agent-skills, ai-agents, awesome, awesome-list, binary-analysis, blood, ctf, cybersecurity, debugging, decompiler, disassembler, dynamic-analysis, frida, ghidra, malware-analysis, mcp, rea, reverse-engineering, security, static-analysis
 
 ## 🔗 Links
 

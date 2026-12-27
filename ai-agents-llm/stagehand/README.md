@@ -7,8 +7,8 @@ The SDK to extract data and interact with any site on the web. Get started with 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 26422 |
-| **Forks** | 1895 |
+| **Stars** | 26421 |
+| **Forks** | 1899 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ AI coding jargon, explained in plain English.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 6032 |
-| **Forks** | 690 |
+| **Stars** | 6039 |
+| **Forks** | 692 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

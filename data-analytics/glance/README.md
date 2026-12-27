@@ -7,8 +7,8 @@ A self-hosted dashboard that puts all your feeds in one place
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 38810 |
-| **Forks** | 1585 |
+| **Stars** | 38819 |
+| **Forks** | 1589 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

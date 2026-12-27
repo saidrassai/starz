@@ -8,7 +8,7 @@ Chat Demo
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 5873 |
-| **Forks** | 1461 |
+| **Forks** | 1464 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Static Type Checker for Python
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 15794 |
-| **Forks** | 1872 |
+| **Stars** | 15793 |
+| **Forks** | 1873 |
 | **License** | Other |
 
 ## 🏷️ Topics

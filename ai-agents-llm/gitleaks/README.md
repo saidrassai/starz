@@ -7,8 +7,8 @@ Find secrets with Gitleaks 🔑
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 32139 |
-| **Forks** | 2515 |
+| **Stars** | 32169 |
+| **Forks** | 2519 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -13,7 +13,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 1 | [0xNyk/awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) | — | Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for N |
 | 2 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
 | 3 | [666ghj/BettaFish](https://github.com/666ghj/BettaFish) | Python | 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。 |
-| 4 | [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | C++ | An MCP-based chatbot \| 一个基于MCP的聊天机器人 |
+| 4 | [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | C++ | XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP |
 | 5 | [aaif-goose/goose](https://github.com/aaif-goose/goose) | Rust | an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and  |
 | 6 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | JavaScript | Production-grade engineering skills for AI coding agents. |
 | 7 | [adithya-s-k/AI-Engineering.academy](https://github.com/adithya-s-k/AI-Engineering.academy) | Jupyter Notebook | Mastering Applied AI, One Concept at a Time  |
@@ -44,7 +44,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 32 | [AoqunJin/Awesome-VLA-Post-Training](https://github.com/AoqunJin/Awesome-VLA-Post-Training) | — | A collection of vision-language-action model post-training methods. |
 | 33 | [areal-project/AReaL](https://github.com/areal-project/AReaL) | Python | The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible. |
 | 34 | [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix) | Python | AI Observability & Evaluation |
-| 35 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | Python | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular |
+| 35 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | JavaScript | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular |
 | 36 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | 在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agen |
 | 37 | [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | Python | Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the d |
 | 38 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | TypeScript | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
@@ -320,7 +320,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 308 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | Python | SGLang is a high-performance serving framework for large language models and multimodal models. |
 | 309 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Python | Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1 |
 | 310 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an |
-| 311 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c |
+| 311 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c |
 | 312 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | TypeScript | Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI |
 | 313 | [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL) | Python | SkyRL: A Modular Full-stack RL Library for LLMs |
 | 314 | [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | Python | Automate browser based workflows with AI |

@@ -7,7 +7,7 @@ PyTorch-native post-training at scale
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 709 |
+| **Stars** | 710 |
 | **Forks** | 108 |
 | **License** | BSD 3-Clause "New" or "Revised" License |
 

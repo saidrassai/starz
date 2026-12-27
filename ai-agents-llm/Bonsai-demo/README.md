@@ -7,7 +7,7 @@ Bonsai Demo
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3837 |
+| **Stars** | 3839 |
 | **Forks** | 455 |
 | **License** | Apache License 2.0 |
 

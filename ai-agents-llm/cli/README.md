@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 32933 |
-| **Forks** | 2065 |
+| **Stars** | 32939 |
+| **Forks** | 2068 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

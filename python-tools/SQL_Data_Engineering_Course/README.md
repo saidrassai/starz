@@ -7,7 +7,7 @@ My 'SQL for Data Engineering' course on YouTube!
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 131 |
+| **Stars** | 132 |
 | **Forks** | 50 |
 | **License** | Not specified |
 

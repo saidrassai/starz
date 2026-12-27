@@ -7,7 +7,7 @@ Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17330 |
+| **Stars** | 17345 |
 | **Forks** | 1686 |
 | **License** | MIT License |
 

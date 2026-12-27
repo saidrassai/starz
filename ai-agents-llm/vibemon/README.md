@@ -7,7 +7,7 @@ Self-hosted E2B-compatible sandboxes on KVM and HVF microVMs: the official E2B S
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 173 |
+| **Stars** | 174 |
 | **Forks** | 19 |
 | **License** | MIT License |
 

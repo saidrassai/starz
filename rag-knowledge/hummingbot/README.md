@@ -7,8 +7,8 @@ Open source software that helps you create and deploy high-frequency crypto trad
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 21887 |
-| **Forks** | 5240 |
+| **Stars** | 21901 |
+| **Forks** | 5243 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

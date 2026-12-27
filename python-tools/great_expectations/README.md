@@ -7,8 +7,8 @@ Always know what to expect from your data.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12012 |
-| **Forks** | 1903 |
+| **Stars** | 12010 |
+| **Forks** | 1904 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

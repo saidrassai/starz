@@ -7,8 +7,8 @@ An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that 
 | Field | Value |
 |-------|-------|
 | **Language** | PHP |
-| **Stars** | 68675 |
-| **Forks** | 6334 |
+| **Stars** | 68707 |
+| **Forks** | 6343 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

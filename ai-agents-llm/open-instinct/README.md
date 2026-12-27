@@ -7,7 +7,7 @@ Open Instinct: an open-source Instinct. A personal agent you text on iMessage, w
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 560 |
+| **Stars** | 561 |
 | **Forks** | 123 |
 | **License** | MIT License |
 

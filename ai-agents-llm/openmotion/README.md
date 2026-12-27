@@ -7,8 +7,8 @@ The open-source Claude Motion & CapCut alternative. Turn a reference video into 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 20942 |
-| **Forks** | 2112 |
+| **Stars** | 21052 |
+| **Forks** | 2128 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

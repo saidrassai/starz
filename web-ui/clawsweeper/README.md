@@ -7,7 +7,7 @@ ClawSweeper scans all issues and PRs and suggest what we can close, and why. It 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 2020 |
+| **Stars** | 2021 |
 | **Forks** | 325 |
 | **License** | MIT License |
 

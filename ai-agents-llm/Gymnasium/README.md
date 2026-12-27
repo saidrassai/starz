@@ -7,13 +7,13 @@ A standard API for single-agent reinforcement learning environments, with popula
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12952 |
-| **Forks** | 1587 |
+| **Stars** | 12953 |
+| **Forks** | 1594 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-api, gym, reinforcement-learning
+api, box2d, classic-control, farama-foundation, gym, gymnasium, mujoco, openai-gym, python, reinforcement-learning, reinforcement-learning-environments
 
 ## 🔗 Links
 

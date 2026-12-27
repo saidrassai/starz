@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 81526 |
-| **Forks** | 7219 |
+| **Stars** | 81727 |
+| **Forks** | 7246 |
 | **License** | Other |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 30656 |
-| **Forks** | 2822 |
+| **Stars** | 30766 |
+| **Forks** | 2836 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

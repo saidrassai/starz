@@ -7,8 +7,8 @@ Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar
 | Field | Value |
 |-------|-------|
 | **Language** | Assembly |
-| **Stars** | 77725 |
-| **Forks** | 8363 |
+| **Stars** | 77740 |
+| **Forks** | 8362 |
 | **License** | Other |
 
 ## 🏷️ Topics

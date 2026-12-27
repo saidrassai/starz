@@ -7,7 +7,7 @@ Offensive Security Dataset Generator — MCP server for generating high-quality 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 112 |
+| **Stars** | 113 |
 | **Forks** | 35 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ Get the main content of any page as Markdown.
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 10586 |
-| **Forks** | 530 |
+| **Stars** | 10597 |
+| **Forks** | 531 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

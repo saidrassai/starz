@@ -8,12 +8,12 @@ A standard API for multi-agent reinforcement learning environments, with popular
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 3574 |
-| **Forks** | 584 |
+| **Forks** | 588 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-api, gymnasium, multi-agent-reinforcement-learning, multiagent-reinforcement-learning, reinforcement-learning
+api, farama-foundation, gymnasium, marl, multi-agent-environments, multi-agent-reinforcement-learning, multi-agent-systems, pettingzoo, python, reinforcement-learning
 
 ## 🔗 Links
 

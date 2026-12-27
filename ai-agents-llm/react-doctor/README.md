@@ -7,7 +7,7 @@ Your agent writes bad React. This catches it
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 15366 |
+| **Stars** | 15377 |
 | **Forks** | 511 |
 | **License** | Other |
 

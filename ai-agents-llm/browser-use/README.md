@@ -7,8 +7,8 @@ Stealth browser infrastructure for AI agents.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 124358 |
-| **Forks** | 13965 |
+| **Stars** | 124434 |
+| **Forks** | 13988 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

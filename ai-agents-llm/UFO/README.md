@@ -7,7 +7,7 @@ UFO³: Weaving the Digital Agent Galaxy
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 10260 |
+| **Stars** | 10261 |
 | **Forks** | 1110 |
 | **License** | MIT License |
 

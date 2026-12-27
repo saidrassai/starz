@@ -7,8 +7,8 @@ Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 33859 |
-| **Forks** | 3680 |
+| **Stars** | 33877 |
+| **Forks** | 3681 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
