@@ -7,7 +7,7 @@ DFlash: Block Diffusion for Flash Speculative Decoding
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 6339 |
+| **Stars** | 6343 |
 | **Forks** | 454 |
 | **License** | MIT License |
 

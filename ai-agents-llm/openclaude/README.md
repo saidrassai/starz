@@ -7,8 +7,8 @@ Open terminal for any LLM
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 34885 |
-| **Forks** | 9133 |
+| **Stars** | 34893 |
+| **Forks** | 9134 |
 | **License** | Other |
 
 ## 🏷️ Topics

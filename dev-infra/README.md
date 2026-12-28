@@ -2,7 +2,7 @@
 
 CLI tools, GitHub Actions, Docker, Kubernetes, shell scripts, developer infrastructure.
 
-**Total: 48 repos**
+**Total: 50 repos**
 
 ---
 
@@ -12,52 +12,54 @@ CLI tools, GitHub Actions, Docker, Kubernetes, shell scripts, developer infrastr
 |---|-----------|----------|-------------|
 | 1 | [0xSojalSec/answergit](https://github.com/0xSojalSec/answergit) | — | AnswerGit is a platform that allows you to analyze Git repositories and ask AI questions about the c |
 | 2 | [abdellatif-temsamani/abdellatif-temsamani](https://github.com/abdellatif-temsamani/abdellatif-temsamani) | — | abdellatif-temsamani |
-| 3 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | Java | Open-source, ad-free Android multimedia recorder with background video recording, screen recording,  |
-| 4 | [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | C++ | Android real-time display control software |
-| 5 | [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | Zig | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin. |
-| 6 | [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) | Assembly | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. |
-| 7 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown | Master programming by recreating your favorite technologies from scratch. |
-| 8 | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | Go | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for  |
-| 9 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | Cuda | DeepEP: an efficient expert-parallel communication library |
-| 10 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | Ruby | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
-| 11 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | C | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
-| 12 | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) | Dart | — |
-| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | The world’s fastest framework for building websites. |
-| 14 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | — | A community collection of OpenClaw use cases for making life easier. |
-| 15 | [Hi-Folks/ibis-next](https://github.com/Hi-Folks/ibis-next) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF, EPUB and HTML |
-| 16 | [hiyouga/LLMs-From-Pretrain-To-Agents](https://github.com/hiyouga/LLMs-From-Pretrain-To-Agents) | TeX | — |
-| 17 | [huggingface/deep-rl-class](https://github.com/huggingface/deep-rl-class) | MDX | This repo contains the Hugging Face Deep Reinforcement Learning Course. |
-| 18 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | Go | Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software |
-| 19 | [ieshreya/sql-50-leetcode](https://github.com/ieshreya/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
-| 20 | [iuliaturc/gguf-docs](https://github.com/iuliaturc/gguf-docs) | — | Docs for GGUF quantization (unofficial) |
-| 21 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | C | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm |
-| 22 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Zig | Lightpanda: the headless browser designed for AI and automation |
-| 23 | [lil-lab/lm-class](https://github.com/lil-lab/lm-class) | NewLisp | Materials for a language modeling class, broadly construed  |
-| 24 | [localai-org/apex-quant](https://github.com/localai-org/apex-quant) | Shell |  Adaptive Precision for EXpert Models: MoE-aware mixed-precision quantization |
-| 25 | [maderix/ANE](https://github.com/maderix/ANE) | Objective-C | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
-| 26 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | MATLAB | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
-| 27 | [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | C | Open source SDK to build Muse gadgets |
-| 28 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on  |
-| 29 | [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework) | — | 🤖 Places where you can learn robotics (and stuff like that) online 🤖 |
-| 30 | [mnielsen/neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) | — | Code samples for my book "Neural Networks and Deep Learning" |
-| 31 | [mouadhamri/invoice_dataset](https://github.com/mouadhamri/invoice_dataset) | — | — |
-| 32 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Ghidra is a software reverse engineering (SRE) framework |
-| 33 | [NVIDIA/cuda-samples](https://github.com/NVIDIA/cuda-samples) | C++ | Samples for CUDA Developers which demonstrates features in CUDA Toolkit |
-| 34 | [omacom/omarchy](https://github.com/omacom/omarchy) | Shell | Beautiful, Modern & Opinionated Linux |
-| 35 | [openrocket/openrocket](https://github.com/openrocket/openrocket) | Java | Model-rocketry aerodynamics and trajectory simulation software |
-| 36 | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | C# | PowerShell for every system! |
-| 37 | [saidrassai/marin](https://github.com/saidrassai/marin) | — | Open-source framework for the research and development of foundation models. |
-| 38 | [saidrassai/saidrassai.github.io](https://github.com/saidrassai/saidrassai.github.io) | CSS | — |
-| 39 | [saidrassai/sql-50-leetcode](https://github.com/saidrassai/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
-| 40 | [sepinf-inc/IPED](https://github.com/sepinf-inc/IPED) | Java | IPED Digital Forensic Tool - open-source software used to process and analyze digital evidence seize |
-| 41 | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) | C++ | PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++ |
-| 42 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | — | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled  |
-| 43 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | Go | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity |
-| 44 | [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) | C++ | Telegram Desktop messaging app |
-| 45 | [themsaid/ibis](https://github.com/themsaid/ibis) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF. |
-| 46 | [thinkwee/AwesomeOPD](https://github.com/thinkwee/AwesomeOPD) | — | Awesome List for On-Policy Distillation |
-| 47 | [ThomasVrancken/info9023-mlops](https://github.com/ThomasVrancken/info9023-mlops) | — | Repo centralising material for the ULiege course INFO9023 "Machine Learning Systems Design (MLOps)". |
-| 48 | [torvalds/linux](https://github.com/torvalds/linux) | C | Linux kernel source tree |
+| 3 | [anomalyco/blood](https://github.com/anomalyco/blood) | C | A stupidly fast language for building anything. |
+| 4 | [anonfaded/FadCam](https://github.com/anonfaded/FadCam) | Java | Open-source, ad-free Android multimedia recorder with background video recording, screen recording,  |
+| 5 | [barry-ran/QtScrcpy](https://github.com/barry-ran/QtScrcpy) | C++ | Android real-time display control software |
+| 6 | [blackboardsh/electrobun](https://github.com/blackboardsh/electrobun) | Zig | Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin. |
+| 7 | [chrislgarry/Apollo-11](https://github.com/chrislgarry/Apollo-11) | Assembly | Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules. |
+| 8 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Markdown | Master programming by recreating your favorite technologies from scratch. |
+| 9 | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | Go | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for  |
+| 10 | [deepseek-ai/DeepEP](https://github.com/deepseek-ai/DeepEP) | Cuda | DeepEP: an efficient expert-parallel communication library |
+| 11 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | Ruby | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
+| 12 | [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | C | A maintained, feature-rich and performance oriented, neofetch like system information tool. |
+| 13 | [flutter/agent-plugins](https://github.com/flutter/agent-plugins) | Dart | — |
+| 14 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | The world’s fastest framework for building websites. |
+| 15 | [hesamsheikh/awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | — | A community collection of OpenClaw use cases for making life easier. |
+| 16 | [Hi-Folks/ibis-next](https://github.com/Hi-Folks/ibis-next) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF, EPUB and HTML |
+| 17 | [hiyouga/LLMs-From-Pretrain-To-Agents](https://github.com/hiyouga/LLMs-From-Pretrain-To-Agents) | TeX | — |
+| 18 | [huggingface/deep-rl-class](https://github.com/huggingface/deep-rl-class) | MDX | This repo contains the Hugging Face Deep Reinforcement Learning Course. |
+| 19 | [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria) | Go | Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software |
+| 20 | [ieshreya/sql-50-leetcode](https://github.com/ieshreya/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
+| 21 | [iuliaturc/gguf-docs](https://github.com/iuliaturc/gguf-docs) | — | Docs for GGUF quantization (unofficial) |
+| 22 | [JustVugg/colibri](https://github.com/JustVugg/colibri) | C | A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm |
+| 23 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | Zig | Lightpanda: the headless browser designed for AI and automation |
+| 24 | [lil-lab/lm-class](https://github.com/lil-lab/lm-class) | NewLisp | Materials for a language modeling class, broadly construed  |
+| 25 | [localai-org/apex-quant](https://github.com/localai-org/apex-quant) | Shell |  Adaptive Precision for EXpert Models: MoE-aware mixed-precision quantization |
+| 26 | [maderix/ANE](https://github.com/maderix/ANE) | Objective-C | Training neural networks on Apple Neural Engine via reverse-engineered private APIs |
+| 27 | [MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | MATLAB | This is the homepage of a new book entitled "Mathematical Foundations of Reinforcement Learning." |
+| 28 | [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | C | Open source SDK to build Muse gadgets |
+| 29 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on  |
+| 30 | [mithi/robotics-coursework](https://github.com/mithi/robotics-coursework) | — | 🤖 Places where you can learn robotics (and stuff like that) online 🤖 |
+| 31 | [mnielsen/neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) | — | Code samples for my book "Neural Networks and Deep Learning" |
+| 32 | [mouadhamri/invoice_dataset](https://github.com/mouadhamri/invoice_dataset) | — | — |
+| 33 | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Java | Ghidra is a software reverse engineering (SRE) framework |
+| 34 | [NVIDIA/cuda-samples](https://github.com/NVIDIA/cuda-samples) | C++ | Samples for CUDA Developers which demonstrates features in CUDA Toolkit |
+| 35 | [omacom/omarchy](https://github.com/omacom/omarchy) | Shell | Beautiful, Modern & Opinionated Linux |
+| 36 | [openrocket/openrocket](https://github.com/openrocket/openrocket) | Java | Model-rocketry aerodynamics and trajectory simulation software |
+| 37 | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | C# | PowerShell for every system! |
+| 38 | [saidrassai/marin](https://github.com/saidrassai/marin) | — | Open-source framework for the research and development of foundation models. |
+| 39 | [saidrassai/saidrassai.github.io](https://github.com/saidrassai/saidrassai.github.io) | CSS | — |
+| 40 | [saidrassai/sql-50-leetcode](https://github.com/saidrassai/sql-50-leetcode) | — | Solutions for SQL 50 Study Plan on LeetCode |
+| 41 | [sepinf-inc/IPED](https://github.com/sepinf-inc/IPED) | Java | IPED Digital Forensic Tool - open-source software used to process and analyze digital evidence seize |
+| 42 | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) | C++ | PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++ |
+| 43 | [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | — | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled  |
+| 44 | [sipeed/picoclaw](https://github.com/sipeed/picoclaw) | Go | Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity |
+| 45 | [telegramdesktop/tdesktop](https://github.com/telegramdesktop/tdesktop) | C++ | Telegram Desktop messaging app |
+| 46 | [temporalio/temporal](https://github.com/temporalio/temporal) | Go | Temporal service |
+| 47 | [themsaid/ibis](https://github.com/themsaid/ibis) | PHP | A PHP tool that helps you write eBooks in markdown and convert to PDF. |
+| 48 | [thinkwee/AwesomeOPD](https://github.com/thinkwee/AwesomeOPD) | — | Awesome List for On-Policy Distillation |
+| 49 | [ThomasVrancken/info9023-mlops](https://github.com/ThomasVrancken/info9023-mlops) | — | Repo centralising material for the ULiege course INFO9023 "Machine Learning Systems Design (MLOps)". |
+| 50 | [torvalds/linux](https://github.com/torvalds/linux) | C | Linux kernel source tree |
 
 ---
 *Auto-generated by [starz](https://github.com/saidrassai/starz)*

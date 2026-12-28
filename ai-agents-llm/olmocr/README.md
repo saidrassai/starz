@@ -7,8 +7,8 @@ Toolkit for linearizing PDFs for LLM datasets/training
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 19887 |
-| **Forks** | 1674 |
+| **Stars** | 19890 |
+| **Forks** | 1673 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

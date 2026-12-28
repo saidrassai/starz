@@ -7,8 +7,8 @@ Teach your agent to use Obsidian and open formats including Markdown, Bases, JSO
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 60004 |
-| **Forks** | 4161 |
+| **Stars** | 60078 |
+| **Forks** | 4165 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

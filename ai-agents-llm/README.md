@@ -104,7 +104,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 92 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | C | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: |
 | 93 | [FareedKhan-dev/train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | Python | A straightforward method for training your LLM, from downloading data to generating text. |
 | 94 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | Rust | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and  |
-| 95 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | Python | AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching job |
+| 95 | [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | TypeScript | AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You |
 | 96 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Python | A guide on how to use the Figma MCP server |
 | 97 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | C++ | FinceptTerminal is a modern finance application offering advanced market analytics, investment resea |
 | 98 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th |
@@ -320,7 +320,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 308 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | Python | SGLang is a high-performance serving framework for large language models and multimodal models. |
 | 309 | [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | Python | Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1 |
 | 310 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React an |
-| 311 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c |
+| 311 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local c |
 | 312 | [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui) | TypeScript | Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI |
 | 313 | [skyrl-project/SkyRL](https://github.com/skyrl-project/SkyRL) | Python | SkyRL: A Modular Full-stack RL Library for LLMs |
 | 314 | [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | Python | Automate browser based workflows with AI |

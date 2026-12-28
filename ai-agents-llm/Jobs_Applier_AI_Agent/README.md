@@ -1,19 +1,19 @@
 # ⭐ feder-cr/Jobs_Applier_AI_Agent
 
-AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
+AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each one and press send.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
-| **Language** | Python |
-| **Stars** | 32954 |
-| **Forks** | 4806 |
+| **Language** | TypeScript |
+| **Stars** | 32958 |
+| **Forks** | 4807 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
 
-agentic-ai, ai-agent, ai-automation, aihawk, automation, autonomous-agents, browser-automation, cv, firefox, hr, job-board, job-search, jobs, linkedin, playwright, python, recruiting, recruitment, resume, terminal-app
+agentic-ai, ai-agent, ai-agents, aihawk, auto-apply, automation, chatgpt, claude, cv, job-application, job-board, job-hunting, job-search, jobs, mcp, mcp-server, nextjs, python, resume, resume-builder
 
 ## 🔗 Links
 

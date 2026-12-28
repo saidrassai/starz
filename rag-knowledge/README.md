@@ -14,7 +14,7 @@ Retrieval-Augmented Generation, vector search, knowledge graphs and context engi
 | 2 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | Python | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 |
 | 3 | [abdellatif-temsamani/coord2d](https://github.com/abdellatif-temsamani/coord2d) | Rust | rust lib for coord 2d |
 | 4 | [agenticnotetaking/arscontexta](https://github.com/agenticnotetaking/arscontexta) | Shell | Claude Code plugin that generates individualized knowledge systems from conversation. You describe h |
-| 5 | [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | Python | ReMe: Memory Management Kit for Agents - Remember Me, Refine Me. |
+| 5 | [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe) | Python | A shared memory and context layer for AI agents. Store memories as Markdown files, search them with  |
 | 6 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Python | Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTu |
 | 7 | [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) | Python | Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, |
 | 8 | [apify/crawlee](https://github.com/apify/crawlee) | TypeScript | Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In Jav |

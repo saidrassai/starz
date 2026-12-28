@@ -7,8 +7,8 @@ Ray is an AI compute engine. Ray consists of a core distributed runtime and a se
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 44654 |
-| **Forks** | 8480 |
+| **Stars** | 44661 |
+| **Forks** | 8484 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

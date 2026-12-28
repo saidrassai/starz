@@ -7,8 +7,8 @@ The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, an
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 39415 |
-| **Forks** | 4932 |
+| **Stars** | 39424 |
+| **Forks** | 4937 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

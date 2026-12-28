@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 5394 |
-| **Forks** | 823 |
+| **Stars** | 5399 |
+| **Forks** | 824 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

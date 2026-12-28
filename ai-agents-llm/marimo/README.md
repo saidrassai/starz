@@ -7,8 +7,8 @@ The reactive Python notebook: pair program with agents, execute as a script, sha
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 24065 |
-| **Forks** | 1492 |
+| **Stars** | 24071 |
+| **Forks** | 1495 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

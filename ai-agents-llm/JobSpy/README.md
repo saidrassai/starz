@@ -7,8 +7,8 @@ Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5189 |
-| **Forks** | 1015 |
+| **Stars** | 5205 |
+| **Forks** | 1017 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

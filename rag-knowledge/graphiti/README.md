@@ -7,8 +7,8 @@ Build Real-Time Knowledge Graphs for AI Agents
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 33949 |
-| **Forks** | 3521 |
+| **Stars** | 33970 |
+| **Forks** | 3528 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

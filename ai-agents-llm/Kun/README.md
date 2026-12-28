@@ -7,7 +7,7 @@ Local-first AI agent workspace for coding, writing, design, research, and automa
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 6393 |
+| **Stars** | 6395 |
 | **Forks** | 598 |
 | **License** | Other |
 

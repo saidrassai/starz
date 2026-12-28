@@ -1,6 +1,6 @@
 # ⭐ STARZ
 
-> Your 789 starred GitHub repositories, organized into 8 categories.
+> Your 791 starred GitHub repositories, organized into 8 categories.
 
 *"A library is a collection of adventures you haven't had yet."*
 
@@ -14,7 +14,7 @@
 | 2 | 🧠 RAG & KNOWLEDGE BASE | 108 |
 | 3 | 🐍 PYTHON TOOLS & DATA | 188 |
 | 4 | 🌐 WEB & UI | 53 |
-| 5 | ⚙️  DEV INFRA & TOOLING | 48 |
+| 5 | ⚙️  DEV INFRA & TOOLING | 50 |
 | 6 | 🔧 RUST & SYSTEMS | 14 |
 | 7 | 📊 DATA & ANALYTICS | 4 |
 | 8 | ☁️  CLOUD & DEPLOY | 1 |

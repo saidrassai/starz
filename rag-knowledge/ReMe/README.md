@@ -1,19 +1,19 @@
 # ⭐ agentscope-ai/ReMe
 
-ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.
+A shared memory and context layer for AI agents. Store memories as Markdown files, search them with shell commands, and reuse context across sessions.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3960 |
-| **Forks** | 379 |
+| **Stars** | 3963 |
+| **Forks** | 381 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-agent, ai-agents, dsh-plugin, hermes-plugin, memory, memoryscope, openclaw-plugin, proactive, qwenpaw, rag, reme
+agent, agent-memory, ai-agents, context-management, dsh-plugin, hermes-plugin, markdown, mcp, memory, memoryscope, openclaw-plugin, proactive, qwenpaw, rag, reme
 
 ## 🔗 Links
 

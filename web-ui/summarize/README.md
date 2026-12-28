@@ -7,7 +7,7 @@ Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 6924 |
+| **Stars** | 6923 |
 | **Forks** | 475 |
 | **License** | MIT License |
 

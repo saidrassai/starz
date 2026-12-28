@@ -7,8 +7,8 @@ mini cli search engine for your docs, knowledge bases, meeting notes, whatever. 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 32304 |
-| **Forks** | 2045 |
+| **Stars** | 32326 |
+| **Forks** | 2048 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

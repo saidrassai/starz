@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 660 |
-| **Forks** | 132 |
+| **Forks** | 133 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

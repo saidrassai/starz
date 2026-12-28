@@ -7,7 +7,7 @@ Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbot
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1651 |
+| **Stars** | 1653 |
 | **Forks** | 146 |
 | **License** | MIT License |
 
