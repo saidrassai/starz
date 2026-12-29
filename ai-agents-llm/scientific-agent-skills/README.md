@@ -7,8 +7,8 @@ Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science,
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 61923 |
-| **Forks** | 5395 |
+| **Stars** | 62041 |
+| **Forks** | 5412 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

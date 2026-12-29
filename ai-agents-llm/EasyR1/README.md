@@ -7,7 +7,7 @@ EasyR1: An Efficient, Scalable, Multi-Modality RL Training Framework based on ve
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5235 |
+| **Stars** | 5236 |
 | **Forks** | 406 |
 | **License** | Apache License 2.0 |
 

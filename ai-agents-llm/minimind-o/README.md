@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 2872 |
-| **Forks** | 377 |
+| **Stars** | 2878 |
+| **Forks** | 378 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

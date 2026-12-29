@@ -7,8 +7,8 @@ Lightpanda: the headless browser designed for AI and automation
 | Field | Value |
 |-------|-------|
 | **Language** | Zig |
-| **Stars** | 43924 |
-| **Forks** | 2257 |
+| **Stars** | 43992 |
+| **Forks** | 2265 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ Your agent writes bad React. This catches it
 |-------|-------|
 | **Language** | TypeScript |
 | **Stars** | 15379 |
-| **Forks** | 512 |
+| **Forks** | 511 |
 | **License** | Other |
 
 ## 🏷️ Topics

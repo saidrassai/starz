@@ -7,8 +7,8 @@ Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 23462 |
-| **Forks** | 2360 |
+| **Stars** | 23468 |
+| **Forks** | 2362 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

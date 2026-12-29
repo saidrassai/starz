@@ -7,8 +7,8 @@ MCP for xiaohongshu.com
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 18030 |
-| **Forks** | 2639 |
+| **Stars** | 18078 |
+| **Forks** | 2643 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

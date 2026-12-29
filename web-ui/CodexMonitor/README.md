@@ -7,7 +7,7 @@ An app to monitor the (Codex) situation
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 4393 |
+| **Stars** | 4394 |
 | **Forks** | 413 |
 | **License** | MIT License |
 

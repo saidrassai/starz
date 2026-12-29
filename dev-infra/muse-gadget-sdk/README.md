@@ -7,8 +7,8 @@ Open source SDK to build Muse gadgets
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 3499 |
-| **Forks** | 871 |
+| **Stars** | 3519 |
+| **Forks** | 881 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

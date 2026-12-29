@@ -7,8 +7,8 @@ The most comprehensive authentication framework
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31237 |
-| **Forks** | 3255 |
+| **Stars** | 31251 |
+| **Forks** | 3263 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

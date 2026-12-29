@@ -7,8 +7,8 @@ Omnigent is an open-source AI agent framework and meta-harness: orchestrate Clau
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11955 |
-| **Forks** | 2054 |
+| **Stars** | 11966 |
+| **Forks** | 2059 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

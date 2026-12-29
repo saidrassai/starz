@@ -6,8 +6,8 @@ AIHawk: AI job application bot. Finds jobs that match your resume and fills in t
 
 | Field | Value |
 |-------|-------|
-| **Language** | TypeScript |
-| **Stars** | 32958 |
+| **Language** | Rust |
+| **Stars** | 32966 |
 | **Forks** | 4807 |
 | **License** | MIT License |
 

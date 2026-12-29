@@ -7,7 +7,7 @@ A version of verl to support diverse tool use [TMLR 2026]
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1060 |
+| **Stars** | 1061 |
 | **Forks** | 90 |
 | **License** | MIT License |
 

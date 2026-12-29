@@ -7,7 +7,7 @@ Different post-training techniques for LLMs, including:  SFT, DPO and Online RL
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 11 |
+| **Stars** | 12 |
 | **Forks** | 3 |
 | **License** | MIT License |
 

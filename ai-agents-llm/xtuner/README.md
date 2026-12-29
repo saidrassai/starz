@@ -7,7 +7,7 @@ A Next-Generation Training Engine Built for Ultra-Large MoE Models
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5230 |
+| **Stars** | 5229 |
 | **Forks** | 478 |
 | **License** | Apache License 2.0 |
 

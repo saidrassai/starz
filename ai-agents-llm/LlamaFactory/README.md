@@ -7,8 +7,8 @@ Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 76726 |
-| **Forks** | 9496 |
+| **Stars** | 76738 |
+| **Forks** | 9501 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

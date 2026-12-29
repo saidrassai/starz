@@ -1,13 +1,13 @@
 # ⭐ openinterpreter/openinterpreter
 
-A coding agent for open models like Kimi K3.1 and GLM 5.3
+Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 69132 |
+| **Stars** | 69140 |
 | **Forks** | 5958 |
 | **License** | Apache License 2.0 |
 

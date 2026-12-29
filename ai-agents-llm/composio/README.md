@@ -7,8 +7,8 @@ The integration layer for AI agents, with 2,500+ toolkits, managed authenticatio
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 31775 |
-| **Forks** | 5063 |
+| **Stars** | 31800 |
+| **Forks** | 5062 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ You like pytorch? You like micrograd? You love tinygrad! ❤️
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 34326 |
-| **Forks** | 4475 |
+| **Stars** | 34334 |
+| **Forks** | 4476 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

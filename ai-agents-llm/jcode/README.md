@@ -7,8 +7,8 @@ High performance coding agent harness written in Rust, built for heavy multi-age
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 24183 |
-| **Forks** | 2823 |
+| **Stars** | 24215 |
+| **Forks** | 2830 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
