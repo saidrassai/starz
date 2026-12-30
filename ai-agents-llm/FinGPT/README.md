@@ -7,8 +7,8 @@ FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We r
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 21871 |
-| **Forks** | 3089 |
+| **Stars** | 21880 |
+| **Forks** | 3091 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

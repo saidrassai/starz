@@ -7,8 +7,8 @@ Coding agent that runs in your terminal
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 140439 |
-| **Forks** | 22238 |
+| **Stars** | 140595 |
+| **Forks** | 22271 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

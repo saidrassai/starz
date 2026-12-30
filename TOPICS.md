@@ -1,6 +1,6 @@
 # ⭐ STARZ — Topics (reverse index)
 
-> 2473 distinct topics across 871 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
+> 2475 distinct topics across 871 repos. Grep this file to find repos by subject (e.g. `grpo`, `rag`, `finance`, `agent`).
 
 ---
 
@@ -77,12 +77,12 @@
 | transformer | 11 | [huggingface/transformers](https://github.com/huggingface/transformers), [vllm-project/vllm](https://github.com/vllm-project/vllm), [labmlai/annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations), [p-e-w/heretic](https://github.com/p-e-w/heretic), [sgl-project/sglang](https://github.com/sgl-project/sglang), [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech), … (+5) |
 | agent-memory | 10 | [666ghj/MiroFish](https://github.com/666ghj/MiroFish), [ruvnet/ruflo](https://github.com/ruvnet/ruflo), [volcengine/OpenViking](https://github.com/volcengine/OpenViking), [topoteretes/cognee](https://github.com/topoteretes/cognee), [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory), [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU), … (+4) |
 | coding-agent | 10 | [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter), [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale), [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code), [1jehuang/jcode](https://github.com/1jehuang/jcode), [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff), … (+4) |
-| coding-agents | 10 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [wshobson/agents](https://github.com/wshobson/agents), [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills), [superset-sh/superset](https://github.com/superset-sh/superset), [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering), … (+4) |
+| coding-agents | 10 | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code), [wshobson/agents](https://github.com/wshobson/agents), [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev), [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills), [superset-sh/superset](https://github.com/superset-sh/superset), [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent), … (+4) |
 | context-engineering | 10 | [infiniflow/ragflow](https://github.com/infiniflow/ragflow), [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom), [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice), [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex), [topoteretes/cognee](https://github.com/topoteretes/cognee), [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS), … (+4) |
 | embeddings | 10 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem), [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques), [RyanCodrai/turbovec](https://github.com/RyanCodrai/turbovec), [neuml/txtai](https://github.com/neuml/txtai), [InsForge/InsForge](https://github.com/InsForge/InsForge), [FlagOpen/FlagEmbedding](https://github.com/FlagOpen/FlagEmbedding), … (+4) |
 | genai | 10 | [langgenius/dify](https://github.com/langgenius/dify), [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch), [mem0ai/mem0](https://github.com/mem0ai/mem0), [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG), [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory), [PacktPublishing/LLM-Engineers-Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook), … (+4) |
 | knowledge-graph | 10 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify), [666ghj/MiroFish](https://github.com/666ghj/MiroFish), [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp), [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG), [topoteretes/cognee](https://github.com/topoteretes/cognee), [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian), … (+4) |
-| linux | 10 | [morluto/rea](https://github.com/morluto/rea), [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), [warpdotdev/warp](https://github.com/warpdotdev/warp), [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), … (+4) |
+| linux | 10 | [morluto/rea](https://github.com/morluto/rea), [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock), [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool), [warpdotdev/warp](https://github.com/warpdotdev/warp), [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX), [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell), … (+4) |
 | llama | 10 | [ollama/ollama](https://github.com/ollama/ollama), [vllm-project/vllm](https://github.com/vllm-project/vllm), [unslothai/unsloth](https://github.com/unslothai/unsloth), [hiyouga/LlamaFactory](https://github.com/hiyouga/LlamaFactory), [mudler/LocalAI](https://github.com/mudler/LocalAI), [Aider-AI/aider](https://github.com/Aider-AI/aider), … (+4) |
 | llmops | 10 | [BerriAI/litellm](https://github.com/BerriAI/litellm), [GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML), [ComposioHQ/composio](https://github.com/ComposioHQ/composio), [mlflow/mlflow](https://github.com/mlflow/mlflow), [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo), [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix), … (+4) |
 | productivity | 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC), [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code), [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS), [omnivore-app/omnivore](https://github.com/omnivore-app/omnivore), [YishenTu/claudian](https://github.com/YishenTu/claudian), [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS), … (+4) |
@@ -1587,6 +1587,7 @@
 | issue-tracker | 1 | [hcengineering/platform](https://github.com/hcengineering/platform) |
 | issue-triage | 1 | [stencil-hq/roboomp](https://github.com/stencil-hq/roboomp) |
 | iteration | 1 | [uditgoenka/autoresearch](https://github.com/uditgoenka/autoresearch) |
+| iwork | 1 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) |
 | java-roadmap | 1 | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) |
 | java-security | 1 | [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) |
 | javascript-applications | 1 | [microsoft/mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) |
@@ -2456,6 +2457,7 @@
 | workflow-management-system | 1 | [temporalio/temporal](https://github.com/temporalio/temporal) |
 | workout | 1 | [hasaneyldrm/exercises-dataset](https://github.com/hasaneyldrm/exercises-dataset) |
 | workspace | 1 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) |
+| wps | 1 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) |
 | writing-assistant | 1 | [KunAgent/Kun](https://github.com/KunAgent/Kun) |
 | wsl-support | 1 | [farion1231/cc-switch](https://github.com/farion1231/cc-switch) |
 | x402 | 1 | [nirholas/fresh-start](https://github.com/nirholas/fresh-start) |

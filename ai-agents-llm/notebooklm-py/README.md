@@ -7,8 +7,8 @@ Unofficial Python API and agentic skill for Google Gemini Notebook. Full program
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 20677 |
-| **Forks** | 2716 |
+| **Stars** | 20681 |
+| **Forks** | 2714 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

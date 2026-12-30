@@ -7,8 +7,8 @@ Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 6960 |
-| **Forks** | 1113 |
+| **Stars** | 6963 |
+| **Forks** | 1112 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -8,7 +8,7 @@ MimiClaw: Personal Agent on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No
 |-------|-------|
 | **Language** | C |
 | **Stars** | 5882 |
-| **Forks** | 899 |
+| **Forks** | 898 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

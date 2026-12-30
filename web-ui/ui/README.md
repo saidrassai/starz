@@ -7,8 +7,8 @@ Composable, accessible components with thoughtful defaults. Build your own compo
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 131874 |
-| **Forks** | 11217 |
+| **Stars** | 131983 |
+| **Forks** | 11229 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

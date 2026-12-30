@@ -7,7 +7,7 @@ Route LLM requests to the best model for the task at hand.
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 365 |
+| **Stars** | 364 |
 | **Forks** | 103 |
 | **License** | Apache License 2.0 |
 

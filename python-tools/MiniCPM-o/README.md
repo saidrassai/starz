@@ -1,14 +1,14 @@
 # ⭐ OpenBMB/MiniCPM-o
 
-See, hear and speak while thinking and acting.
+See, listen, and speak while thinking and acting.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 27461 |
-| **Forks** | 2155 |
+| **Stars** | 27510 |
+| **Forks** | 2158 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

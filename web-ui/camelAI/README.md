@@ -7,8 +7,8 @@ camelAI — an AI coding assistant platform built on Cloudflare Workers and Dura
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 400 |
-| **Forks** | 33 |
+| **Stars** | 402 |
+| **Forks** | 34 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

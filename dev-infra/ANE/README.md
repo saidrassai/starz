@@ -7,8 +7,8 @@ Training neural networks on Apple Neural Engine via reverse-engineered private A
 | Field | Value |
 |-------|-------|
 | **Language** | Objective-C |
-| **Stars** | 7345 |
-| **Forks** | 950 |
+| **Stars** | 7346 |
+| **Forks** | 949 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ The batteries-included agent harness.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 32288 |
-| **Forks** | 4600 |
+| **Stars** | 32307 |
+| **Forks** | 4601 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

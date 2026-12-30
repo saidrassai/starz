@@ -7,8 +7,8 @@ Miles is an enterprise-facing reinforcement learning framework for LLM and VLM p
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3563 |
-| **Forks** | 729 |
+| **Stars** | 3567 |
+| **Forks** | 733 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

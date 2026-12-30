@@ -7,8 +7,8 @@ Faster Whisper transcription with CTranslate2
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 27919 |
-| **Forks** | 2488 |
+| **Stars** | 27941 |
+| **Forks** | 2494 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

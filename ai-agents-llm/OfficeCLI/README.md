@@ -7,8 +7,8 @@ OfficeCLI is the first and best Office suite  purpose-built for AI agents to rea
 | Field | Value |
 |-------|-------|
 | **Language** | C# |
-| **Stars** | 34374 |
-| **Forks** | 2367 |
+| **Stars** | 34380 |
+| **Forks** | 2368 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

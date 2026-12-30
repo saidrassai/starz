@@ -8,7 +8,7 @@ Mastering Applied AI, One Concept at a Time
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 2410 |
-| **Forks** | 290 |
+| **Forks** | 291 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

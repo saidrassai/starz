@@ -8,7 +8,7 @@ Download free and premium Substack posts, saving them as Markdown files. Also ge
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 567 |
-| **Forks** | 181 |
+| **Forks** | 180 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

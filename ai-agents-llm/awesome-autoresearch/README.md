@@ -7,7 +7,7 @@ Curated list of AutoResearch use cases with optimization traces and open source 
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 1085 |
+| **Stars** | 1086 |
 | **Forks** | 84 |
 | **License** | Creative Commons Zero v1.0 Universal |
 

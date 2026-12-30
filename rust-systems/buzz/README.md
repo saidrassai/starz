@@ -7,8 +7,8 @@ A hive mind communication platform
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 38255 |
-| **Forks** | 4980 |
+| **Stars** | 38273 |
+| **Forks** | 4979 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

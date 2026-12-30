@@ -7,7 +7,7 @@ DocLang spec and reference toolkit
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 648 |
+| **Stars** | 650 |
 | **Forks** | 59 |
 | **License** | Apache License 2.0 |
 

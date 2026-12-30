@@ -7,8 +7,8 @@ Towards a More Autonomous Agent System
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 25845 |
-| **Forks** | 3301 |
+| **Stars** | 25871 |
+| **Forks** | 3305 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

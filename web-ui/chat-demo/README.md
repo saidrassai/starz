@@ -7,8 +7,8 @@ Chat Demo
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 5874 |
-| **Forks** | 1467 |
+| **Stars** | 5876 |
+| **Forks** | 1466 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

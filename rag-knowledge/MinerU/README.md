@@ -7,13 +7,13 @@ Transforms complex documents like PDFs and Office docs into LLM-ready markdown/J
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 88306 |
-| **Forks** | 7163 |
+| **Stars** | 89041 |
+| **Forks** | 7194 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-ai4science, document-analysis, docx, extract-data, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, xlsx
+ai4science, document-analysis, docx, extract-data, iwork, layout-analysis, ocr, parser, pdf, pdf-converter, pdf-extractor-llm, pdf-extractor-pretrain, pdf-extractor-rag, pdf-parser, pptx, python, wps, xlsx
 
 ## 🔗 Links
 

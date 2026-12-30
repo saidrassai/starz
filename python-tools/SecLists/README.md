@@ -7,8 +7,8 @@ SecLists is the security tester's companion. It's a collection of multiple types
 | Field | Value |
 |-------|-------|
 | **Language** | PHP |
-| **Stars** | 75591 |
-| **Forks** | 25200 |
+| **Stars** | 75613 |
+| **Forks** | 25199 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Hypergraph is more powerful. Transform unstructured text into structured knowled
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 4386 |
-| **Forks** | 520 |
+| **Stars** | 4387 |
+| **Forks** | 522 |
 | **License** | Other |
 
 ## 🏷️ Topics

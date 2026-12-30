@@ -7,8 +7,8 @@ A complete AI agency at your fingertips - From frontend wizards to Reddit commun
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 178674 |
-| **Forks** | 29212 |
+| **Stars** | 178957 |
+| **Forks** | 29245 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

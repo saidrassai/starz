@@ -7,8 +7,8 @@ Implementation of all RL algorithms in a simpler way
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 2016 |
-| **Forks** | 382 |
+| **Stars** | 2017 |
+| **Forks** | 383 |
 | **License** | MIT License |
 
 ## 🏷️ Topics
