@@ -7,8 +7,8 @@ A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 89024 |
-| **Forks** | 13449 |
+| **Stars** | 89051 |
+| **Forks** | 13450 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics

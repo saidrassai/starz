@@ -7,8 +7,8 @@ Your lightweight open-source personal agent.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 51080 |
-| **Forks** | 8869 |
+| **Stars** | 51105 |
+| **Forks** | 8872 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

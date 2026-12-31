@@ -7,7 +7,7 @@ A community collection of OpenClaw use cases for making life easier.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 31605 |
+| **Stars** | 31603 |
 | **Forks** | 2690 |
 | **License** | MIT License |
 

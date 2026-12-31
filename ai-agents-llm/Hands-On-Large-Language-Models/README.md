@@ -7,8 +7,8 @@ Official code repo for the O'Reilly Book - "Hands-On Large Language Models"
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 30808 |
-| **Forks** | 6964 |
+| **Stars** | 30816 |
+| **Forks** | 6962 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

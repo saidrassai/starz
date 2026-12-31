@@ -1,14 +1,14 @@
 # ⭐ HKUDS/AI-Trader
 
-"AI-Trader: 100% Fully-Automated Agent-Native Trading"  
+AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
-| **Language** | Python |
-| **Stars** | 23861 |
-| **Forks** | 3575 |
+| **Language** | JavaScript |
+| **Stars** | 23878 |
+| **Forks** | 3578 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

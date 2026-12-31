@@ -7,8 +7,8 @@ Temporal service
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 25343 |
-| **Forks** | 2244 |
+| **Stars** | 25358 |
+| **Forks** | 2246 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

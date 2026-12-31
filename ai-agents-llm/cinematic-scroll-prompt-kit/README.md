@@ -7,7 +7,7 @@ Reusable AI prompt and project brief system for cinematic scroll-driven 2.5D web
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 241 |
+| **Stars** | 242 |
 | **Forks** | 25 |
 | **License** | MIT License |
 

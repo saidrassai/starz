@@ -7,8 +7,8 @@ The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 71143 |
-| **Forks** | 8537 |
+| **Stars** | 71187 |
+| **Forks** | 8548 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

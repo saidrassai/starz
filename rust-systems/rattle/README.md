@@ -7,8 +7,8 @@ No description available.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 34357 |
-| **Forks** | 2961 |
+| **Stars** | 34583 |
+| **Forks** | 2999 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

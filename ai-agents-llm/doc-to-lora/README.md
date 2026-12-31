@@ -7,7 +7,7 @@ Hypernetworks that update LLMs to remember factual information
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 865 |
+| **Stars** | 864 |
 | **Forks** | 109 |
 | **License** | MIT License |
 

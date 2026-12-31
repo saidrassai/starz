@@ -7,8 +7,8 @@ Collection of publicly available IPTV channels from all over the world
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 147968 |
-| **Forks** | 8828 |
+| **Stars** | 148069 |
+| **Forks** | 8838 |
 | **License** | The Unlicense |
 
 ## 🏷️ Topics

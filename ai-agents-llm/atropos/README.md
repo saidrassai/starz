@@ -7,8 +7,8 @@ Atropos is a Language Model Reinforcement Learning Environments framework for co
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 1364 |
-| **Forks** | 408 |
+| **Stars** | 1365 |
+| **Forks** | 409 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

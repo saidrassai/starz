@@ -7,8 +7,8 @@ Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanni
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 29016 |
-| **Forks** | 3209 |
+| **Stars** | 29058 |
+| **Forks** | 3228 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

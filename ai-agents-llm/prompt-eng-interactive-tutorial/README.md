@@ -7,8 +7,8 @@ Anthropic's Interactive Prompt Engineering Tutorial
 | Field | Value |
 |-------|-------|
 | **Language** | Jupyter Notebook |
-| **Stars** | 41054 |
-| **Forks** | 4618 |
+| **Stars** | 41067 |
+| **Forks** | 4621 |
 | **License** | Not specified |
 
 ## 🏷️ Topics

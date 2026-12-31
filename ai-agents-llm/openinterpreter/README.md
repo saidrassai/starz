@@ -7,8 +7,8 @@ Free, open-source AI agent for your desktop and terminal. An alternative to Clau
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 69157 |
-| **Forks** | 5958 |
+| **Stars** | 69164 |
+| **Forks** | 5959 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

@@ -1,14 +1,14 @@
 # ⭐ shinyobjectz/raea
 
-Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
+Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 7757 |
-| **Forks** | 594 |
+| **Stars** | 8768 |
+| **Forks** | 644 |
 | **License** | Other |
 
 ## 🏷️ Topics

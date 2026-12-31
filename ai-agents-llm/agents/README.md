@@ -7,8 +7,8 @@ Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cur
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 44262 |
-| **Forks** | 4687 |
+| **Stars** | 44285 |
+| **Forks** | 4697 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

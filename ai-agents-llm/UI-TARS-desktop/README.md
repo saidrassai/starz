@@ -7,7 +7,7 @@ The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 39595 |
+| **Stars** | 39589 |
 | **Forks** | 4083 |
 | **License** | Apache License 2.0 |
 
