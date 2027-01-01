@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | — |
 | **Stars** | 464 |
-| **Forks** | 48 |
+| **Forks** | 47 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

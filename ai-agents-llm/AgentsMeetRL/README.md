@@ -7,7 +7,7 @@ Awesome List for Agentic RL
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 1925 |
+| **Stars** | 1927 |
 | **Forks** | 89 |
 | **License** | Not specified |
 

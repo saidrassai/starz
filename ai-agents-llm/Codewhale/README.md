@@ -7,8 +7,8 @@ Open-source agent for terminal, web, and desktop. Contributions always welcome!
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 41309 |
-| **Forks** | 3626 |
+| **Stars** | 41316 |
+| **Forks** | 3628 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Turn your coding agents into research agents
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 9683 |
-| **Forks** | 719 |
+| **Stars** | 9862 |
+| **Forks** | 729 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

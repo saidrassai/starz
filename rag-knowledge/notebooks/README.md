@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | Jupyter Notebook |
 | **Stars** | 5975 |
-| **Forks** | 1014 |
+| **Forks** | 1015 |
 | **License** | GNU Lesser General Public License v3.0 |
 
 ## 🏷️ Topics

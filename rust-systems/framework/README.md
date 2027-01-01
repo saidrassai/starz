@@ -8,7 +8,7 @@ A machine learning library with a TypeScript API and Rust backend. CUDA and WebG
 |-------|-------|
 | **Language** | Rust |
 | **Stars** | 1028 |
-| **Forks** | 134 |
+| **Forks** | 133 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

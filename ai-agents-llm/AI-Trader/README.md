@@ -7,7 +7,7 @@ AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous tradi
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 23878 |
+| **Stars** | 23898 |
 | **Forks** | 3578 |
 | **License** | MIT License |
 

@@ -7,8 +7,8 @@ Developer-first error tracking and performance monitoring
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 46073 |
-| **Forks** | 5027 |
+| **Stars** | 46078 |
+| **Forks** | 5026 |
 | **License** | Other |
 
 ## 🏷️ Topics

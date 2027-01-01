@@ -7,8 +7,8 @@ A Python port of Pi’s minimalist coding agent.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 3132 |
-| **Forks** | 422 |
+| **Stars** | 3136 |
+| **Forks** | 421 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

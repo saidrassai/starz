@@ -7,8 +7,8 @@ A stupidly fast language for building anything.
 | Field | Value |
 |-------|-------|
 | **Language** | C |
-| **Stars** | 28798 |
-| **Forks** | 1410 |
+| **Stars** | 32538 |
+| **Forks** | 1636 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

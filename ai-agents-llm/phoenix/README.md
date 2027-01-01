@@ -7,8 +7,8 @@ AI Observability & Evaluation
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 12893 |
-| **Forks** | 1469 |
+| **Stars** | 12901 |
+| **Forks** | 1470 |
 | **License** | Other |
 
 ## 🏷️ Topics

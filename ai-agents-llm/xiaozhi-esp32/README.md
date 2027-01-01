@@ -7,8 +7,8 @@ XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardw
 | Field | Value |
 |-------|-------|
 | **Language** | C++ |
-| **Stars** | 35446 |
-| **Forks** | 8741 |
+| **Stars** | 35519 |
+| **Forks** | 8761 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

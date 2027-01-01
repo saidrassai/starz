@@ -7,7 +7,7 @@ Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Op
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 806 |
+| **Stars** | 807 |
 | **Forks** | 54 |
 | **License** | Not specified |
 

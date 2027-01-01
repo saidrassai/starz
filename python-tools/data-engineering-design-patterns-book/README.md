@@ -7,7 +7,7 @@ Code snippets for Data Engineering Design Patterns book
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 448 |
+| **Stars** | 449 |
 | **Forks** | 120 |
 | **License** | Not specified |
 

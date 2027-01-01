@@ -1,19 +1,19 @@
 # ⭐ hasaneyldrm/exercises-dataset
 
-1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group & equipment data, and step-by-step instructions in 6 languages. The exercise data layer behind the LogPress app.
+Open fitness exercise dataset with 849+ 3D MP4 animations, WebP posters, muscle-group and equipment metadata, and step-by-step instructions in 13 languages. Powered by MoveKit; the data layer behind LogPress.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 24708 |
-| **Forks** | 3164 |
+| **Stars** | 24720 |
+| **Forks** | 3165 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-dataset, exercise-database, exercises, fitness, fitness-app, gym, json, logpress, react-native, workout
+3d, animation, dataset, exercise-database, exercises, fitness, fitness-app, fitness-tracker, gym, json, logpress, movekit, mp4, multilingual, open-data, react-native, strength-training, workout, workout-app, workout-tracker
 
 ## 🔗 Links
 

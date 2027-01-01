@@ -7,8 +7,8 @@ A secure Python sandbox, written in Rust, for code written by AI.
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 10527 |
-| **Forks** | 634 |
+| **Stars** | 10548 |
+| **Forks** | 638 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

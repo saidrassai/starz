@@ -8,7 +8,7 @@ MimiClaw: Personal Agent on a $5 chip. We support heuristic learning now! No OS(
 |-------|-------|
 | **Language** | C |
 | **Stars** | 5881 |
-| **Forks** | 898 |
+| **Forks** | 899 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

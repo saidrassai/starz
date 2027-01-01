@@ -1,14 +1,14 @@
 # ⭐ soxoj/maigret
 
-🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 42533 |
-| **Forks** | 3548 |
+| **Stars** | 42929 |
+| **Forks** | 3573 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

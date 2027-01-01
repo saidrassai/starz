@@ -7,8 +7,8 @@ SGLang is a high-performance serving framework for large language models and mul
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 40338 |
-| **Forks** | 12184 |
+| **Stars** | 40356 |
+| **Forks** | 12212 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

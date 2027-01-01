@@ -1,19 +1,19 @@
 # ⭐ NevaMind-AI/memU
 
-Personal memory across agents
+Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14699 |
-| **Forks** | 1114 |
+| **Stars** | 14701 |
+| **Forks** | 1113 |
 | **License** | Other |
 
 ## 🏷️ Topics
 
-agent-memory, claude-skills, harness, loop-engineering, mcp, memory, openclaw, openclaw-skills, sandbox, skills
+agent-memory, ai-agents, ai-memory, claude-skills, harness, long-term-memory, loop-engineering, mcp, memory, openclaw, openclaw-skills, sandbox, skills
 
 ## 🔗 Links
 

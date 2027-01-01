@@ -7,8 +7,8 @@ The LLM's practical guide: From the fundamentals to deploying advanced LLM and R
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5497 |
-| **Forks** | 1359 |
+| **Stars** | 5499 |
+| **Forks** | 1360 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

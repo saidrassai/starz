@@ -7,8 +7,8 @@ DeepSpec: a full-stack codebase for training and evaluating speculative decoding
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 7374 |
-| **Forks** | 712 |
+| **Stars** | 7377 |
+| **Forks** | 713 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

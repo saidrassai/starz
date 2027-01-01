@@ -7,8 +7,8 @@ The open source AI engineering platform for agents, LLMs, and ML models. MLflow 
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 30912 |
-| **Forks** | 6874 |
+| **Stars** | 30923 |
+| **Forks** | 6880 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
