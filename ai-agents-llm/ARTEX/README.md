@@ -1,19 +1,19 @@
 # ⭐ BaaRai/ARTEX
 
-ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 
 ## 📌 Quick Info
 
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 61007 |
-| **Forks** | 22014 |
+| **Stars** | 61848 |
+| **Forks** | 22347 |
 | **License** | GNU Affero General Public License v3.0 |
 
 ## 🏷️ Topics
 
-ai, ai-agents, artex, autonomous-agents, bug-bounty, docker, golang, linux, llm, mcp, nextjs, penetration-testing, pentest, postgresql, rea, red-team, security, security-automation, sqlite, typescript
+ai, ai-agents, artex, autonomous-agents, bug-bounty, docker, golang, linux, llm, mcp, nextjs, offensive-security, penetration-testing, pentest, postgresql, rea, red-team, security, security-automation, typescript
 
 ## 🔗 Links
 

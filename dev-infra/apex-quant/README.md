@@ -8,7 +8,7 @@
 |-------|-------|
 | **Language** | Shell |
 | **Stars** | 498 |
-| **Forks** | 35 |
+| **Forks** | 36 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Built by a PhD who couldn't make any other second brain stick. You dump thoughts
 | Field | Value |
 |-------|-------|
 | **Language** | Shell |
-| **Stars** | 4003 |
-| **Forks** | 373 |
+| **Stars** | 4007 |
+| **Forks** | 372 |
 | **License** | Other |
 
 ## 🏷️ Topics

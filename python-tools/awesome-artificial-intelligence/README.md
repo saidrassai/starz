@@ -7,7 +7,7 @@ A curated list of Artificial Intelligence (AI) courses, books, video lectures an
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 17023 |
+| **Stars** | 17027 |
 | **Forks** | 2599 |
 | **License** | MIT License |
 

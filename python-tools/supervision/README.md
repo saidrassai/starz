@@ -7,8 +7,8 @@ We write your reusable computer vision tools. 💜
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 52385 |
-| **Forks** | 5082 |
+| **Stars** | 52400 |
+| **Forks** | 5086 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

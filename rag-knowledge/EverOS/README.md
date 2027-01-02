@@ -7,7 +7,7 @@ Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, O
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14249 |
+| **Stars** | 14250 |
 | **Forks** | 1033 |
 | **License** | Apache License 2.0 |
 

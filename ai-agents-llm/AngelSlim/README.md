@@ -8,7 +8,7 @@ Model compression toolkit engineered for enhanced usability, comprehensiveness, 
 |-------|-------|
 | **Language** | Python |
 | **Stars** | 1880 |
-| **Forks** | 216 |
+| **Forks** | 217 |
 | **License** | Other |
 
 ## 🏷️ Topics

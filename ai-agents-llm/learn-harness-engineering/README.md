@@ -7,8 +7,8 @@ Harness engineering beginner tutorial, from 0 to 1
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 27710 |
-| **Forks** | 3194 |
+| **Stars** | 27721 |
+| **Forks** | 3196 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

@@ -7,8 +7,8 @@ Open-source, secure environment with real-world tools for enterprise-grade agent
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 15449 |
-| **Forks** | 1259 |
+| **Stars** | 15463 |
+| **Forks** | 1264 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

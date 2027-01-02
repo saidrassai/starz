@@ -7,8 +7,8 @@ Curated list of the best truly open-source AI projects, models, tools, and infra
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 5187 |
-| **Forks** | 918 |
+| **Stars** | 5193 |
+| **Forks** | 919 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

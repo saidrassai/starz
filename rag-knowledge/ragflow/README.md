@@ -7,8 +7,8 @@ RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi
 | Field | Value |
 |-------|-------|
 | **Language** | Go |
-| **Stars** | 97468 |
-| **Forks** | 11954 |
+| **Stars** | 97529 |
+| **Forks** | 11972 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

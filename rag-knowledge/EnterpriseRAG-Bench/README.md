@@ -7,7 +7,7 @@ Dataset and benchmark for RAG on company internal documents.
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 678 |
+| **Stars** | 679 |
 | **Forks** | 83 |
 | **License** | MIT License |
 

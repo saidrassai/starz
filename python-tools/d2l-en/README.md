@@ -7,7 +7,7 @@ Interactive deep learning book with multi-framework code, math, and discussions.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 30226 |
+| **Stars** | 30228 |
 | **Forks** | 5162 |
 | **License** | Other |
 

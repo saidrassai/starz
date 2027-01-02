@@ -7,8 +7,8 @@
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 6870 |
-| **Forks** | 1099 |
+| **Stars** | 6874 |
+| **Forks** | 1101 |
 | **License** | Creative Commons Zero v1.0 Universal |
 
 ## 🏷️ Topics

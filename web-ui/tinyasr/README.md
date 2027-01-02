@@ -7,8 +7,8 @@ Lightweight speech recognition library and collection of quantized INT4 models b
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 14595 |
-| **Forks** | 1559 |
+| **Stars** | 16195 |
+| **Forks** | 1775 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

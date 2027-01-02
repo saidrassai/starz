@@ -7,8 +7,8 @@ Open fitness exercise dataset with 849+ 3D MP4 animations, WebP posters, muscle-
 | Field | Value |
 |-------|-------|
 | **Language** | HTML |
-| **Stars** | 24720 |
-| **Forks** | 3165 |
+| **Stars** | 24736 |
+| **Forks** | 3166 |
 | **License** | Other |
 
 ## 🏷️ Topics

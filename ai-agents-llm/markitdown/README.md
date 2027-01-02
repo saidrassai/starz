@@ -7,8 +7,8 @@ Python tool for converting files and office documents to Markdown.
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 205821 |
-| **Forks** | 15894 |
+| **Stars** | 206028 |
+| **Forks** | 15927 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

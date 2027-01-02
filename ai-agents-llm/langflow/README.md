@@ -7,8 +7,8 @@ Langflow is a powerful tool for building and deploying AI-powered agents and wor
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 157621 |
-| **Forks** | 10594 |
+| **Stars** | 157630 |
+| **Forks** | 10605 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

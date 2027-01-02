@@ -7,7 +7,7 @@ The NVIDIA Deep Researcher Agent Blueprint is an open reference example for buil
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 975 |
+| **Stars** | 976 |
 | **Forks** | 299 |
 | **License** | Apache License 2.0 |
 

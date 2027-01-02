@@ -7,8 +7,8 @@ Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside
 | Field | Value |
 |-------|-------|
 | **Language** | Rust |
-| **Stars** | 23365 |
-| **Forks** | 3281 |
+| **Stars** | 23383 |
+| **Forks** | 3283 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

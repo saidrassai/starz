@@ -7,8 +7,8 @@ MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 23490 |
-| **Forks** | 3705 |
+| **Stars** | 23492 |
+| **Forks** | 3706 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

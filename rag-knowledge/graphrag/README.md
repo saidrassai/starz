@@ -7,8 +7,8 @@ A modular graph-based Retrieval-Augmented Generation (RAG) system
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 37586 |
-| **Forks** | 4005 |
+| **Stars** | 37597 |
+| **Forks** | 4006 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

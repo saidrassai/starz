@@ -7,7 +7,7 @@ DeepEP: an efficient expert-parallel communication library
 | Field | Value |
 |-------|-------|
 | **Language** | Cuda |
-| **Stars** | 10563 |
+| **Stars** | 10568 |
 | **Forks** | 1603 |
 | **License** | MIT License |
 

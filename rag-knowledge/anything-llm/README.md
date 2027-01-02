@@ -7,8 +7,8 @@ Stop renting your intelligence. Own it with AnythingLLM. Everything you need for
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 69846 |
-| **Forks** | 7985 |
+| **Stars** | 69887 |
+| **Forks** | 7993 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

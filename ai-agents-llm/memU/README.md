@@ -7,7 +7,7 @@ Open-source personal memory for AI agents. One long-term memory shared by Claude
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 14701 |
+| **Stars** | 14704 |
 | **Forks** | 1113 |
 | **License** | Other |
 

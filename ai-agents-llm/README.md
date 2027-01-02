@@ -49,7 +49,7 @@ Multi-agent frameworks, agent orchestration, LLM fine-tuning and infrastructure.
 | 37 | [AsyncFuncAI/deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | Python | Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the d |
 | 38 | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | TypeScript | AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents |
 | 39 | [axolotl-ai-cloud/axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Python | Go ahead and axolotl questions |
-| 40 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin |
+| 40 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go  |
 | 41 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native)  |
 | 42 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | Python | Stealth browser infrastructure for AI agents. |
 | 43 | [browserbase/skills](https://github.com/browserbase/skills) | JavaScript | Browserbase's official collection of agent skills to access the web. |

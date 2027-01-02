@@ -7,8 +7,8 @@ Open-source AI job search agent and job finder with a shared map of who's hiring
 | Field | Value |
 |-------|-------|
 | **Language** | JavaScript |
-| **Stars** | 92020 |
-| **Forks** | 16577 |
+| **Stars** | 92265 |
+| **Forks** | 16607 |
 | **License** | MIT License |
 
 ## 🏷️ Topics

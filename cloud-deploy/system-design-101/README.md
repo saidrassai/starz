@@ -7,8 +7,8 @@ Explain complex systems using visuals and simple terms. Help you prepare for sys
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 92202 |
-| **Forks** | 10261 |
+| **Stars** | 92267 |
+| **Forks** | 10263 |
 | **License** | Other |
 
 ## 🏷️ Topics

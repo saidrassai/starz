@@ -7,7 +7,7 @@ Implementation of Vision Transformer, a simple way to achieve SOTA in vision cla
 | Field | Value |
 |-------|-------|
 | **Language** | Python |
-| **Stars** | 25610 |
+| **Stars** | 25611 |
 | **Forks** | 3490 |
 | **License** | MIT License |
 

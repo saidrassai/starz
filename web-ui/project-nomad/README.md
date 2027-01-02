@@ -7,8 +7,8 @@ Project NOMAD is an offline-first knowledge and education server. Wikipedia, tho
 | Field | Value |
 |-------|-------|
 | **Language** | TypeScript |
-| **Stars** | 46459 |
-| **Forks** | 4814 |
+| **Stars** | 46517 |
+| **Forks** | 4819 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics

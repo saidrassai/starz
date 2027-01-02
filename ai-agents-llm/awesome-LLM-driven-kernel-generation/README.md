@@ -7,13 +7,13 @@ Review automated kernel generation in the era of LLMs
 | Field | Value |
 |-------|-------|
 | **Language** | — |
-| **Stars** | 340 |
+| **Stars** | 341 |
 | **Forks** | 27 |
 | **License** | Apache License 2.0 |
 
 ## 🏷️ Topics
 
-No topics
+ai-accelerator, ai-infra, awesome-list, awesome-lists, code-generation, compiler, flagos, gpu, kernel-generation, large-language-models, llm, triton
 
 ## 🔗 Links
 
